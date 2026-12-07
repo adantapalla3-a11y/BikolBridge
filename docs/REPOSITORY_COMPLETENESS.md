@@ -2,7 +2,7 @@
 
 Last reviewed: December 7, 2026.
 
-This repository preserves original ZIP archives and phase-specific source files and documentation. Repository presence alone does not establish experimental validity.
+This repository preserves original ZIP archives and phase-specific source files and documentation. The project owner reports all four phases complete in the project workflow as of December 7, 2026. The owner also confirms speaker verification of all 1,000 corpus entries and the 50 representative Phase 4 error-analysis samples. These are user-reported confirmations; repository presence alone does not establish that every source workbook log, CSV validation field, raw prediction, model artifact, or application source snapshot has been synchronized or independently re-audited.
 
 ## Phase-by-phase status
 
@@ -20,6 +20,8 @@ This repository preserves original ZIP archives and phase-specific source files 
 - Gap: exact authoritative continuation script, matching tokenizer, final adapter, and complete training logs must be added or linked from controlled storage before claiming reproducibility.
 
 ### Phase 3 — Application
+- The project owner reports Phase 3 implementation complete. The December 7 live Colab check returned HTTP 200 for the site, docs/OpenAPI/health routes, six translation API smoke tests, and feedback submission; feedback ID 3 was confirmed in SQLite.
+- A browser test showed the three language selectors and produced an English→Viracnon translation, but a Viganon-target request returned Viracnon wording. CPU latency was about 38.2 seconds; Copy/Submit Feedback browser interactions remain unverified.
 - Present: FastAPI app and supporting interface/source files.
 - The extracted app snapshot supports English and Viracnon tags only; it does not establish a complete six-direction application.
 - Previously recorded smoke tests returned HTTP 200 for website/API/feedback routes. Recorded translation latency was 1,652.31 ms, above the 300 ms target; confidence 0.0 is not calibrated.
