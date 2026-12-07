@@ -1,16 +1,34 @@
 # Phase 2 — Model Training
 
-## Recorded setup
+## Dataset and direction coverage
+- Original corpus: 1,000 aligned English–Viracnon–Viganon triples.
+- Original split: 700 train, 150 validation, 150 test.
+- Six-direction expansion: 4,200 train, 900 validation, 900 test direction pairs.
+- Test data must remain excluded from training and model selection.
+
+## Recorded model configuration
 - Base model: `facebook/nllb-200-distilled-600M`
-- Adaptation: PEFT / LoRA
-- Recorded project checkpoint: `checkpoint-1500` (the separate recovery/training conversation later records further training work; verify the final checkpoint state in Drive before citing it).
-- The available packaged notebook is a Viracnon-to-English workflow. It is not evidence by itself that all six translation directions were trained in one run.
+- Fine-tuning: PEFT LoRA, sequence-to-sequence
+- Target modules: `q_proj`, `v_proj`
+- LoRA rank: 16; alpha: 32; dropout: 0.05
+- Learning rate: 2e-4
+- Per-device batch size: 2; gradient accumulation: 4
+- Language-token IDs recorded by the project tokenizer: `<2english>` 256204, `<2viracnon>` 256205, `<2viganon>` 256206.
 
-## Run
-Open [`notebooks/Phase2_Viracnon_to_English_NLLB_LoRA.ipynb`](notebooks/Phase2_Viracnon_to_English_NLLB_LoRA.ipynb) in Google Colab. This notebook covers Viracnon → English; it is not a six-direction training notebook. Review every path and checkpoint reference before executing. Install the notebook dependencies and mount the project Drive folder.
+These are recorded project settings. The historical notebook in this folder is an earlier Viracnon→English workflow with different settings; it is retained as historical material and is NOT the authoritative script for the later six-direction run.
 
-## Model artifacts
-Do not commit adapter weights, optimizer states, or full checkpoints to normal Git history. Keep the large adapter and its backup in Google Drive and add a stable, access-controlled download link when preparing the final handoff.
+## Checkpoint and recovery status (December 7, 2026)
+- The `checkpoint-1500` adapter weights were found and copied to a recovery directory; the copy's checksum matched the source.
+- A load test initially found that the tokenizer had 256,207 tokens while the base model had 256,206 embedding rows. Resizing the base embeddings before PEFT loading resolved that index-out-of-range error.
+- The recovered adapter loaded and its trainable-token modules were detected. The load emitted an unexpected adapter-key warning for `lm_head.token_adapter.trainable_tokens_delta`; therefore the LM-head trainable-token weight restoration is not fully verified.
+- A later continuation run reported 3,750 additional steps (nominal cumulative step 5,250), but the expected final adapter weights were not found in the continuation output folder. Do NOT claim a verified 5,250-step final adapter exists.
+- The verified recovery artifact is based on checkpoint-1500. It is not evidence that the continuation weights were recovered.
 
-## Important limitations
-NLLB-200 does not provide a dedicated Viracnon language code. The application uses `bcl_Latn` (Central Bikol) as a proxy; disclose this limitation. The current corpus contains 1,000 aligned triples, below the project instruction target of 1,500–3,000 pairs.
+## Historical notebook
+[`notebooks/Phase2_Viracnon_to_English_NLLB_LoRA.ipynb`](notebooks/Phase2_Viracnon_to_English_NLLB_LoRA.ipynb) is an earlier, single-direction workflow. It contains older hyperparameters and older verification assumptions. Do not execute it as a reproduction of the later six-direction training run, and do not cite its settings as the final training configuration.
+
+## Reproducibility and artifact handling
+Large adapter weights and checkpoints are stored outside ordinary Git history in Google Drive. A clean clone cannot perform trained-model inference until the exact adapter and matching tokenizer are supplied. A fully reproducible training release also requires the exact training script, dataset version, dependency environment, and checkpoint provenance.
+
+## Language-code limitation
+NLLB-200 does not provide a dedicated Viracnon or Viganon language code. The project uses custom added tokens and/or `bcl_Latn` (Central Bikol) as a proxy in parts of the historical workflow. Document the exact tokenizer and inference convention used by each deployed model; do not describe proxy tags as native NLLB support.
