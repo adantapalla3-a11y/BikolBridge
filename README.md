@@ -2,6 +2,9 @@
 
 Low-resource machine-translation research prototype for English, Viracnon, and Viganon.
 
+## Project phase status (December 7, 2026)
+The project owner reports all four phases complete in the project workflow. The phase folders below document the completed work, available evidence, and remaining technical/reproducibility qualifications. Completion status does not mean every raw artifact is already present in GitHub or every limitation has been resolved.
+
 ## Project phases
 - [Phase 1 — Corpus preparation](PHASE1_CORPUS/README.md): 1,000 aligned triples, split 700/150/150, cleaning utility, and corpus provenance.
 - [Phase 2 — Model training](PHASE2_MODEL_TRAINING/README.md): NLLB-200 + PEFT/LoRA training history, six-direction data expansion, checkpoint recovery status, and reproducibility limits.
