@@ -7,7 +7,7 @@
 - The original workbook is preserved in the packaged archives at the repository root; it is not duplicated as a standalone workbook in this folder.
 
 ## Speaker verification and limitations
-The project owner reports that all 1,000 aligned entries were checked by a Viga speaker. This is user-reported verification and should not be confused with a claim that the workbook's verification-log cells or every dialect-specific review field were updated. Retain the original workbook and its verification records as the primary evidence.
+**Phase 1 corpus verification is reported complete by the project owner (December 7, 2026).** The project owner confirms that all 1,000 aligned English–Viracnon–Viganon entries were checked by a Viga speaker. This is user-reported speaker verification; it does not establish that the workbook's verification-log cells or every dialect-specific review field were updated. Retain the original workbook and its verification records as the primary evidence.
 
 The current 1,000-triple corpus is below the project instruction target of 1,500–3,000 aligned pairs. Report this limitation rather than inflating the corpus count.
 
