@@ -1,0 +1,998 @@
+index,Sentence_ID,English,Viracnon,Viganon,Split
+0,EL0001,Why is the election important?,Taano ta importante an eleksyon?,Tayon ta importante an eleksyon?,Train
+1,EL0002,Who is responsible for the election?,Siisay an responsable para sa an eleksyon?,Sino an responsable para sa an eleksyon?,Train
+2,EL0003,When does the election happen?,Kasuarin nangyayari an eleksyon?,Kaano nangyayari an eleksyon?,Test
+3,EL0004,Where can people learn about the election?,Taga sain makakaaram an mga tawo manungod sa an eleksyon?,Taga siin makakaaram an mga tawo manungod sa an eleksyon?,Validation
+4,EL0005,How does the election work?,Paano naggigibo an eleksyon?,Inano naggigibo an eleksyon?,Train
+5,EL0006,Can the election help the community?,Makakatuwang daw sa komunidad an eleksyon?,Makakatabang daw sa komunidad an eleksyon?,Validation
+6,EL0007,What should voters know about the election?,Ano an dapat maaraman kan mga botante manungod sa an eleksyon?,Ano ang dapat maaraman kan mga botante tungkol sa an eleksyon?,Train
+7,EL0008,Is the election important for democracy?,Importante daw an eleksyon para sa demokrasya?,Importante daw ang eleksyon para sa demokrasya?,Validation
+8,EL0009,How can we improve the election?,Paano ta mapapauswag an eleksyon?,Inano ta mapapauswag ang eleksyon?,Train
+9,EL0010,What problems can happen during the election?,Anong mga problema an puwedeng mangyari durante sa an eleksyon?,Anong mga problema an puwedeng mangyari durante sa an eleksyon?,Validation
+10,EL0011,How can people prepare for the election?,Paano makakapreparar an mga tawo para sa an eleksyon?,Inano makakapreparar an mga taho para sa an eleksyon?,Test
+11,EL0012,Should everyone understand the election?,Dapat daw na aram kan gabos an manungod sa an eleksyon?,Dapat daw na aram kan gabos an tungkol sa an eleksyon?,Train
+12,EL0013,What is the purpose of the election?,Ano an katuyuhan an eleksyon?,Ano ang katuyuhan an eleksyon?,Train
+13,EL0014,Who can participate in the election?,Siisay an puwedeng makikilahok sa an eleksyon?,Sino an puwedeng makikilahok sa an eleksyon?,Train
+14,EL0015,How can we keep the election fair?,Paano ta mapapanatiling patas an eleksyon?,Inano ta mapapanatiling patas ang eleksyon?,Train
+15,EL0016,What information is needed for the election?,Anong impormasyon an kaipuhan para sa an eleksyon?,Anong impormasyon an kaipuhan para sa an eleksyon?,Train
+16,EL0017,Can technology improve the election?,Maaari daw na mapauswag kan teknolohiya an eleksyon?,Maaari daw na mapauswag kan teknolohiya an eleksyon?,Train
+17,EL0018,How does the election affect the community?,Paano naaapektaran kan an eleksyon an komunidad?,Inano naaapektaran kan an eleksyon an komunidad?,Train
+18,EL0019,What are the duties of people involved in the election?,Ano an mga obligasyon kan mga tawo na kabali sa an eleksyon?,Ano an mga obligasyon kan mga tawo na kabali sa an eleksyon?,Train
+19,EL0020,How can we avoid problems during the election?,Paano ta maiiwasan an mga problema durante sa an eleksyon?,Inano ta maiiwasan an mga problema durante sa an eleksyon?,Train
+20,EL0021,Is it important to follow the rules about the election?,Importante daw na sunodon an mga patakaran manungod sa an eleksyon?,Importante daw na sunodon an mga patakaran tungkol sa an eleksyon?,Train
+21,EL0022,What can young people do about the election?,Ano an puwedeng gibohon kan mga hoben manungod sa an eleksyon?,Ano an puwedeng gibohon kan mga bata tungkol sa an eleksyon?,Train
+22,EL0023,How can voters make good decisions about the election?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa an eleksyon?,Inano makakagibo nin magayon na desisyon an mga botante manungod sa an eleksyon?,Train
+23,EL0024,What makes the election successful?,Ano an makakatuwang para magin matagumpay an eleksyon?,Ano an makakatabang para magin matagumpay an eleksyon?,Validation
+24,EL0025,How can we protect the election?,Paano ta mapoprotektaran an eleksyon?,Inano ta mapoprotektaran ang eleksyon?,Train
+25,EL0026,Why is voters important?,Taano ta importante mga botante?,Tayon ta importante mga botante?,Validation
+26,EL0027,Who is responsible for voters?,Siisay an responsable para sa mga botante?,Sino an responsable para sa mga botante?,Train
+27,EL0028,When does voters happen?,Kasuarin nangyayari mga botante?,Kaano nangyayari mga botante?,Train
+28,EL0029,Where can people learn about voters?,Taga sain makakaaram an mga tawo manungod sa mga botante?,Taga siin makakaaram an mga tawo manungod sa mga botante?,Train
+29,EL0030,How does voters work?,Paano naggigibo mga botante?,Inano naggigibo mga botante?,Validation
+30,EL0031,Can voters help the community?,Makakatuwang daw sa komunidad mga botante?,Makakatabang daw sa komunidad mga botante?,Test
+31,EL0032,What should voters know about voters?,Ano an dapat maaraman kan mga botante manungod sa mga botante?,Ano an dapat maaraman kan mga botante tungkol sa mga botante?,Validation
+32,EL0033,Is voters important for democracy?,Importante daw mga botante para sa demokrasya?,Importante daw mga botante para sa demokrasya?,Train
+33,EL0034,How can we improve voters?,Paano ta mapapauswag mga botante?,Inano ta mapapauswag mga botante?,Test
+34,EL0035,What problems can happen during voters?,Anong mga problema an puwedeng mangyari durante sa mga botante?,Anong mga problema ang puwedeng mangyari durante sa mga botante?,Train
+35,EL0036,How can people prepare for voters?,Paano makakapreparar an mga tawo para sa mga botante?,Inano makakapreparar an mga taho para sa mga botante?,Train
+36,EL0037,Should everyone understand voters?,Dapat daw na aram kan gabos an manungod sa mga botante?,Dapat daw na aram kan gabos an tungkol sa mga botante?,Train
+37,EL0038,What is the purpose of voters?,Ano an katuyuhan mga botante?,Ano ang katuyuhan mga botante?,Train
+38,EL0039,Who can participate in voters?,Siisay an puwedeng makikilahok sa mga botante?,Sino an puwedeng makikilahok sa mga botante?,Train
+39,EL0040,How can we keep voters fair?,Paano ta mapapanatiling patas mga botante?,Inano ta mapapanatiling patas mga botante?,Test
+40,EL0041,What information is needed for voters?,Anong impormasyon an kaipuhan para sa mga botante?,Anong impormasyon an kaipuhan para sa mga botante?,Train
+41,EL0042,Can technology improve voters?,Maaari daw na mapauswag kan teknolohiya mga botante?,Maaari daw na mapauswag kan teknolohiya mga botante?,Train
+42,EL0043,How does voters affect the community?,Paano naaapektaran kan mga botante an komunidad?,Inano naaapektaran kan mga botante an komunidad?,Train
+43,EL0044,What are the duties of people involved in voters?,Ano an mga obligasyon kan mga tawo na kabali sa mga botante?,Ano an mga obligasyon kan mga taho na kabali sa mga botante?,Train
+44,EL0045,How can we avoid problems during voters?,Paano ta maiiwasan an mga problema durante sa mga botante?,Inano ta maiiwasan an mga problema durante sa mga botante?,Test
+45,EL0046,Is it important to follow the rules about voters?,Importante daw na sunodon an mga patakaran manungod sa mga botante?,Importante daw na sunodon an mga patakaran tungkol sa mga botante?,Train
+46,EL0047,What can young people do about voters?,Ano an puwedeng gibohon kan mga hoben manungod sa mga botante?,Ano an puwedeng gibohon kan mga bata tungkol sa mga botante?,Train
+47,EL0048,How can voters make good decisions about voters?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa mga botante?,Paano makakagibo nin magayon na desisyon an mga botante tungkol sa mga botante?,Train
+48,EL0049,What makes voters successful?,Ano an makakatuwang para magin matagumpay mga botante?,Ano an makakatabang para magin matagumpay mga botante?,Train
+49,EL0050,How can we protect voters?,Paano ta mapoprotektaran mga botante?,Inano ta mapoprotektaran mga botante?,Validation
+50,EL0051,Why is candidates important?,Taano ta importante mga kandidato?,Tayon ta importante mga kandidato?,Train
+51,EL0052,Who is responsible for candidates?,Siisay an responsable para sa mga kandidato?,Sino an responsable para sa mga kandidato?,Train
+52,EL0053,When does candidates happen?,Kasuarin nangyayari mga kandidato?,Kaano nangyayari mga kandidato?,Train
+53,EL0054,Where can people learn about candidates?,Taga sain makakaaram an mga tawo manungod sa mga kandidato?,Taga siin makakaaram an mga tawo manungod sa mga kandidato?,Train
+54,EL0055,How does candidates work?,Paano naggigibo mga kandidato?,Paano naggigibo mga kandidato?,Validation
+55,EL0056,Can candidates help the community?,Makakatuwang daw sa komunidad mga kandidato?,Makakatabang daw sa komunidad mga kandidato?,Validation
+56,EL0057,What should voters know about candidates?,Ano an dapat maaraman kan mga botante manungod sa mga kandidato?,Ano an dapat maaraman kan mga botante tungkol sa mga kandidato?,Train
+57,EL0058,Is candidates important for democracy?,Importante daw mga kandidato para sa demokrasya?,Importante daw mga kandidato para sa demokrasya?,Train
+58,EL0059,How can we improve candidates?,Paano ta mapapauswag mga kandidato?,Paano ta mapapauswag mga kandidato?,Train
+59,EL0060,What problems can happen during candidates?,Anong mga problema an puwedeng mangyari durante sa mga kandidato?,Anong mga problema ang puwedeng mangyari durante sa mga kandidato?,Validation
+60,EL0061,How can people prepare for candidates?,Paano makakapreparar an mga tawo para sa mga kandidato?,Paano makakapreparar an mga taho para sa mga kandidato?,Validation
+61,EL0062,Should everyone understand candidates?,Dapat daw na aram kan gabos an manungod sa mga kandidato?,Dapat daw na aram kan gabos an tungkol sa mga kandidato?,Train
+62,EL0063,What is the purpose of candidates?,Ano an katuyuhan mga kandidato?,Ano an katuyuhan mga kandidato?,Train
+63,EL0064,Who can participate in candidates?,Siisay an puwedeng makikilahok sa mga kandidato?,Sino an puwedeng makikilahok sa mga kandidato?,Validation
+64,EL0065,How can we keep candidates fair?,Paano ta mapapanatiling patas mga kandidato?,Paano ta mapapanatiling patas mga kandidato?,Train
+65,EL0066,What information is needed for candidates?,Anong impormasyon an kaipuhan para sa mga kandidato?,Anong impormasyon an kaipuhan para sa mga kandidato?,Test
+66,EL0067,Can technology improve candidates?,Maaari daw na mapauswag kan teknolohiya mga kandidato?,Maaari daw na mapauswag kan teknolohiya mga kandidato?,Validation
+67,EL0068,How does candidates affect the community?,Paano naaapektaran kan mga kandidato an komunidad?,Paano naaapektohan kan mga kandidato an komunidad?,Test
+68,EL0069,What are the duties of people involved in candidates?,Ano an mga obligasyon kan mga tawo na kabali sa mga kandidato?,Ano an mga obligasyon kan mga taho na kabali sa mga kandidato?,Train
+69,EL0070,How can we avoid problems during candidates?,Paano ta maiiwasan an mga problema durante sa mga kandidato?,Paano ta maiiwasan an mga problema durante sa mga kandidato?,Train
+70,EL0071,Is it important to follow the rules about candidates?,Importante daw na sunodon an mga patakaran manungod sa mga kandidato?,Importante daw na sunodon ang mga patakaran manungod sa mga kandidato?,Test
+71,EL0072,What can young people do about candidates?,Ano an puwedeng gibohon kan mga hoben manungod sa mga kandidato?,Ano an puwedeng gibohon kan mga bata tungkol sa mga kandidato?,Train
+72,EL0073,How can voters make good decisions about candidates?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa mga kandidato?,Paano makakagibo nin magayon na desisyon an mga botante tungkol sa mga kandidato?,Test
+73,EL0074,What makes candidates successful?,Ano an makakatuwang para magin matagumpay mga kandidato?,Ano an makakatabang para magin matagumpay mga kandidato?,Train
+74,EL0075,How can we protect candidates?,Paano ta mapoprotektaran mga kandidato?,Paano ta mapoprotektahan mga kandidato?,Train
+75,EL0076,Why is the voting process important?,Taano ta importante proseso nin pagboto?,Tayon ta importante proseso nin pagboto?,Train
+76,EL0077,Who is responsible for the voting process?,Siisay an responsable para sa proseso nin pagboto?,Sino an responsable para sa proseso nin pagboto?,Validation
+77,EL0078,When does the voting process happen?,Kasuarin nangyayari proseso nin pagboto?,Kaano nangyayari proseso nin pagboto?,Validation
+78,EL0079,Where can people learn about the voting process?,Taga sain makakaaram an mga tawo manungod sa proseso nin pagboto?,Taga siin makakaaram an mga taho tungkol sa proseso nin pagboto?,Validation
+79,EL0080,How does the voting process work?,Paano naggigibo proseso nin pagboto?,Paano naggigibo proseso nin pagboto?,Train
+80,EL0081,Can the voting process help the community?,Makakatuwang daw sa komunidad proseso nin pagboto?,Makakatabang daw sa komunidad proseso nin pagboto?,Train
+81,EL0082,What should voters know about the voting process?,Ano an dapat maaraman kan mga botante manungod sa proseso nin pagboto?,Ano ang dapat maaraman kan mga botante tungkol sa proseso nin pagboto?,Test
+82,EL0083,Is the voting process important for democracy?,Importante daw proseso nin pagboto para sa demokrasya?,Importante daw proseso nin pagboto para sa demokrasya?,Test
+83,EL0084,How can we improve the voting process?,Paano ta mapapauswag proseso nin pagboto?,Inano ta mapapauswag proseso nin pagboto?,Train
+84,EL0085,What problems can happen during the voting process?,Anong mga problema an puwedeng mangyari durante sa proseso nin pagboto?,Anong mga problema an puwedeng mangyari durante sa proseso nin pagboto?,Test
+85,EL0086,How can people prepare for the voting process?,Paano makakapreparar an mga tawo para sa proseso nin pagboto?,Inano makakapreparar an mga tawo para sa proseso nin pagboto?,Train
+86,EL0087,Should everyone understand the voting process?,Dapat daw na aram kan gabos an manungod sa proseso nin pagboto?,Dapat daw na aram kan gabos an tungkol sa proseso nin pagboto?,Test
+87,EL0088,What is the purpose of the voting process?,Ano an katuyuhan proseso nin pagboto?,Ano an katuyuhan proseso nin pagboto?,Train
+88,EL0089,Who can participate in the voting process?,Siisay an puwedeng makikilahok sa proseso nin pagboto?,Sino an puwedeng makikilahok sa proseso nin pagboto?,Test
+89,EL0090,How can we keep the voting process fair?,Paano ta mapapanatiling patas proseso nin pagboto?,Inano ta mapapanatiling patas proseso nin pagboto?,Train
+90,EL0091,What information is needed for the voting process?,Anong impormasyon an kaipuhan para sa proseso nin pagboto?,Anong impormasyon an kaipuhan para sa proseso nin pagboto?,Train
+91,EL0092,Can technology improve the voting process?,Maaari daw na mapauswag kan teknolohiya proseso nin pagboto?,Maaari daw na mapauswag kan teknolohiya proseso nin pagboto?,Train
+92,EL0093,How does the voting process affect the community?,Paano naaapektaran kan proseso nin pagboto an komunidad?,Inano naaapektohan kan proseso nin pagboto an komunidad?,Train
+93,EL0094,What are the duties of people involved in the voting process?,Ano an mga obligasyon kan mga tawo na kabali sa proseso nin pagboto?,Ano an mga obligasyon kan mga taho na kabali sa proseso nin pagboto?,Train
+94,EL0095,How can we avoid problems during the voting process?,Paano ta maiiwasan an mga problema durante sa proseso nin pagboto?,Inano ta maiiwasan an mga problema durante sa proseso nin pagboto?,Train
+95,EL0096,Is it important to follow the rules about the voting process?,Importante daw na sunodon an mga patakaran manungod sa proseso nin pagboto?,Importante daw na sunodon an mga patakaran tungkol sa proseso nin pagboto?,Train
+96,EL0097,What can young people do about the voting process?,Ano an puwedeng gibohon kan mga hoben manungod sa proseso nin pagboto?,Ano an puwedeng gibohon kan mga bata tungkol sa proseso nin pagboto?,Validation
+97,EL0098,How can voters make good decisions about the voting process?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa proseso nin pagboto?,Inano makakagibo nin marhay na desisyon an mga botante tungkol sa proseso nin pagboto?,Test
+98,EL0099,What makes the voting process successful?,Ano an makakatuwang para magin matagumpay proseso nin pagboto?,Ano an makakatabang para magin matagumpay proseso nin pagboto?,Train
+99,EL0100,How can we protect the voting process?,Paano ta mapoprotektaran proseso nin pagboto?,Inano ta mapoprotektaran proseso nin pagboto?,Train
+100,EL0101,Why is the polling place important?,Taano ta importante lugar nin pagbobotohan?,Tayon ta importante lugar nin pagbobotohan?,Train
+101,EL0102,Who is responsible for the polling place?,Siisay an responsable para sa lugar nin pagbobotohan?,Sino an responsable para sa lugar nin pagbobotohan?,Validation
+102,EL0103,When does the polling place happen?,Kasuarin nangyayari lugar nin pagbobotohan?,Kaano nangyayari lugar nin pagbobotohan?,Train
+103,EL0104,Where can people learn about the polling place?,Taga sain makakaaram an mga tawo manungod sa lugar nin pagbobotohan?,Taga siin makakaaram an mga taho tungkol sa lugar nin pagbobotohan?,Train
+104,EL0105,How does the polling place work?,Paano naggigibo lugar nin pagbobotohan?,Inanoi naggigibo lugar nin pagbobotohan?,Train
+105,EL0106,Can the polling place help the community?,Makakatuwang daw sa komunidad lugar nin pagbobotohan?,Makakatabang daw sa komunidad lugar nin pagbobotohan?,Train
+106,EL0107,What should voters know about the polling place?,Ano an dapat maaraman kan mga botante manungod sa lugar nin pagbobotohan?,Ano an dapat maaraman kan mga botante tungkol sa lugar nin pagbobotohan?,Train
+107,EL0108,Is the polling place important for democracy?,Importante daw lugar nin pagbobotohan para sa demokrasya?,Importante daw lugar nin pagbobotohan para sa demokrasya?,Validation
+108,EL0109,How can we improve the polling place?,Paano ta mapapauswag lugar nin pagbobotohan?,Inano ta mapapauswag lugar nin pagbobotohan?,Train
+109,EL0110,What problems can happen during the polling place?,Anong mga problema an puwedeng mangyari durante sa lugar nin pagbobotohan?,Anong mga problema an puwedeng mangyari durante sa lugar nin pagbobotohan?,Test
+110,EL0111,How can people prepare for the polling place?,Paano makakapreparar an mga tawo para sa lugar nin pagbobotohan?,Inano makakapreparar an mga tawo para sa lugar nin pagbobotohan?,Test
+111,EL0112,Should everyone understand the polling place?,Dapat daw na aram kan gabos an manungod sa lugar nin pagbobotohan?,Dapat daw na aram kan gabos an manungod sa lugar nin pagbobotohan?,Train
+112,EL0113,What is the purpose of the polling place?,Ano an katuyuhan lugar nin pagbobotohan?,Ano an katuyuhan lugar nin pagbobotohan?,Train
+113,EL0114,Who can participate in the polling place?,Siisay an puwedeng makikilahok sa lugar nin pagbobotohan?,Sino an puwedeng makikilahok sa lugar nin pagbobotohan?,Train
+114,EL0115,How can we keep the polling place fair?,Paano ta mapapanatiling patas lugar nin pagbobotohan?,Inano ta mapapanatiling patas lugar nin pagbobotohan?,Train
+115,EL0116,What information is needed for the polling place?,Anong impormasyon an kaipuhan para sa lugar nin pagbobotohan?,Anong impormasyon an kaipuhan para sa lugar nin pagbobotohan?,Train
+116,EL0117,Can technology improve the polling place?,Maaari daw na mapauswag kan teknolohiya lugar nin pagbobotohan?,Maaari daw na mapauswag kan teknolohiya lugar nin pagbobotohan?,Train
+117,EL0118,How does the polling place affect the community?,Paano naaapektaran kan lugar nin pagbobotohan an komunidad?,Inano naaapektohan kan lugar nin pagbobotohan an komunidad?,Train
+118,EL0119,What are the duties of people involved in the polling place?,Ano an mga obligasyon kan mga tawo na kabali sa lugar nin pagbobotohan?,Ano an mga obligasyon kan mga taho na kabali sa lugar nin pagbobotohan?,Test
+119,EL0120,How can we avoid problems during the polling place?,Paano ta maiiwasan an mga problema durante sa lugar nin pagbobotohan?,Inano ta maiiwasan an mga problema durante sa lugar nin pagbobotohan?,Train
+120,EL0121,Is it important to follow the rules about the polling place?,Importante daw na sunodon an mga patakaran manungod sa lugar nin pagbobotohan?,Importante daw na sunodon an mga patakaran tungkol sa lugar nin pagbobotohan?,Validation
+121,EL0122,What can young people do about the polling place?,Ano an puwedeng gibohon kan mga hoben manungod sa lugar nin pagbobotohan?,Ano an puwedeng gibohon kan mga bata tungkol sa lugar nin pagbobotohan?,Train
+122,EL0123,How can voters make good decisions about the polling place?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa lugar nin pagbobotohan?,Inano makakagibo nin magayon na desisyon an mga botante manungod sa lugar nin pagbobotohan?,Train
+123,EL0124,What makes the polling place successful?,Ano an makakatuwang para magin matagumpay lugar nin pagbobotohan?,Ano an makakatabang para magin matagumpay lugar nin pagbobotohan?,Train
+124,EL0125,How can we protect the polling place?,Paano ta mapoprotektaran lugar nin pagbobotohan?,Inano ta mapoprotektaran lugar nin pagbobotohan?,Train
+125,EL0126,Why is the ballot important?,Taano ta importante balota?,Tayon ta importante balota?,Train
+126,EL0127,Who is responsible for the ballot?,Siisay an responsable para sa balota?,Sino an responsable para sa balota?,Train
+127,EL0128,When does the ballot happen?,Kasuarin nangyayari balota?,Kaano nangyayari balota?,Train
+128,EL0129,Where can people learn about the ballot?,Taga sain makakaaram an mga tawo manungod sa balota?,Taga siin makakaaram an mga taho tungkol sa balota?,Train
+129,EL0130,How does the ballot work?,Paano naggigibo balota?,Inano naggigibo balota?,Train
+130,EL0131,Can the ballot help the community?,Makakatuwang daw sa komunidad balota?,Makakatabang daw sa komunidad balota?,Train
+131,EL0132,What should voters know about the ballot?,Ano an dapat maaraman kan mga botante manungod sa balota?,Ano an dapat maaraman kan mga botante tungkol sa balota?,Train
+132,EL0133,Is the ballot important for democracy?,Importante daw balota para sa demokrasya?,Importante daw balota para sa demokrasya?,Train
+133,EL0134,How can we improve the ballot?,Paano ta mapapauswag balota?,Inano ta mapapauswag balota?,Train
+134,EL0135,What problems can happen during the ballot?,Anong mga problema an puwedeng mangyari durante sa balota?,Anong mga problema an puwedeng mangyari durante sa balota?,Train
+135,EL0136,How can people prepare for the ballot?,Paano makakapreparar an mga tawo para sa balota?,Inano makakapreparar an mga taho para sa balota?,Train
+136,EL0137,Should everyone understand the ballot?,Dapat daw na aram kan gabos an manungod sa balota?,Dapat daw na aram kan gabos an tungkol sa balota?,Test
+137,EL0138,What is the purpose of the ballot?,Ano an katuyuhan balota?,Ano an katuyuhan balota?,Test
+138,EL0139,Who can participate in the ballot?,Siisay an puwedeng makikilahok sa balota?,Sino an puwedeng makikilahok sa balota?,Train
+139,EL0140,How can we keep the ballot fair?,Paano ta mapapanatiling patas balota?,Inano ta mapapanatiling patas balota?,Test
+140,EL0141,What information is needed for the ballot?,Anong impormasyon an kaipuhan para sa balota?,Anong impormasyon an kaipuhan para sa balota?,Train
+141,EL0142,Can technology improve the ballot?,Maaari daw na mapauswag kan teknolohiya balota?,Maaari daw na mapauswag kan teknolohiya balota?,Test
+142,EL0143,How does the ballot affect the community?,Paano naaapektaran kan balota an komunidad?,Inano naaapektaran kan balota an komunidad?,Train
+143,EL0144,What are the duties of people involved in the ballot?,Ano an mga obligasyon kan mga tawo na kabali sa balota?,Ano an mga obligasyon kan mga taho na kabali sa balota?,Train
+144,EL0145,How can we avoid problems during the ballot?,Paano ta maiiwasan an mga problema durante sa balota?,Inano ta maiiwasan an mga problema durante sa balota?,Train
+145,EL0146,Is it important to follow the rules about the ballot?,Importante daw na sunodon an mga patakaran manungod sa balota?,Importante daw na sunodon an mga patakaran tungkol sa balota?,Train
+146,EL0147,What can young people do about the ballot?,Ano an puwedeng gibohon kan mga hoben manungod sa balota?,Ano an puwedeng gibohon kan mga bata tungkol sa balota?,Train
+147,EL0148,How can voters make good decisions about the ballot?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa balota?,Inano makakagibo nin magayon na desisyon an mga botante tungkol sa balota?,Train
+148,EL0149,What makes the ballot successful?,Ano an makakatuwang para magin matagumpay balota?,Ano an makakatabang para magin matagumpay balota?,Train
+149,EL0150,How can we protect the ballot?,Paano ta mapoprotektaran balota?,Inano ta mapoprotektaran balota?,Train
+150,EL0151,Why is the campaign important?,Taano ta importante kampanya?,Tayon ta importante kampanya?,Train
+151,EL0152,Who is responsible for the campaign?,Siisay an responsable para sa kampanya?,Sino an responsable para sa kampanya?,Train
+152,EL0153,When does the campaign happen?,Kasuarin nangyayari kampanya?,Kaano nangyayari kampanya?,Train
+153,EL0154,Where can people learn about the campaign?,Taga sain makakaaram an mga tawo manungod sa kampanya?,Taga siin makakaaram an mga taho tungkol sa kampanya?,Train
+154,EL0155,How does the campaign work?,Paano naggigibo kampanya?,Inano naggigibo kampanya?,Train
+155,EL0156,Can the campaign help the community?,Makakatuwang daw sa komunidad kampanya?,Makakatabang daw sa komunidad kampanya?,Validation
+156,EL0157,What should voters know about the campaign?,Ano an dapat maaraman kan mga botante manungod sa kampanya?,Ano an dapat maaraman kan mga botante tungkol sa kampanya?,Train
+157,EL0158,Is the campaign important for democracy?,Importante daw kampanya para sa demokrasya?,Importante daw kampanya para sa demokrasya?,Train
+158,EL0159,How can we improve the campaign?,Paano ta mapapauswag kampanya?,Inano ta mapapauswag kampanya?,Validation
+159,EL0160,What problems can happen during the campaign?,Anong mga problema an puwedeng mangyari durante sa kampanya?,Anong mga problema an puwedeng mangyari durante sa kampanya?,Train
+160,EL0161,How can people prepare for the campaign?,Paano makakapreparar an mga tawo para sa kampanya?,Inano makakapreparar an mga taho para sa kampanya?,Train
+161,EL0162,Should everyone understand the campaign?,Dapat daw na aram kan gabos an manungod sa kampanya?,Dapat daw na aram kan gabos an tungkol sa kampanya?,Train
+162,EL0163,What is the purpose of the campaign?,Ano an katuyuhan kampanya?,Ano an katuyuhan kampanya?,Train
+163,EL0164,Who can participate in the campaign?,Siisay an puwedeng makikilahok sa kampanya?,Sino an puwedeng makikilahok sa kampanya?,Train
+164,EL0165,How can we keep the campaign fair?,Paano ta mapapanatiling patas kampanya?,Inano ta mapapanatiling patas kampanya?,Train
+165,EL0166,What information is needed for the campaign?,Anong impormasyon an kaipuhan para sa kampanya?,Anong impormasyon an kaipuhan para sa kampanya?,Test
+166,EL0167,Can technology improve the campaign?,Maaari daw na mapauswag kan teknolohiya kampanya?,Maaari daw na mapauswag kan teknolohiya kampanya?,Train
+167,EL0168,How does the campaign affect the community?,Paano naaapektaran kan kampanya an komunidad?,Inano naaapektohan kan kampanya an komunidad?,Train
+168,EL0169,What are the duties of people involved in the campaign?,Ano an mga obligasyon kan mga tawo na kabali sa kampanya?,Ano an mga obligasyon kan mga taho na kabali sa kampanya?,Test
+169,EL0170,How can we avoid problems during the campaign?,Paano ta maiiwasan an mga problema durante sa kampanya?,Inano ta maiiwasan an mga problema durante sa kampanya?,Train
+170,EL0171,Is it important to follow the rules about the campaign?,Importante daw na sunodon an mga patakaran manungod sa kampanya?,Importante daw na sunodon an mga patakaran tungkol sa kampanya?,Train
+171,EL0172,What can young people do about the campaign?,Ano an puwedeng gibohon kan mga hoben manungod sa kampanya?,Ano an puwedeng gibohon kan mga bata tungkol sa kampanya?,Train
+172,EL0173,How can voters make good decisions about the campaign?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa kampanya?,Inano makakagibo nin magayon na desisyon an mga botante tungkol sa kampanya?,Train
+173,EL0174,What makes the campaign successful?,Ano an makakatuwang para magin matagumpay kampanya?,Ano an makakatabang para magin matagumpay kampanya?,Train
+174,EL0175,How can we protect the campaign?,Paano ta mapoprotektaran kampanya?,Inano ta mapoprotektaran kampanya?,Validation
+175,EL0176,Why is election results important?,Taano ta importante mga resulta kan eleksyon?,Tayon ta importante mga resulta kan eleksyon?,Train
+176,EL0177,Who is responsible for election results?,Siisay an responsable para sa mga resulta kan eleksyon?,Sino an responsable para sa mga resulta kan eleksyon?,Train
+177,EL0178,When does election results happen?,Kasuarin nangyayari mga resulta kan eleksyon?,Kaano nangyayari mga resulta kan eleksyon?,Train
+178,EL0179,Where can people learn about election results?,Taga sain makakaaram an mga tawo manungod sa mga resulta kan eleksyon?,Taga siin makakaaram an mga taho tungkol sa mga resulta kan eleksyon?,Train
+179,EL0180,How does election results work?,Paano naggigibo mga resulta kan eleksyon?,Inano naggigibo mga resulta kan eleksyon?,Train
+180,EL0181,Can election results help the community?,Makakatuwang daw sa komunidad mga resulta kan eleksyon?,Makakatabang daw sa komunidad mga resulta kan eleksyon?,Train
+181,EL0182,What should voters know about election results?,Ano an dapat maaraman kan mga botante manungod sa mga resulta kan eleksyon?,Ano an dapat maaraman kan mga botante tungkol sa mga resulta kan eleksyon?,Train
+182,EL0183,Is election results important for democracy?,Importante daw mga resulta kan eleksyon para sa demokrasya?,Importante daw mga resulta kan eleksyon para sa demokrasya?,Train
+183,EL0184,How can we improve election results?,Paano ta mapapauswag mga resulta kan eleksyon?,Inano ta mapapauswag mga resulta kan eleksyon?,Train
+184,EL0185,What problems can happen during election results?,Anong mga problema an puwedeng mangyari durante sa mga resulta kan eleksyon?,Anong mga problema an puwedeng mangyari durante sa mga resulta kan eleksyon?,Test
+185,EL0186,How can people prepare for election results?,Paano makakapreparar an mga tawo para sa mga resulta kan eleksyon?,Inano makakapreparar an mga tawo para sa mga resulta kan eleksyon?,Train
+186,EL0187,Should everyone understand election results?,Dapat daw na aram kan gabos an manungod sa mga resulta kan eleksyon?,Dapat daw na aram kan gabos an manungod sa mga resulta kan eleksyon?,Train
+187,EL0188,What is the purpose of election results?,Ano an katuyuhan mga resulta kan eleksyon?,Ano an katuyuhan mga resulta kan eleksyon?,Train
+188,EL0189,Who can participate in election results?,Siisay an puwedeng makikilahok sa mga resulta kan eleksyon?,Sino an puwedeng makikilahok sa mga resulta kan eleksyon?,Train
+189,EL0190,How can we keep election results fair?,Paano ta mapapanatiling patas mga resulta kan eleksyon?,Inano ta mapapanatiling patas mga resulta kan eleksyon?,Train
+190,EL0191,What information is needed for election results?,Anong impormasyon an kaipuhan para sa mga resulta kan eleksyon?,Anong impormasyon an kaipuhan para sa mga resulta kan eleksyon?,Train
+191,EL0192,Can technology improve election results?,Maaari daw na mapauswag kan teknolohiya mga resulta kan eleksyon?,Maaari daw na mapauswag kan teknolohiya mga resulta kan eleksyon?,Train
+192,EL0193,How does election results affect the community?,Paano naaapektaran kan mga resulta kan eleksyon an komunidad?,Paano naaapektuhan kan mga resulta kan eleksyon an komunidad?,Test
+193,EL0194,What are the duties of people involved in election results?,Ano an mga obligasyon kan mga tawo na kabali sa mga resulta kan eleksyon?,Ano an mga obligasyon kan mga taho na kabali sa mga resulta kan eleksyon?,Train
+194,EL0195,How can we avoid problems during election results?,Paano ta maiiwasan an mga problema durante sa mga resulta kan eleksyon?,Inano ta maiiwasan an mga problema durante sa mga resulta kan eleksyon?,Train
+195,EL0196,Is it important to follow the rules about election results?,Importante daw na sunodon an mga patakaran manungod sa mga resulta kan eleksyon?,Importante daw na sunodon an mga patakaran tungkol sa mga resulta kan eleksyon?,Train
+196,EL0197,What can young people do about election results?,Ano an puwedeng gibohon kan mga hoben manungod sa mga resulta kan eleksyon?,Ano an puwedeng gibohon kan mga bata tungkol sa mga resulta kan eleksyon?,Validation
+197,EL0198,How can voters make good decisions about election results?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa mga resulta kan eleksyon?,Inano makakagibo nin marhay na desisyon an mga botante tungkol sa mga resulta kan eleksyon?,Train
+198,EL0199,What makes election results successful?,Ano an makakatabang para magin matagumpay mga resulta kan eleksyon?,Ano an makakatabang para magin matagumpay mga resulta kan eleksyon?,Validation
+199,EL0200,How can we protect election results?,Paano ta mapoprotektaran mga resulta kan eleksyon?,Inano ta mapoprotektaran mga resulta kan eleksyon?,Test
+200,EL0201,Why is vote counting important?,Taano ta importante pagbilang kan boto?,Tayon ta importante pagbilang kan boto?,Train
+201,EL0202,Who is responsible for vote counting?,Siisay an responsable para sa pagbilang kan boto?,Sino responsable para sa pagbilang kan boto?,Train
+202,EL0203,When does vote counting happen?,Kasuarin nangyayari pagbilang kan boto?,Kasuarin nangyayari pagbilang kan boto?,Train
+203,EL0204,Where can people learn about vote counting?,Taga sain makakaaram an mga tawo manungod sa pagbilang kan boto?,Taga sain makakaaram an mga tawo tungkol sa pagbilang kan boto?,Train
+204,EL0205,How does vote counting work?,Paano naggigibo pagbilang kan boto?,Inano naggigibo pagbilang kan boto?,Validation
+205,EL0206,Can vote counting help the community?,Makatuwangh daw sa komunidad pagbilang kan boto?,Makakatabang daw sa komunidad pagbilang kan boto?,Train
+206,EL0207,What should voters know about vote counting?,Ano an dapat maaraman kan mga botante manungod sa pagbilang kan boto?,Ano an dapat maaraman kan mga botante tungkol sa pagbilang kan boto?,Train
+207,EL0208,Is vote counting important for democracy?,Importante daw pagbilang kan boto para sa demokrasya?,Importante daw pagbilang kan boto para sa demokrasya?,Train
+208,EL0209,How can we improve vote counting?,Paano ta mapapauswag pagbilang kan boto?,Inano ta mapapauswag pagbilang kan boto?,Test
+209,EL0210,What problems can happen during vote counting?,Anong mga problema an puwedeng mangyari durante sa pagbilang kan boto?,Anong mga problema an puwedeng mangyari durante sa pagbilang kan boto?,Test
+210,EL0211,How can people prepare for vote counting?,Paano makakapreparar an mga tawo para sa pagbilang kan boto?,Inano makakapreparar an mga tawo para sa pagbilang kan boto?,Test
+211,EL0212,Should everyone understand vote counting?,Dapat daw na aram kan gabos an manungod sa pagbilang kan boto?,Dapat daw na aram kan gabos an tungkol sa pagbilang kan boto?,Validation
+212,EL0213,What is the purpose of vote counting?,Ano an katuyuhan pagbilang kan boto?,Ano an katuyuhan pagbilang kan boto?,Train
+213,EL0214,Who can participate in vote counting?,Siisay an puwedeng makikilahok sa pagbilang kan boto?,Sino puwedeng makikilahok sa pagbilang kan boto?,Test
+214,EL0215,How can we keep vote counting fair?,Paano ta mapapanatiling patas pagbilang kan boto?,Inano ta mapapanatiling patas pagbilang kan boto?,Train
+215,EL0216,What information is needed for vote counting?,Anong impormasyon an kaipuhan para sa pagbilang kan boto?,Anong impormasyon an kaipuhan para sa pagbilang kan boto?,Test
+216,EL0217,Can technology improve vote counting?,Maaari daw na mapauswag kan teknolohiya pagbilang kan boto?,Maaari daw na mapauswag kan teknolohiya pagbilang kan boto?,Train
+217,EL0218,How does vote counting affect the community?,Paano naaapektaran kan pagbilang kan boto an komunidad?,Inano naaapektaran kan pagbilang kan boto an komunidad?,Train
+218,EL0219,What are the duties of people involved in vote counting?,Ano an mga obligasyon kan mga tawo na kabali sa pagbilang kan boto?,Ano an mga obligasyon kan mga tawo na kabali sa pagbilang kan boto?,Test
+219,EL0220,How can we avoid problems during vote counting?,Paano ta maiiwasan an mga problema durante sa pagbilang kan boto?,Inano ta maiiwasan an mga problema durante sa pagbilang kan boto?,Train
+220,EL0221,Is it important to follow the rules about vote counting?,Importante daw na sunodon an mga patakaran manungod sa pagbilang kan boto?,Importante daw na sunodon an mga patakaran tungkol sa pagbilang kan boto?,Train
+221,EL0222,What can young people do about vote counting?,Ano an puwedeng gibohon kan mga hoben manungod sa pagbilang kan boto?,Ano an puwedeng gibohon kan mga bata tungkol sa pagbilang kan boto?,Validation
+222,EL0223,How can voters make good decisions about vote counting?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa pagbilang kan boto?,Paano makakagibo nin marhay na desisyon an mga botante tungkol sa pagbilang kan boto?,Train
+223,EL0224,What makes vote counting successful?,Ano an makatuwang para magin matagumpay pagbilang kan boto?,Ano an makakatabang para magin matagumpay pagbilang kan boto?,Train
+224,EL0225,How can we protect vote counting?,Paano ta mapoprotektaran pagbilang kan boto?,Inano ta mapoprotektaran pagbilang kan boto?,Train
+225,EL0226,Why is voter registration important?,Taano ta importante rehistro kan mga botante?,Taano ta importante rehistro kan mga botante?,Train
+226,EL0227,Who is responsible for voter registration?,Siisay an responsable para sa rehistro kan mga botante?,Sino an responsable para sa rehistro kan mga botante?,Train
+227,EL0228,When does voter registration happen?,Kasuarin nangyayari rehistro kan mga botante?,Kasuarin nangyayari rehistro kan mga botante?,Test
+228,EL0229,Where can people learn about voter registration?,Taga sain makakaaram an mga tawo manungod sa rehistro kan mga botante?,Taga sain makakaaram an mga tawo tungkol sa rehistro kan mga botante?,Train
+229,EL0230,How does voter registration work?,Paano naggigibo rehistro kan mga botante?,Inano naggigibo rehistro kan mga botante?,Train
+230,EL0231,Can voter registration help the community?,Makatuwang daw sa komunidad rehistro kan mga botante?,Makakatabang daw sa komunidad rehistro kan mga botante?,Train
+231,EL0232,What should voters know about voter registration?,Ano an dapat maaraman kan mga botante manungod sa rehistro kan mga botante?,Ano an dapat maaraman kan mga botante tungkol sa rehistro kan mga botante?,Validation
+232,EL0233,Is voter registration important for democracy?,Importante daw rehistro kan mga botante para sa demokrasya?,Importante daw rehistro kan mga botante para sa demokrasya?,Train
+233,EL0234,How can we improve voter registration?,Paano ta mapapauswag rehistro kan mga botante?,Inano ta mapapauswag rehistro kan mga botante?,Train
+234,EL0235,What problems can happen during voter registration?,Anong mga problema an puwedeng mangyari durante sa rehistro kan mga botante?,Anong mga problema an puwedeng mangyari durante sa rehistro kan mga botante?,Train
+235,EL0236,How can people prepare for voter registration?,Paano makakapreparar an mga tawo para sa rehistro kan mga botante?,Inano makakapreparar an mga tawo para sa rehistro kan mga botante?,Test
+236,EL0237,Should everyone understand voter registration?,Dapat daw na aram kan gabos an manungod sa rehistro kan mga botante?,Dapat daw na aram kan gabos an tungkol sa rehistro kan mga botante?,Train
+237,EL0238,What is the purpose of voter registration?,Ano an katuyuhan rehistro kan mga botante?,Ano an katuyuhan rehistro kan mga botante?,Test
+238,EL0239,Who can participate in voter registration?,Siisay an puwedeng makikilahok sa rehistro kan mga botante?,Sino an puwedeng makikilahok sa rehistro kan mga botante?,Train
+239,EL0240,How can we keep voter registration fair?,Paano ta mapapanatiling patas rehistro kan mga botante?,Inano ta mapapanatiling patas rehistro kan mga botante?,Test
+240,EL0241,What information is needed for voter registration?,Anong impormasyon an kaipuhan para sa rehistro kan mga botante?,Anong impormasyon an kaipuhan para sa rehistro kan mga botante?,Train
+241,EL0242,Can technology improve voter registration?,Maaari daw na mapauswag kan teknolohiya rehistro kan mga botante?,Maaari daw na mapauswag kan teknolohiya rehistro kan mga botante?,Train
+242,EL0243,How does voter registration affect the community?,Paano naaapektaran kan rehistro kan mga botante an komunidad?,Inano naaapektaran kan rehistro kan mga botante an komunidad?,Train
+243,EL0244,What are the duties of people involved in voter registration?,Ano an mga obligasyon kan mga tawo na kabali sa rehistro kan mga botante?,Ano an mga obligasyon kan mga taho na kabali sa rehistro kan mga botante?,Train
+244,EL0245,How can we avoid problems during voter registration?,Paano ta maiiwasan an mga problema durante sa rehistro kan mga botante?,Inano ta maiiwasan an mga problema durante sa rehistro kan mga botante?,Test
+245,EL0246,Is it important to follow the rules about voter registration?,Importante daw na sunodon an mga patakaran manungod sa rehistro kan mga botante?,Importante daw na sunodon an mga patakaran tungkol sa rehistro kan mga botante?,Train
+246,EL0247,What can young people do about voter registration?,Ano an puwedeng gibohon kan mga hoben manungod sa rehistro kan mga botante?,Ano an puwedeng gibohon kan mga bata tungkol sa rehistro kan mga botante?,Train
+247,EL0248,How can voters make good decisions about voter registration?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa rehistro kan mga botante?,Inano makakagibo nin marhay na desisyon an mga botante tungkol sa rehistro kan mga botante?,Validation
+248,EL0249,What makes voter registration successful?,Ano an makakatabang para magin matagumpay rehistro kan mga botante?,Ano an makakatabang para magin matagumpay rehistro kan mga botante?,Train
+249,EL0250,How can we protect voter registration?,Paano ta mapoprotektaran rehistro kan mga botante?,Inano ta mapoprotektaran rehistro kan mga botante?,Validation
+250,EL0251,Why is local elections important?,Taano ta importante lokal na eleksyon?,Taano ta importante lokal na eleksyon?,Validation
+251,EL0252,Who is responsible for local elections?,Siisay an responsable para sa lokal na eleksyon?,Sino an responsable para sa lokal na eleksyon?,Train
+252,EL0253,When does local elections happen?,Kasuarin nangyayari lokal na eleksyon?,Kasuarin nangyayari lokal na eleksyon?,Train
+253,EL0254,Where can people learn about local elections?,Taga sain makakaaram an mga tawo manungod sa lokal na eleksyon?,Taga sain makakaaram an mga tawo tungkol sa lokal na eleksyon?,Train
+254,EL0255,How does local elections work?,Paano naggigibo lokal na eleksyon?,Inano naggigibo lokal na eleksyon?,Test
+255,EL0256,Can local elections help the community?,Makatuwang daw sa komunidad lokal na eleksyon?,Makakatabang daw sa komunidad lokal na eleksyon?,Train
+256,EL0257,What should voters know about local elections?,Ano an dapat maaraman kan mga botante manungod sa lokal na eleksyon?,Ano an dapat maaraman kan mga botante sa lokal na eleksyon?,Validation
+257,EL0258,Is local elections important for democracy?,Importante daw lokal na eleksyon para sa demokrasya?,Importante daw lokal na eleksyon para sa demokrasya?,Train
+258,EL0259,How can we improve local elections?,Paano ta mapapauswag lokal na eleksyon?,Inano ta mapapauswag lokal na eleksyon?,Train
+259,EL0260,What problems can happen during local elections?,Anong mga problema an puwedeng mangyari durante sa lokal na eleksyon?,Anong mga problema an puwedeng mangyari durante sa lokal na eleksyon?,Test
+260,EL0261,How can people prepare for local elections?,Paano makakapreparar an mga tawo para sa lokal na eleksyon?,Inano makakapreparar an mga tawo para sa lokal na eleksyon?,Validation
+261,EL0262,Should everyone understand local elections?,Dapat daw na aram kan gabos an manungod sa lokal na eleksyon?,Dapat daw na aram kan gabos an tungkol sa lokal na eleksyon?,Validation
+262,EL0263,What is the purpose of local elections?,Ano an katuyuhan lokal na eleksyon?,Ano an katuyuhan lokal na eleksyon?,Train
+263,EL0264,Who can participate in local elections?,Siisay an puwedeng makikilahok sa lokal na eleksyon?,Sino an puwedeng makikilahok sa lokal na eleksyon?,Train
+264,EL0265,How can we keep local elections fair?,Paano ta mapapanatiling patas lokal na eleksyon?,Inano ta mapapanatiling patas lokal na eleksyon?,Train
+265,EL0266,What information is needed for local elections?,Anong impormasyon an kaipuhan para sa lokal na eleksyon?,Anong impormasyon an kaipuhan para sa lokal na eleksyon?,Test
+266,EL0267,Can technology improve local elections?,Maaari daw na mapauswag kan teknolohiya lokal na eleksyon?,Maaari daw na mapauswag kan teknolohiya lokal na eleksyon?,Validation
+267,EL0268,How does local elections affect the community?,Paano naaapektaran kan lokal na eleksyon an komunidad?,Inano naaapektaran kan lokal na eleksyon an komunidad?,Train
+268,EL0269,What are the duties of people involved in local elections?,Ano an mga obligasyon kan mga tawo na kabali sa lokal na eleksyon?,Ano an mga obligasyon kan mga tawo na kabali sa lokal na eleksyon?,Train
+269,EL0270,How can we avoid problems during local elections?,Paano ta maiiwasan an mga problema durante sa lokal na eleksyon?,Inano ta maiiwasan an mga problema durante sa lokal na eleksyon?,Train
+270,EL0271,Is it important to follow the rules about local elections?,Importante daw na sunodon an mga patakaran manungod sa lokal na eleksyon?,Importante daw na sunodon an mga patakaran tungkol sa lokal na eleksyon?,Train
+271,EL0272,What can young people do about local elections?,Ano an puwedeng gibohon kan mga hoben manungod sa lokal na eleksyon?,Ano an puwedeng gibohon kan mga hoben tungkol sa lokal na eleksyon?,Train
+272,EL0273,How can voters make good decisions about local elections?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa lokal na eleksyon?,Inano makakagibo nin marhay na desisyon an mga botante manungod sa lokal na eleksyon?,Train
+273,EL0274,What makes local elections successful?,Ano an makakatabang para magin matagumpay lokal na eleksyon?,Ano an makakatabang para magin matagumpay lokal na eleksyon?,Train
+274,EL0275,How can we protect local elections?,Paano ta mapoprotektaran lokal na eleksyon?,Inano ta mapoprotektaran lokal na eleksyon?,Train
+275,EL0276,Why is national elections important?,Taano ta importante pambansang eleksyon?,Taano ta importante pambansang eleksyon?,Test
+276,EL0277,Who is responsible for national elections?,Siisay an responsable para sa pambansang eleksyon?,Sino an responsable para sa pambansang eleksyon?,Train
+277,EL0278,When does national elections happen?,Kasuarin nangyayari pambansang eleksyon?,Kasuarin nangyayari pambansang eleksyon?,Test
+278,EL0279,Where can people learn about national elections?,Taga sain makakaaram an mga tawo manungod sa pambansang eleksyon?,Taga sain makakaaram an mga tawo tungkol sa pambansang eleksyon?,Train
+279,EL0280,How does national elections work?,Paano naggigibo pambansang eleksyon?,Inano naggigibo pambansang eleksyon?,Train
+280,EL0281,Can national elections help the community?,Makakatabang daw sa komunidad pambansang eleksyon?,Makakatabang daw sa komunidad pambansang eleksyon?,Test
+281,EL0282,What should voters know about national elections?,Ano an dapat maaraman kan mga botante manungod sa pambansang eleksyon?,Ano an dapat maaraman kan mga botante tungkol sa pambansang eleksyon?,Test
+282,EL0283,Is national elections important for democracy?,Importante daw pambansang eleksyon para sa demokrasya?,Importante daw pambansang eleksyon para sa demokrasya?,Train
+283,EL0284,How can we improve national elections?,Paano ta mapapauswag pambansang eleksyon?,Inano ta mapapauswag pambansang eleksyon?,Train
+284,EL0285,What problems can happen during national elections?,Anong mga problema an puwedeng mangyari durante sa pambansang eleksyon?,Anong mga problema an puwedeng mangyari durante sa pambansang eleksyon?,Train
+285,EL0286,How can people prepare for national elections?,Paano makakapreparar an mga tawo para sa pambansang eleksyon?,Inano makakapreparar an mga tawo para sa pambansang eleksyon?,Train
+286,EL0287,Should everyone understand national elections?,Dapat daw na aram kan gabos an manungod sa pambansang eleksyon?,Dapat daw na aram kan gabos an tungkol sa pambansang eleksyon?,Test
+287,EL0288,What is the purpose of national elections?,Ano an katuyuhan pambansang eleksyon?,Ano an katuyuhan pambansang eleksyon?,Train
+288,EL0289,Who can participate in national elections?,Siisay an puwedeng makikilahok sa pambansang eleksyon?,Sino an puwedeng makikilahok sa pambansang eleksyon?,Train
+289,EL0290,How can we keep national elections fair?,Paano ta mapapanatiling patas pambansang eleksyon?,Inano ta mapapanatiling patas pambansang eleksyon?,Test
+290,EL0291,What information is needed for national elections?,Anong impormasyon an kaipuhan para sa pambansang eleksyon?,Anong impormasyon an kaipuhan para sa pambansang eleksyon?,Test
+291,EL0292,Can technology improve national elections?,Maaari daw na mapauswag kan teknolohiya pambansang eleksyon?,Maaari daw na mapauswag kan teknolohiya pambansang eleksyon?,Train
+292,EL0293,How does national elections affect the community?,Paano naaapektaran kan pambansang eleksyon an komunidad?,Inano naaapektaran kan pambansang eleksyon an komunidad?,Test
+293,EL0294,What are the duties of people involved in national elections?,Ano an mga obligasyon kan mga tawo na kabali sa pambansang eleksyon?,Ano an mga obligasyon kan mga tawo na kabali sa pambansang eleksyon?,Train
+294,EL0295,How can we avoid problems during national elections?,Paano ta maiiwasan an mga problema durante sa pambansang eleksyon?,Inano ta maiiwasan an mga problema durante sa pambansang eleksyon?,Test
+295,EL0296,Is it important to follow the rules about national elections?,Importante daw na sunodon an mga patakaran manungod sa pambansang eleksyon?,Importante daw na sunodon an mga patakaran tungkol sa pambansang eleksyon?,Train
+296,EL0297,What can young people do about national elections?,Ano an puwedeng gibohon kan mga hoben manungod sa pambansang eleksyon?,Ano an puwedeng gibohon kan mga bata tungkol sa pambansang eleksyon?,Test
+297,EL0298,How can voters make good decisions about national elections?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa pambansang eleksyon?,Paano makakagibo nin magayon na desisyon an mga botante tungkol sa pambansang eleksyon?,Train
+298,EL0299,What makes national elections successful?,Ano an makakatuwang para magin matagumpay pambansang eleksyon?,Ano an makakatabang para magin matagumpay pambansang eleksyon?,Validation
+299,EL0300,How can we protect national elections?,Paano ta mapoprotektaran pambansang eleksyon?,Inano ta mapoprotektaran pambansang eleksyon?,Validation
+300,EL0301,Why is young voters important?,Taano ta importante mga hoben na botante?,Tayon ta importante mga bata na botante?,Train
+301,EL0302,Who is responsible for young voters?,Siisay an responsable para sa mga hoben na botante?,Sino an responsable para sa mga bata na botante?,Train
+302,EL0303,When does young voters happen?,Kasuarin nangyayari mga hoben na botante?,Kaano nangyayari mga bata na botante?,Train
+303,EL0304,Where can people learn about young voters?,Taga sain makakaaram an mga tawo manungod sa mga hoben na botante?,Taga sain makakaaram an mga tawo manungod sa mga hoben na botante?,Train
+304,EL0305,How does young voters work?,Paano naggigibo mga hoben na botante?,Paano naggigibo mga hoben na botante?,Train
+305,EL0306,Can young voters help the community?,Makakatuwang daw sa komunidad mga hoben na botante?,Makakatabang daw sa komunidad mga bata na botante?,Validation
+306,EL0307,What should voters know about young voters?,Ano an dapat maaraman kan mga botante manungod sa mga hoben na botante?,Ano an dapat maaraman kan mga botante tungkol sa mga hoben na botante?,Validation
+307,EL0308,Is young voters important for democracy?,Importante daw mga hoben na botante para sa demokrasya?,Importante daw mga bata na botante para sa demokrasya?,Test
+308,EL0309,How can we improve young voters?,Paano ta mapapauswag mga hoben na botante?,Inano ta mapapauswag mga bata na botante?,Train
+309,EL0310,What problems can happen during young voters?,Anong mga problema an puwedeng mangyari durante sa mga hoben na botante?,Anong mga problema an puwedeng mangyari durante sa mga bata na botante?,Validation
+310,EL0311,How can people prepare for young voters?,Paano makakapreparar an mga tawo para sa mga hoben na botante?,Paano makakapreparar an mga taho para sa mga bata na botante?,Validation
+311,EL0312,Should everyone understand young voters?,Dapat daw na aram kan gabos an manungod sa mga hoben na botante?,Dapat daw na aram kan gabos an tungkol sa mga bata na botante?,Train
+312,EL0313,What is the purpose of young voters?,Ano an katuyuhan mga hoben na botante?,Ano an katuyuhan mga bata na botante?,Test
+313,EL0314,Who can participate in young voters?,Siisay an puwedeng makikilahok sa mga hoben na botante?,Sino an puwedeng makikilahok sa mga bata na botante?,Train
+314,EL0315,How can we keep young voters fair?,Paano ta mapapanatiling patas mga hoben na botante?,Inano ta mapapanatiling patas mga bata na botante?,Test
+315,EL0316,What information is needed for young voters?,Anong impormasyon an kaipuhan para sa mga hoben na botante?,Anong impormasyon an kaipuhan para sa mga bata na botante?,Train
+316,EL0317,Can technology improve young voters?,Maaari daw na mapauswag kan teknolohiya mga hoben na botante?,Maaari daw na mapauswag kan teknolohiya mga bata na botante?,Train
+317,EL0318,How does young voters affect the community?,Paano naaapektaran kan mga hoben na botante an komunidad?,Paano naaapektuhan kan mga hoben na botante an komunidad?,Train
+318,EL0319,What are the duties of people involved in young voters?,Ano an mga obligasyon kan mga tawo na kabali sa mga hoben na botante?,Ano an mga obligasyon kan mga taho na kabali sa mga bata na botante?,Test
+319,EL0320,How can we avoid problems during young voters?,Paano ta maiiwasan an mga problema durante sa mga hoben na botante?,Inano ta maiiwasan an mga problema durante sa mga bata na botante?,Test
+320,EL0321,Is it important to follow the rules about young voters?,Importante daw na sunodon an mga patakaran manungod sa mga hoben na botante?,Importante daw na sunodon an mga patakaran tungkol sa mga bata na botante?,Train
+321,EL0322,What can young people do about young voters?,Ano an puwedeng gibohon kan mga hoben manungod sa mga hoben na botante?,Ano an puwedeng gibohon kan mga bata tungkol sa mga bata na botante?,Validation
+322,EL0323,How can voters make good decisions about young voters?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa mga hoben na botante?,Inano makakagibo nin magayon na desisyon an mga botante tungkol sa mga bata na botante?,Train
+323,EL0324,What makes young voters successful?,Ano an makakatuwang para magin matagumpay mga hoben na botante?,Ano an makakatabang para magin matagumpay mga bata na botante?,Validation
+324,EL0325,How can we protect young voters?,Paano ta mapoprotektaran mga hoben na botante?,Inano ta mapoprotektaran mga bata na botante?,Train
+325,EL0326,Why is election officers important?,Taano ta importante mga opisyal kan eleksyon?,Tayon ta importante mga opisyal kan eleksyon?,Train
+326,EL0327,Who is responsible for election officers?,Siisay an responsable para sa mga opisyal kan eleksyon?,Sino an responsable para sa mga opisyal kan eleksyon?,Train
+327,EL0328,When does election officers happen?,Kasuarin nangyayari mga opisyal kan eleksyon?,Kaano nangyayari mga opisyal kan eleksyon?,Validation
+328,EL0329,Where can people learn about election officers?,Taga sain makakaaram an mga tawo manungod sa mga opisyal kan eleksyon?,Taga siin makakaaram an mga taho tungkol sa mga opisyal kan eleksyon?,Validation
+329,EL0330,How does election officers work?,Paano naggigibo mga opisyal kan eleksyon?,Inano naggigibo mga opisyal kan eleksyon?,Train
+330,EL0331,Can election officers help the community?,Makakatuwang daw sa komunidad mga opisyal kan eleksyon?,Makakatabang daw sa komunidad mga opisyal kan eleksyon?,Train
+331,EL0332,What should voters know about election officers?,Ano an dapat maaraman kan mga botante manungod sa mga opisyal kan eleksyon?,Ano an dapat maaraman kan mga botante tungkol sa mga opisyal kan eleksyon?,Test
+332,EL0333,Is election officers important for democracy?,Importante daw mga opisyal kan eleksyon para sa demokrasya?,Importante daw mga opisyal kan eleksyon para sa demokrasya?,Test
+333,EL0334,How can we improve election officers?,Paano ta mapapauswag mga opisyal kan eleksyon?,Inano ta mapapauswag mga opisyal kan eleksyon?,Test
+334,EL0335,What problems can happen during election officers?,Anong mga problema an puwedeng mangyari durante sa mga opisyal kan eleksyon?,Anong mga problema an puwedeng mangyari durante sa mga opisyal kan eleksyon?,Train
+335,EL0336,How can people prepare for election officers?,Paano makakapreparar an mga tawo para sa mga opisyal kan eleksyon?,Inano makakapreparar an mga taho para sa mga opisyal kan eleksyon?,Train
+336,EL0337,Should everyone understand election officers?,Dapat daw na aram kan gabos an manungod sa mga opisyal kan eleksyon?,Dapat daw na aram kan gabos an tungkol sa mga opisyal kan eleksyon?,Train
+337,EL0338,What is the purpose of election officers?,Ano an katuyuhan mga opisyal kan eleksyon?,Ano an katuyuhan mga opisyal kan eleksyon?,Train
+338,EL0339,Who can participate in election officers?,Siisay an puwedeng makikilahok sa mga opisyal kan eleksyon?,Sino an puwedeng makikilahok sa mga opisyal kan eleksyon?,Train
+339,EL0340,How can we keep election officers fair?,Paano ta mapapanatiling patas mga opisyal kan eleksyon?,Inano ta mapapanatiling patas mga opisyal kan eleksyon?,Train
+340,EL0341,What information is needed for election officers?,Anong impormasyon an kaipuhan para sa mga opisyal kan eleksyon?,Anong impormasyon an kaipuhan para sa mga opisyal kan eleksyon?,Train
+341,EL0342,Can technology improve election officers?,Maaari daw na mapauswag kan teknolohiya mga opisyal kan eleksyon?,Maaari daw na mapauswag kan teknolohiya mga opisyal kan eleksyon?,Train
+342,EL0343,How does election officers affect the community?,Paano naaapektaran kan mga opisyal kan eleksyon an komunidad?,Inano naaapektohan kan mga opisyal kan eleksyon an komunidad?,Train
+343,EL0344,What are the duties of people involved in election officers?,Ano an mga obligasyon kan mga tawo na kabali sa mga opisyal kan eleksyon?,Ano an mga obligasyon kan mga taho na kabali sa mga opisyal kan eleksyon?,Train
+344,EL0345,How can we avoid problems during election officers?,Paano ta maiiwasan an mga problema durante sa mga opisyal kan eleksyon?,Inano ta maiiwasan an mga problema durante sa mga opisyal kan eleksyon?,Test
+345,EL0346,Is it important to follow the rules about election officers?,Importante daw na sunodon an mga patakaran manungod sa mga opisyal kan eleksyon?,Importante daw na sunodon an mga patakaran tungkol sa mga opisyal kan eleksyon?,Train
+346,EL0347,What can young people do about election officers?,Ano an puwedeng gibohon kan mga hoben manungod sa mga opisyal kan eleksyon?,Ano an puwedeng gibohon kan mga bata tungkol sa mga opisyal kan eleksyon?,Test
+347,EL0348,How can voters make good decisions about election officers?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa mga opisyal kan eleksyon?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa mga opisyal kan eleksyon?,Train
+348,EL0349,What makes election officers successful?,Ano an makakatabang para magin matagumpay mga opisyal kan eleksyon?,Ano an makakatabang para magin matagumpay mga opisyal kan eleksyon?,Train
+349,EL0350,How can we protect election officers?,Paano ta mapoprotektaran mga opisyal kan eleksyon?,Paano ta mapoprotektaran mga opisyal kan eleksyon?,Train
+350,EL0351,Why is election rules important?,Taano ta importante mga patakaran sa eleksyon?,Taano ta importante mga patakaran sa eleksyon?,Validation
+351,EL0352,Who is responsible for election rules?,Siisay an responsable para sa mga patakaran sa eleksyon?,Siisay an responsable para sa mga patakaran sa eleksyon?,Test
+352,EL0353,When does election rules happen?,Kasuarin nangyayari mga patakaran sa eleksyon?,Kasuarin nangyayari mga patakaran sa eleksyon?,Train
+353,EL0354,Where can people learn about election rules?,Taga sain makakaaram an mga tawo manungod sa mga patakaran sa eleksyon?,Taga sain makakaaram an mga tawo manungod sa mga patakaran sa eleksyon?,Train
+354,EL0355,How does election rules work?,Paano naggigibo mga patakaran sa eleksyon?,Paano naggigibo mga patakaran sa eleksyon?,Train
+355,EL0356,Can election rules help the community?,Makakatabang daw sa komunidad mga patakaran sa eleksyon?,Makakatabang daw sa komunidad mga patakaran sa eleksyon?,Test
+356,EL0357,What should voters know about election rules?,Ano an dapat maaraman kan mga botante manungod sa mga patakaran sa eleksyon?,Ano an dapat maaraman kan mga botante manungod sa mga patakaran sa eleksyon?,Train
+357,EL0358,Is election rules important for democracy?,Importante daw mga patakaran sa eleksyon para sa demokrasya?,Importante daw mga patakaran sa eleksyon para sa demokrasya?,Validation
+358,EL0359,How can we improve election rules?,Paano ta mapapauswag mga patakaran sa eleksyon?,Paano ta mapapauswag mga patakaran sa eleksyon?,Train
+359,EL0360,What problems can happen during election rules?,Anong mga problema an puwedeng mangyari durante sa mga patakaran sa eleksyon?,Anong mga problema an puwedeng mangyari durante sa mga patakaran sa eleksyon?,Test
+360,EL0361,How can people prepare for election rules?,Paano makakapreparar an mga tawo para sa mga patakaran sa eleksyon?,Paano makakapreparar an mga tawo para sa mga patakaran sa eleksyon?,Train
+361,EL0362,Should everyone understand election rules?,Dapat daw na aram kan gabos an manungod sa mga patakaran sa eleksyon?,Dapat daw na aram kan gabos an manungod sa mga patakaran sa eleksyon?,Validation
+362,EL0363,What is the purpose of election rules?,Ano an katuyuhan mga patakaran sa eleksyon?,Ano an katuyuhan mga patakaran sa eleksyon?,Validation
+363,EL0364,Who can participate in election rules?,Siisay an puwedeng makikilahok sa mga patakaran sa eleksyon?,Siisay an puwedeng makikilahok sa mga patakaran sa eleksyon?,Test
+364,EL0365,How can we keep election rules fair?,Paano ta mapapanatiling patas mga patakaran sa eleksyon?,Paano ta mapapanatiling patas mga patakaran sa eleksyon?,Train
+365,EL0366,What information is needed for election rules?,Anong impormasyon an kaipuhan para sa mga patakaran sa eleksyon?,Anong impormasyon an kaipuhan para sa mga patakaran sa eleksyon?,Validation
+366,EL0367,Can technology improve election rules?,Maaari daw na mapauswag kan teknolohiya mga patakaran sa eleksyon?,Maaari daw na mapauswag kan teknolohiya mga patakaran sa eleksyon?,Train
+367,EL0368,How does election rules affect the community?,Paano naaapektaran kan mga patakaran sa eleksyon an komunidad?,Paano naaapektaran kan mga patakaran sa eleksyon an komunidad?,Train
+368,EL0369,What are the duties of people involved in election rules?,Ano an mga obligasyon kan mga tawo na kabali sa mga patakaran sa eleksyon?,Ano an mga obligasyon kan mga tawo na kabali sa mga patakaran sa eleksyon?,Train
+369,EL0370,How can we avoid problems during election rules?,Paano ta maiiwasan an mga problema durante sa mga patakaran sa eleksyon?,Paano ta maiiwasan an mga problema durante sa mga patakaran sa eleksyon?,Train
+370,EL0371,Is it important to follow the rules about election rules?,Importante daw na sunodon an mga patakaran manungod sa mga patakaran sa eleksyon?,Importante daw na sunodon an mga patakaran manungod sa mga patakaran sa eleksyon?,Validation
+371,EL0372,What can young people do about election rules?,Ano an puwedeng gibohon kan mga hoben manungod sa mga patakaran sa eleksyon?,Ano an puwedeng gibohon kan mga hoben manungod sa mga patakaran sa eleksyon?,Test
+372,EL0373,How can voters make good decisions about election rules?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa mga patakaran sa eleksyon?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa mga patakaran sa eleksyon?,Train
+373,EL0374,What makes election rules successful?,Ano an makakatabang para magin matagumpay mga patakaran sa eleksyon?,Ano an makakatabang para magin matagumpay mga patakaran sa eleksyon?,Train
+374,EL0375,How can we protect election rules?,Paano ta mapoprotektaran mga patakaran sa eleksyon?,Paano ta mapoprotektaran mga patakaran sa eleksyon?,Train
+375,EL0376,Why is voting machines important?,Taano ta importante mga makina sa pagboto?,Taano ta importante mga makina sa pagboto?,Train
+376,EL0377,Who is responsible for voting machines?,Siisay an responsable para sa mga makina sa pagboto?,Siisay an responsable para sa mga makina sa pagboto?,Train
+377,EL0378,When does voting machines happen?,Kasuarin nangyayari mga makina sa pagboto?,Kasuarin nangyayari mga makina sa pagboto?,Test
+378,EL0379,Where can people learn about voting machines?,Taga sain makakaaram an mga tawo manungod sa mga makina sa pagboto?,Taga sain makakaaram an mga tawo manungod sa mga makina sa pagboto?,Train
+379,EL0380,How does voting machines work?,Paano naggigibo mga makina sa pagboto?,Paano naggigibo mga makina sa pagboto?,Train
+380,EL0381,Can voting machines help the community?,Makakatabang daw sa komunidad mga makina sa pagboto?,Makakatabang daw sa komunidad mga makina sa pagboto?,Validation
+381,EL0382,What should voters know about voting machines?,Ano an dapat maaraman kan mga botante manungod sa mga makina sa pagboto?,Ano an dapat maaraman kan mga botante manungod sa mga makina sa pagboto?,Validation
+382,EL0383,Is voting machines important for democracy?,Importante daw mga makina sa pagboto para sa demokrasya?,Importante daw mga makina sa pagboto para sa demokrasya?,Test
+383,EL0384,How can we improve voting machines?,Paano ta mapapauswag mga makina sa pagboto?,Paano ta mapapauswag mga makina sa pagboto?,Train
+384,EL0385,What problems can happen during voting machines?,Anong mga problema an puwedeng mangyari durante sa mga makina sa pagboto?,Anong mga problema an puwedeng mangyari durante sa mga makina sa pagboto?,Train
+385,EL0386,How can people prepare for voting machines?,Paano makakapreparar an mga tawo para sa mga makina sa pagboto?,Paano makakapreparar an mga tawo para sa mga makina sa pagboto?,Train
+386,EL0387,Should everyone understand voting machines?,Dapat daw na aram kan gabos an manungod sa mga makina sa pagboto?,Dapat daw na aram kan gabos an manungod sa mga makina sa pagboto?,Train
+387,EL0388,What is the purpose of voting machines?,Ano an katuyuhan mga makina sa pagboto?,Ano an katuyuhan mga makina sa pagboto?,Train
+388,EL0389,Who can participate in voting machines?,Siisay an puwedeng makikilahok sa mga makina sa pagboto?,Siisay an puwedeng makikilahok sa mga makina sa pagboto?,Train
+389,EL0390,How can we keep voting machines fair?,Paano ta mapapanatiling patas mga makina sa pagboto?,Paano ta mapapanatiling patas mga makina sa pagboto?,Train
+390,EL0391,What information is needed for voting machines?,Anong impormasyon an kaipuhan para sa mga makina sa pagboto?,Anong impormasyon an kaipuhan para sa mga makina sa pagboto?,Train
+391,EL0392,Can technology improve voting machines?,Maaari daw na mapauswag kan teknolohiya mga makina sa pagboto?,Maaari daw na mapauswag kan teknolohiya mga makina sa pagboto?,Train
+392,EL0393,How does voting machines affect the community?,Paano naaapektaran kan mga makina sa pagboto an komunidad?,Paano naaapektaran kan mga makina sa pagboto an komunidad?,Train
+393,EL0394,What are the duties of people involved in voting machines?,Ano an mga obligasyon kan mga tawo na kabali sa mga makina sa pagboto?,Ano an mga obligasyon kan mga tawo na kabali sa mga makina sa pagboto?,Train
+394,EL0395,How can we avoid problems during voting machines?,Paano ta maiiwasan an mga problema durante sa mga makina sa pagboto?,Paano ta maiiwasan an mga problema durante sa mga makina sa pagboto?,Train
+395,EL0396,Is it important to follow the rules about voting machines?,Importante daw na sunodon an mga patakaran manungod sa mga makina sa pagboto?,Importante daw na sunodon an mga patakaran manungod sa mga makina sa pagboto?,Train
+396,EL0397,What can young people do about voting machines?,Ano an puwedeng gibohon kan mga hoben manungod sa mga makina sa pagboto?,Ano an puwedeng gibohon kan mga hoben manungod sa mga makina sa pagboto?,Train
+397,EL0398,How can voters make good decisions about voting machines?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa mga makina sa pagboto?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa mga makina sa pagboto?,Train
+398,EL0399,What makes voting machines successful?,Ano an makakatabang para magin matagumpay mga makina sa pagboto?,Ano an makakatabang para magin matagumpay mga makina sa pagboto?,Validation
+399,EL0400,How can we protect voting machines?,Paano ta mapoprotektaran mga makina sa pagboto?,Paano ta mapoprotektaran mga makina sa pagboto?,Train
+400,EL0401,Why is the election schedule important?,Taano ta importante iskedyul kan eleksyon?,Taano ta importante iskedyul kan eleksyon?,Train
+401,EL0402,Who is responsible for the election schedule?,Siisay an responsable para sa iskedyul kan eleksyon?,Siisay an responsable para sa iskedyul kan eleksyon?,Train
+402,EL0403,When does the election schedule happen?,Kasuarin nangyayari iskedyul kan eleksyon?,Kasuarin nangyayari iskedyul kan eleksyon?,Train
+403,EL0404,Where can people learn about the election schedule?,Taga sain makakaaram an mga tawo manungod sa iskedyul kan eleksyon?,Taga sain makakaaram an mga tawo manungod sa iskedyul kan eleksyon?,Train
+404,EL0405,How does the election schedule work?,Paano naggigibo iskedyul kan eleksyon?,Paano naggigibo iskedyul kan eleksyon?,Train
+405,EL0406,Can the election schedule help the community?,Makakatabang daw sa komunidad iskedyul kan eleksyon?,Makakatabang daw sa komunidad iskedyul kan eleksyon?,Train
+406,EL0407,What should voters know about the election schedule?,Ano an dapat maaraman kan mga botante manungod sa iskedyul kan eleksyon?,Ano an dapat maaraman kan mga botante manungod sa iskedyul kan eleksyon?,Train
+407,EL0408,Is the election schedule important for democracy?,Importante daw iskedyul kan eleksyon para sa demokrasya?,Importante daw iskedyul kan eleksyon para sa demokrasya?,Train
+408,EL0409,How can we improve the election schedule?,Paano ta mapapauswag iskedyul kan eleksyon?,Paano ta mapapauswag iskedyul kan eleksyon?,Test
+409,EL0410,What problems can happen during the election schedule?,Anong mga problema an puwedeng mangyari durante sa iskedyul kan eleksyon?,Anong mga problema an puwedeng mangyari durante sa iskedyul kan eleksyon?,Train
+410,EL0411,How can people prepare for the election schedule?,Paano makakapreparar an mga tawo para sa iskedyul kan eleksyon?,Paano makakapreparar an mga tawo para sa iskedyul kan eleksyon?,Train
+411,EL0412,Should everyone understand the election schedule?,Dapat daw na aram kan gabos an manungod sa iskedyul kan eleksyon?,Dapat daw na aram kan gabos an manungod sa iskedyul kan eleksyon?,Validation
+412,EL0413,What is the purpose of the election schedule?,Ano an katuyuhan iskedyul kan eleksyon?,Ano an katuyuhan iskedyul kan eleksyon?,Train
+413,EL0414,Who can participate in the election schedule?,Siisay an puwedeng makikilahok sa iskedyul kan eleksyon?,Siisay an puwedeng makikilahok sa iskedyul kan eleksyon?,Train
+414,EL0415,How can we keep the election schedule fair?,Paano ta mapapanatiling patas iskedyul kan eleksyon?,Paano ta mapapanatiling patas iskedyul kan eleksyon?,Train
+415,EL0416,What information is needed for the election schedule?,Anong impormasyon an kaipuhan para sa iskedyul kan eleksyon?,Anong impormasyon an kaipuhan para sa iskedyul kan eleksyon?,Train
+416,EL0417,Can technology improve the election schedule?,Maaari daw na mapauswag kan teknolohiya iskedyul kan eleksyon?,Maaari daw na mapauswag kan teknolohiya iskedyul kan eleksyon?,Train
+417,EL0418,How does the election schedule affect the community?,Paano naaapektaran kan iskedyul kan eleksyon an komunidad?,Paano naaapektaran kan iskedyul kan eleksyon an komunidad?,Train
+418,EL0419,What are the duties of people involved in the election schedule?,Ano an mga obligasyon kan mga tawo na kabali sa iskedyul kan eleksyon?,Ano an mga obligasyon kan mga tawo na kabali sa iskedyul kan eleksyon?,Train
+419,EL0420,How can we avoid problems during the election schedule?,Paano ta maiiwasan an mga problema durante sa iskedyul kan eleksyon?,Paano ta maiiwasan an mga problema durante sa iskedyul kan eleksyon?,Train
+420,EL0421,Is it important to follow the rules about the election schedule?,Importante daw na sunodon an mga patakaran manungod sa iskedyul kan eleksyon?,Importante daw na sunodon an mga patakaran manungod sa iskedyul kan eleksyon?,Train
+421,EL0422,What can young people do about the election schedule?,Ano an puwedeng gibohon kan mga hoben manungod sa iskedyul kan eleksyon?,Ano an puwedeng gibohon kan mga hoben manungod sa iskedyul kan eleksyon?,Train
+422,EL0423,How can voters make good decisions about the election schedule?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa iskedyul kan eleksyon?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa iskedyul kan eleksyon?,Train
+423,EL0424,What makes the election schedule successful?,Ano an makakatabang para magin matagumpay iskedyul kan eleksyon?,Ano an makakatabang para magin matagumpay iskedyul kan eleksyon?,Train
+424,EL0425,How can we protect the election schedule?,Paano ta mapoprotektaran iskedyul kan eleksyon?,Paano ta mapoprotektaran iskedyul kan eleksyon?,Train
+425,EL0426,Why is a candidate's platform important?,Taano ta importante plataporma kan kandidato?,Taano ta importante plataporma kan kandidato?,Validation
+426,EL0427,Who is responsible for a candidate's platform?,Siisay an responsable para sa plataporma kan kandidato?,Siisay an responsable para sa plataporma kan kandidato?,Train
+427,EL0428,When does a candidate's platform happen?,Kasuarin nangyayari plataporma kan kandidato?,Kasuarin nangyayari plataporma kan kandidato?,Train
+428,EL0429,Where can people learn about a candidate's platform?,Taga sain makakaaram an mga tawo manungod sa plataporma kan kandidato?,Taga sain makakaaram an mga tawo manungod sa plataporma kan kandidato?,Test
+429,EL0430,How does a candidate's platform work?,Paano naggigibo plataporma kan kandidato?,Paano naggigibo plataporma kan kandidato?,Validation
+430,EL0431,Can a candidate's platform help the community?,Makakatabang daw sa komunidad plataporma kan kandidato?,Makakatabang daw sa komunidad plataporma kan kandidato?,Validation
+431,EL0432,What should voters know about a candidate's platform?,Ano an dapat maaraman kan mga botante manungod sa plataporma kan kandidato?,Ano an dapat maaraman kan mga botante manungod sa plataporma kan kandidato?,Train
+432,EL0433,Is a candidate's platform important for democracy?,Importante daw plataporma kan kandidato para sa demokrasya?,Importante daw plataporma kan kandidato para sa demokrasya?,Test
+433,EL0434,How can we improve a candidate's platform?,Paano ta mapapauswag plataporma kan kandidato?,Paano ta mapapauswag plataporma kan kandidato?,Train
+434,EL0435,What problems can happen during a candidate's platform?,Anong mga problema an puwedeng mangyari durante sa plataporma kan kandidato?,Anong mga problema an puwedeng mangyari durante sa plataporma kan kandidato?,Train
+435,EL0436,How can people prepare for a candidate's platform?,Paano makakapreparar an mga tawo para sa plataporma kan kandidato?,Paano makakapreparar an mga tawo para sa plataporma kan kandidato?,Train
+436,EL0437,Should everyone understand a candidate's platform?,Dapat daw na aram kan gabos an manungod sa plataporma kan kandidato?,Dapat daw na aram kan gabos an manungod sa plataporma kan kandidato?,Validation
+437,EL0438,What is the purpose of a candidate's platform?,Ano an katuyuhan plataporma kan kandidato?,Ano an katuyuhan plataporma kan kandidato?,Train
+438,EL0439,Who can participate in a candidate's platform?,Siisay an puwedeng makikilahok sa plataporma kan kandidato?,Siisay an puwedeng makikilahok sa plataporma kan kandidato?,Train
+439,EL0440,How can we keep a candidate's platform fair?,Paano ta mapapanatiling patas plataporma kan kandidato?,Paano ta mapapanatiling patas plataporma kan kandidato?,Validation
+440,EL0441,What information is needed for a candidate's platform?,Anong impormasyon an kaipuhan para sa plataporma kan kandidato?,Anong impormasyon an kaipuhan para sa plataporma kan kandidato?,Train
+441,EL0442,Can technology improve a candidate's platform?,Maaari daw na mapauswag kan teknolohiya plataporma kan kandidato?,Maaari daw na mapauswag kan teknolohiya plataporma kan kandidato?,Train
+442,EL0443,How does a candidate's platform affect the community?,Paano naaapektaran kan plataporma kan kandidato an komunidad?,Paano naaapektaran kan plataporma kan kandidato an komunidad?,Train
+443,EL0444,What are the duties of people involved in a candidate's platform?,Ano an mga obligasyon kan mga tawo na kabali sa plataporma kan kandidato?,Ano an mga obligasyon kan mga tawo na kabali sa plataporma kan kandidato?,Train
+444,EL0445,How can we avoid problems during a candidate's platform?,Paano ta maiiwasan an mga problema durante sa plataporma kan kandidato?,Paano ta maiiwasan an mga problema durante sa plataporma kan kandidato?,Train
+445,EL0446,Is it important to follow the rules about a candidate's platform?,Importante daw na sunodon an mga patakaran manungod sa plataporma kan kandidato?,Importante daw na sunodon an mga patakaran manungod sa plataporma kan kandidato?,Test
+446,EL0447,What can young people do about a candidate's platform?,Ano an puwedeng gibohon kan mga hoben manungod sa plataporma kan kandidato?,Ano an puwedeng gibohon kan mga hoben manungod sa plataporma kan kandidato?,Train
+447,EL0448,How can voters make good decisions about a candidate's platform?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa plataporma kan kandidato?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa plataporma kan kandidato?,Train
+448,EL0449,What makes a candidate's platform successful?,Ano an makakatabang para magin matagumpay plataporma kan kandidato?,Ano an makakatabang para magin matagumpay plataporma kan kandidato?,Train
+449,EL0450,How can we protect a candidate's platform?,Paano ta mapoprotektaran plataporma kan kandidato?,Paano ta mapoprotektaran plataporma kan kandidato?,Validation
+450,EL0451,Why is a peaceful election important?,Taano ta importante mapayapang eleksyon?,Taano ta importante mapayapang eleksyon?,Train
+451,EL0452,Who is responsible for a peaceful election?,Siisay an responsable para sa mapayapang eleksyon?,Siisay an responsable para sa mapayapang eleksyon?,Validation
+452,EL0453,When does a peaceful election happen?,Kasuarin nangyayari mapayapang eleksyon?,Kasuarin nangyayari mapayapang eleksyon?,Train
+453,EL0454,Where can people learn about a peaceful election?,Taga sain makakaaram an mga tawo manungod sa mapayapang eleksyon?,Taga sain makakaaram an mga tawo manungod sa mapayapang eleksyon?,Train
+454,EL0455,How does a peaceful election work?,Paano naggigibo mapayapang eleksyon?,Paano naggigibo mapayapang eleksyon?,Train
+455,EL0456,Can a peaceful election help the community?,Makakatabang daw sa komunidad mapayapang eleksyon?,Makakatabang daw sa komunidad mapayapang eleksyon?,Train
+456,EL0457,What should voters know about a peaceful election?,Ano an dapat maaraman kan mga botante manungod sa mapayapang eleksyon?,Ano an dapat maaraman kan mga botante manungod sa mapayapang eleksyon?,Train
+457,EL0458,Is a peaceful election important for democracy?,Importante daw mapayapang eleksyon para sa demokrasya?,Importante daw mapayapang eleksyon para sa demokrasya?,Train
+458,EL0459,How can we improve a peaceful election?,Paano ta mapapauswag mapayapang eleksyon?,Paano ta mapapauswag mapayapang eleksyon?,Train
+459,EL0460,What problems can happen during a peaceful election?,Anong mga problema an puwedeng mangyari durante sa mapayapang eleksyon?,Anong mga problema an puwedeng mangyari durante sa mapayapang eleksyon?,Train
+460,EL0461,How can people prepare for a peaceful election?,Paano makakapreparar an mga tawo para sa mapayapang eleksyon?,Paano makakapreparar an mga tawo para sa mapayapang eleksyon?,Train
+461,EL0462,Should everyone understand a peaceful election?,Dapat daw na aram kan gabos an manungod sa mapayapang eleksyon?,Dapat daw na aram kan gabos an manungod sa mapayapang eleksyon?,Train
+462,EL0463,What is the purpose of a peaceful election?,Ano an katuyuhan mapayapang eleksyon?,Ano an katuyuhan mapayapang eleksyon?,Test
+463,EL0464,Who can participate in a peaceful election?,Siisay an puwedeng makikilahok sa mapayapang eleksyon?,Siisay an puwedeng makikilahok sa mapayapang eleksyon?,Train
+464,EL0465,How can we keep a peaceful election fair?,Paano ta mapapanatiling patas mapayapang eleksyon?,Paano ta mapapanatiling patas mapayapang eleksyon?,Validation
+465,EL0466,What information is needed for a peaceful election?,Anong impormasyon an kaipuhan para sa mapayapang eleksyon?,Anong impormasyon an kaipuhan para sa mapayapang eleksyon?,Validation
+466,EL0467,Can technology improve a peaceful election?,Maaari daw na mapauswag kan teknolohiya mapayapang eleksyon?,Maaari daw na mapauswag kan teknolohiya mapayapang eleksyon?,Train
+467,EL0468,How does a peaceful election affect the community?,Paano naaapektaran kan mapayapang eleksyon an komunidad?,Paano naaapektaran kan mapayapang eleksyon an komunidad?,Train
+468,EL0469,What are the duties of people involved in a peaceful election?,Ano an mga obligasyon kan mga tawo na kabali sa mapayapang eleksyon?,Ano an mga obligasyon kan mga tawo na kabali sa mapayapang eleksyon?,Test
+469,EL0470,How can we avoid problems during a peaceful election?,Paano ta maiiwasan an mga problema durante sa mapayapang eleksyon?,Paano ta maiiwasan an mga problema durante sa mapayapang eleksyon?,Train
+470,EL0471,Is it important to follow the rules about a peaceful election?,Importante daw na sunodon an mga patakaran manungod sa mapayapang eleksyon?,Importante daw na sunodon an mga patakaran manungod sa mapayapang eleksyon?,Train
+471,EL0472,What can young people do about a peaceful election?,Ano an puwedeng gibohon kan mga hoben manungod sa mapayapang eleksyon?,Ano an puwedeng gibohon kan mga hoben manungod sa mapayapang eleksyon?,Train
+472,EL0473,How can voters make good decisions about a peaceful election?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa mapayapang eleksyon?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa mapayapang eleksyon?,Train
+473,EL0474,What makes a peaceful election successful?,Ano an makakatabang para magin matagumpay mapayapang eleksyon?,Ano an makakatabang para magin matagumpay mapayapang eleksyon?,Train
+474,EL0475,How can we protect a peaceful election?,Paano ta mapoprotektaran mapayapang eleksyon?,Paano ta mapoprotektaran mapayapang eleksyon?,Train
+475,EL0476,Why is a fair election important?,Taano ta importante patas na eleksyon?,Taano ta importante patas na eleksyon?,Train
+476,EL0477,Who is responsible for a fair election?,Siisay an responsable para sa patas na eleksyon?,Siisay an responsable para sa patas na eleksyon?,Train
+477,EL0478,When does a fair election happen?,Kasuarin nangyayari patas na eleksyon?,Kasuarin nangyayari patas na eleksyon?,Train
+478,EL0479,Where can people learn about a fair election?,Taga sain makakaaram an mga tawo manungod sa patas na eleksyon?,Taga sain makakaaram an mga tawo manungod sa patas na eleksyon?,Train
+479,EL0480,How does a fair election work?,Paano naggigibo patas na eleksyon?,Paano naggigibo patas na eleksyon?,Validation
+480,EL0481,Can a fair election help the community?,Makakatabang daw sa komunidad patas na eleksyon?,Makakatabang daw sa komunidad patas na eleksyon?,Train
+481,EL0482,What should voters know about a fair election?,Ano an dapat maaraman kan mga botante manungod sa patas na eleksyon?,Ano an dapat maaraman kan mga botante manungod sa patas na eleksyon?,Test
+482,EL0483,Is a fair election important for democracy?,Importante daw patas na eleksyon para sa demokrasya?,Importante daw patas na eleksyon para sa demokrasya?,Train
+483,EL0484,How can we improve a fair election?,Paano ta mapapauswag patas na eleksyon?,Paano ta mapapauswag patas na eleksyon?,Train
+484,EL0485,What problems can happen during a fair election?,Anong mga problema an puwedeng mangyari durante sa patas na eleksyon?,Anong mga problema an puwedeng mangyari durante sa patas na eleksyon?,Train
+485,EL0486,How can people prepare for a fair election?,Paano makakapreparar an mga tawo para sa patas na eleksyon?,Paano makakapreparar an mga tawo para sa patas na eleksyon?,Train
+486,EL0487,Should everyone understand a fair election?,Dapat daw na aram kan gabos an manungod sa patas na eleksyon?,Dapat daw na aram kan gabos an manungod sa patas na eleksyon?,Validation
+487,EL0488,What is the purpose of a fair election?,Ano an katuyuhan patas na eleksyon?,Ano an katuyuhan patas na eleksyon?,Train
+488,EL0489,Who can participate in a fair election?,Siisay an puwedeng makikilahok sa patas na eleksyon?,Siisay an puwedeng makikilahok sa patas na eleksyon?,Train
+489,EL0490,How can we keep a fair election fair?,Paano ta mapapanatiling patas patas na eleksyon?,Paano ta mapapanatiling patas patas na eleksyon?,Train
+490,EL0491,What information is needed for a fair election?,Anong impormasyon an kaipuhan para sa patas na eleksyon?,Anong impormasyon an kaipuhan para sa patas na eleksyon?,Validation
+491,EL0492,Can technology improve a fair election?,Maaari daw na mapauswag kan teknolohiya patas na eleksyon?,Maaari daw na mapauswag kan teknolohiya patas na eleksyon?,Train
+492,EL0493,How does a fair election affect the community?,Paano naaapektaran kan patas na eleksyon an komunidad?,Paano naaapektaran kan patas na eleksyon an komunidad?,Train
+493,EL0494,What are the duties of people involved in a fair election?,Ano an mga obligasyon kan mga tawo na kabali sa patas na eleksyon?,Ano an mga obligasyon kan mga tawo na kabali sa patas na eleksyon?,Validation
+494,EL0495,How can we avoid problems during a fair election?,Paano ta maiiwasan an mga problema durante sa patas na eleksyon?,Paano ta maiiwasan an mga problema durante sa patas na eleksyon?,Test
+495,EL0496,Is it important to follow the rules about a fair election?,Importante daw na sunodon an mga patakaran manungod sa patas na eleksyon?,Importante daw na sunodon an mga patakaran manungod sa patas na eleksyon?,Validation
+496,EL0497,What can young people do about a fair election?,Ano an puwedeng gibohon kan mga hoben manungod sa patas na eleksyon?,Ano an puwedeng gibohon kan mga hoben manungod sa patas na eleksyon?,Train
+497,EL0498,How can voters make good decisions about a fair election?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa patas na eleksyon?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa patas na eleksyon?,Train
+498,EL0499,What makes a fair election successful?,Ano an makakatabang para magin matagumpay patas na eleksyon?,Ano an makakatabang para magin matagumpay patas na eleksyon?,Train
+499,EL0500,How can we protect a fair election?,Paano ta mapoprotektaran patas na eleksyon?,Paano ta mapoprotektaran patas na eleksyon?,Test
+500,EL0501,Why is an honest candidate important?,Taano ta importante matinong kandidato?,Taano ta importante matinong kandidato?,Train
+501,EL0502,Who is responsible for an honest candidate?,Siisay an responsable para sa matinong kandidato?,Siisay an responsable para sa matinong kandidato?,Test
+502,EL0503,When does an honest candidate happen?,Kasuarin nangyayari matinong kandidato?,Kasuarin nangyayari matinong kandidato?,Train
+503,EL0504,Where can people learn about an honest candidate?,Taga sain makakaaram an mga tawo manungod sa matinong kandidato?,Taga sain makakaaram an mga tawo manungod sa matinong kandidato?,Train
+504,EL0505,How does an honest candidate work?,Paano naggigibo matinong kandidato?,Paano naggigibo matinong kandidato?,Train
+505,EL0506,Can an honest candidate help the community?,Makakatabang daw sa komunidad matinong kandidato?,Makakatabang daw sa komunidad matinong kandidato?,Train
+506,EL0507,What should voters know about an honest candidate?,Ano an dapat maaraman kan mga botante manungod sa matinong kandidato?,Ano an dapat maaraman kan mga botante manungod sa matinong kandidato?,Train
+507,EL0508,Is an honest candidate important for democracy?,Importante daw matinong kandidato para sa demokrasya?,Importante daw matinong kandidato para sa demokrasya?,Train
+508,EL0509,How can we improve an honest candidate?,Paano ta mapapauswag matinong kandidato?,Paano ta mapapauswag matinong kandidato?,Train
+509,EL0510,What problems can happen during an honest candidate?,Anong mga problema an puwedeng mangyari durante sa matinong kandidato?,Anong mga problema an puwedeng mangyari durante sa matinong kandidato?,Train
+510,EL0511,How can people prepare for an honest candidate?,Paano makakapreparar an mga tawo para sa matinong kandidato?,Paano makakapreparar an mga tawo para sa matinong kandidato?,Train
+511,EL0512,Should everyone understand an honest candidate?,Dapat daw na aram kan gabos an manungod sa matinong kandidato?,Dapat daw na aram kan gabos an manungod sa matinong kandidato?,Train
+512,EL0513,What is the purpose of an honest candidate?,Ano an katuyuhan matinong kandidato?,Ano an katuyuhan matinong kandidato?,Train
+513,EL0514,Who can participate in an honest candidate?,Siisay an puwedeng makikilahok sa matinong kandidato?,Siisay an puwedeng makikilahok sa matinong kandidato?,Test
+514,EL0515,How can we keep an honest candidate fair?,Paano ta mapapanatiling patas matinong kandidato?,Paano ta mapapanatiling patas matinong kandidato?,Validation
+515,EL0516,What information is needed for an honest candidate?,Anong impormasyon an kaipuhan para sa matinong kandidato?,Anong impormasyon an kaipuhan para sa matinong kandidato?,Train
+516,EL0517,Can technology improve an honest candidate?,Maaari daw na mapauswag kan teknolohiya matinong kandidato?,Maaari daw na mapauswag kan teknolohiya matinong kandidato?,Train
+517,EL0518,How does an honest candidate affect the community?,Paano naaapektaran kan matinong kandidato an komunidad?,Paano naaapektaran kan matinong kandidato an komunidad?,Train
+518,EL0519,What are the duties of people involved in an honest candidate?,Ano an mga obligasyon kan mga tawo na kabali sa matinong kandidato?,Ano an mga obligasyon kan mga tawo na kabali sa matinong kandidato?,Train
+519,EL0520,How can we avoid problems during an honest candidate?,Paano ta maiiwasan an mga problema durante sa matinong kandidato?,Paano ta maiiwasan an mga problema durante sa matinong kandidato?,Test
+520,EL0521,Is it important to follow the rules about an honest candidate?,Importante daw na sunodon an mga patakaran manungod sa matinong kandidato?,Importante daw na sunodon an mga patakaran manungod sa matinong kandidato?,Train
+521,EL0522,What can young people do about an honest candidate?,Ano an puwedeng gibohon kan mga hoben manungod sa matinong kandidato?,Ano an puwedeng gibohon kan mga hoben manungod sa matinong kandidato?,Validation
+522,EL0523,How can voters make good decisions about an honest candidate?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa matinong kandidato?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa matinong kandidato?,Test
+523,EL0524,What makes an honest candidate successful?,Ano an makakatabang para magin matagumpay matinong kandidato?,Ano an makakatabang para magin matagumpay matinong kandidato?,Test
+524,EL0525,How can we protect an honest candidate?,Paano ta mapoprotektaran matinong kandidato?,Paano ta mapoprotektaran matinong kandidato?,Train
+525,EL0526,Why is a qualified voter important?,Taano ta importante kwalipikadong botante?,Taano ta importante kwalipikadong botante?,Train
+526,EL0527,Who is responsible for a qualified voter?,Siisay an responsable para sa kwalipikadong botante?,Siisay an responsable para sa kwalipikadong botante?,Test
+527,EL0528,When does a qualified voter happen?,Kasuarin nangyayari kwalipikadong botante?,Kasuarin nangyayari kwalipikadong botante?,Validation
+528,EL0529,Where can people learn about a qualified voter?,Taga sain makakaaram an mga tawo manungod sa kwalipikadong botante?,Taga sain makakaaram an mga tawo manungod sa kwalipikadong botante?,Validation
+529,EL0530,How does a qualified voter work?,Paano naggigibo kwalipikadong botante?,Paano naggigibo kwalipikadong botante?,Validation
+530,EL0531,Can a qualified voter help the community?,Makakatabang daw sa komunidad kwalipikadong botante?,Makakatabang daw sa komunidad kwalipikadong botante?,Train
+531,EL0532,What should voters know about a qualified voter?,Ano an dapat maaraman kan mga botante manungod sa kwalipikadong botante?,Ano an dapat maaraman kan mga botante manungod sa kwalipikadong botante?,Train
+532,EL0533,Is a qualified voter important for democracy?,Importante daw kwalipikadong botante para sa demokrasya?,Importante daw kwalipikadong botante para sa demokrasya?,Train
+533,EL0534,How can we improve a qualified voter?,Paano ta mapapauswag kwalipikadong botante?,Paano ta mapapauswag kwalipikadong botante?,Train
+534,EL0535,What problems can happen during a qualified voter?,Anong mga problema an puwedeng mangyari durante sa kwalipikadong botante?,Anong mga problema an puwedeng mangyari durante sa kwalipikadong botante?,Test
+535,EL0536,How can people prepare for a qualified voter?,Paano makakapreparar an mga tawo para sa kwalipikadong botante?,Paano makakapreparar an mga tawo para sa kwalipikadong botante?,Validation
+536,EL0537,Should everyone understand a qualified voter?,Dapat daw na aram kan gabos an manungod sa kwalipikadong botante?,Dapat daw na aram kan gabos an manungod sa kwalipikadong botante?,Test
+537,EL0538,What is the purpose of a qualified voter?,Ano an katuyuhan kwalipikadong botante?,Ano an katuyuhan kwalipikadong botante?,Train
+538,EL0539,Who can participate in a qualified voter?,Siisay an puwedeng makikilahok sa kwalipikadong botante?,Siisay an puwedeng makikilahok sa kwalipikadong botante?,Train
+539,EL0540,How can we keep a qualified voter fair?,Paano ta mapapanatiling patas kwalipikadong botante?,Paano ta mapapanatiling patas kwalipikadong botante?,Train
+540,EL0541,What information is needed for a qualified voter?,Anong impormasyon an kaipuhan para sa kwalipikadong botante?,Anong impormasyon an kaipuhan para sa kwalipikadong botante?,Train
+541,EL0542,Can technology improve a qualified voter?,Maaari daw na mapauswag kan teknolohiya kwalipikadong botante?,Maaari daw na mapauswag kan teknolohiya kwalipikadong botante?,Train
+542,EL0543,How does a qualified voter affect the community?,Paano naaapektaran kan kwalipikadong botante an komunidad?,Paano naaapektaran kan kwalipikadong botante an komunidad?,Validation
+543,EL0544,What are the duties of people involved in a qualified voter?,Ano an mga obligasyon kan mga tawo na kabali sa kwalipikadong botante?,Ano an mga obligasyon kan mga tawo na kabali sa kwalipikadong botante?,Test
+544,EL0545,How can we avoid problems during a qualified voter?,Paano ta maiiwasan an mga problema durante sa kwalipikadong botante?,Paano ta maiiwasan an mga problema durante sa kwalipikadong botante?,Test
+545,EL0546,Is it important to follow the rules about a qualified voter?,Importante daw na sunodon an mga patakaran manungod sa kwalipikadong botante?,Importante daw na sunodon an mga patakaran manungod sa kwalipikadong botante?,Train
+546,EL0547,What can young people do about a qualified voter?,Ano an puwedeng gibohon kan mga hoben manungod sa kwalipikadong botante?,Ano an puwedeng gibohon kan mga hoben manungod sa kwalipikadong botante?,Train
+547,EL0548,How can voters make good decisions about a qualified voter?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa kwalipikadong botante?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa kwalipikadong botante?,Train
+548,EL0549,What makes a qualified voter successful?,Ano an makakatabang para magin matagumpay kwalipikadong botante?,Ano an makakatabang para magin matagumpay kwalipikadong botante?,Validation
+549,EL0550,How can we protect a qualified voter?,Paano ta mapoprotektaran kwalipikadong botante?,Paano ta mapoprotektaran kwalipikadong botante?,Validation
+550,EL0551,Why is election day important?,Taano ta importante aldaw nin eleksyon?,Taano ta importante aldaw nin eleksyon?,Train
+551,EL0552,Who is responsible for election day?,Siisay an responsable para sa aldaw nin eleksyon?,Siisay an responsable para sa aldaw nin eleksyon?,Train
+552,EL0553,When does election day happen?,Kasuarin nangyayari aldaw nin eleksyon?,Kasuarin nangyayari aldaw nin eleksyon?,Train
+553,EL0554,Where can people learn about election day?,Taga sain makakaaram an mga tawo manungod sa aldaw nin eleksyon?,Taga sain makakaaram an mga tawo manungod sa aldaw nin eleksyon?,Train
+554,EL0555,How does election day work?,Paano naggigibo aldaw nin eleksyon?,Paano naggigibo aldaw nin eleksyon?,Validation
+555,EL0556,Can election day help the community?,Makakatabang daw sa komunidad aldaw nin eleksyon?,Makakatabang daw sa komunidad aldaw nin eleksyon?,Train
+556,EL0557,What should voters know about election day?,Ano an dapat maaraman kan mga botante manungod sa aldaw nin eleksyon?,Ano an dapat maaraman kan mga botante manungod sa aldaw nin eleksyon?,Train
+557,EL0558,Is election day important for democracy?,Importante daw aldaw nin eleksyon para sa demokrasya?,Importante daw aldaw nin eleksyon para sa demokrasya?,Test
+558,EL0559,How can we improve election day?,Paano ta mapapauswag aldaw nin eleksyon?,Paano ta mapapauswag aldaw nin eleksyon?,Train
+559,EL0560,What problems can happen during election day?,Anong mga problema an puwedeng mangyari durante sa aldaw nin eleksyon?,Anong mga problema an puwedeng mangyari durante sa aldaw nin eleksyon?,Test
+560,EL0561,How can people prepare for election day?,Paano makakapreparar an mga tawo para sa aldaw nin eleksyon?,Paano makakapreparar an mga tawo para sa aldaw nin eleksyon?,Train
+561,EL0562,Should everyone understand election day?,Dapat daw na aram kan gabos an manungod sa aldaw nin eleksyon?,Dapat daw na aram kan gabos an manungod sa aldaw nin eleksyon?,Train
+562,EL0563,What is the purpose of election day?,Ano an katuyuhan aldaw nin eleksyon?,Ano an katuyuhan aldaw nin eleksyon?,Train
+563,EL0564,Who can participate in election day?,Siisay an puwedeng makikilahok sa aldaw nin eleksyon?,Siisay an puwedeng makikilahok sa aldaw nin eleksyon?,Train
+564,EL0565,How can we keep election day fair?,Paano ta mapapanatiling patas aldaw nin eleksyon?,Paano ta mapapanatiling patas aldaw nin eleksyon?,Train
+565,EL0566,What information is needed for election day?,Anong impormasyon an kaipuhan para sa aldaw nin eleksyon?,Anong impormasyon an kaipuhan para sa aldaw nin eleksyon?,Train
+566,EL0567,Can technology improve election day?,Maaari daw na mapauswag kan teknolohiya aldaw nin eleksyon?,Maaari daw na mapauswag kan teknolohiya aldaw nin eleksyon?,Train
+567,EL0568,How does election day affect the community?,Paano naaapektaran kan aldaw nin eleksyon an komunidad?,Paano naaapektaran kan aldaw nin eleksyon an komunidad?,Train
+568,EL0569,What are the duties of people involved in election day?,Ano an mga obligasyon kan mga tawo na kabali sa aldaw nin eleksyon?,Ano an mga obligasyon kan mga tawo na kabali sa aldaw nin eleksyon?,Train
+569,EL0570,How can we avoid problems during election day?,Paano ta maiiwasan an mga problema durante sa aldaw nin eleksyon?,Paano ta maiiwasan an mga problema durante sa aldaw nin eleksyon?,Train
+570,EL0571,Is it important to follow the rules about election day?,Importante daw na sunodon an mga patakaran manungod sa aldaw nin eleksyon?,Importante daw na sunodon an mga patakaran manungod sa aldaw nin eleksyon?,Validation
+571,EL0572,What can young people do about election day?,Ano an puwedeng gibohon kan mga hoben manungod sa aldaw nin eleksyon?,Ano an puwedeng gibohon kan mga hoben manungod sa aldaw nin eleksyon?,Train
+572,EL0573,How can voters make good decisions about election day?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa aldaw nin eleksyon?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa aldaw nin eleksyon?,Train
+573,EL0574,What makes election day successful?,Ano an makakatabang para magin matagumpay aldaw nin eleksyon?,Ano an makakatabang para magin matagumpay aldaw nin eleksyon?,Train
+574,EL0575,How can we protect election day?,Paano ta mapoprotektaran aldaw nin eleksyon?,Paano ta mapoprotektaran aldaw nin eleksyon?,Train
+575,EL0576,Why is a vote important?,Taano ta importante boto?,Taano ta importante boto?,Test
+576,EL0577,Who is responsible for a vote?,Siisay an responsable para sa boto?,Siisay an responsable para sa boto?,Train
+577,EL0578,When does a vote happen?,Kasuarin nangyayari boto?,Kasuarin nangyayari boto?,Train
+578,EL0579,Where can people learn about a vote?,Taga sain makakaaram an mga tawo manungod sa boto?,Taga sain makakaaram an mga tawo manungod sa boto?,Validation
+579,EL0580,How does a vote work?,Paano naggigibo boto?,Paano naggigibo boto?,Train
+580,EL0581,Can a vote help the community?,Makakatabang daw sa komunidad boto?,Makakatabang daw sa komunidad boto?,Train
+581,EL0582,What should voters know about a vote?,Ano an dapat maaraman kan mga botante manungod sa boto?,Ano an dapat maaraman kan mga botante manungod sa boto?,Train
+582,EL0583,Is a vote important for democracy?,Importante daw boto para sa demokrasya?,Importante daw boto para sa demokrasya?,Train
+583,EL0584,How can we improve a vote?,Paano ta mapapauswag boto?,Paano ta mapapauswag boto?,Test
+584,EL0585,What problems can happen during a vote?,Anong mga problema an puwedeng mangyari durante sa boto?,Anong mga problema an puwedeng mangyari durante sa boto?,Test
+585,EL0586,How can people prepare for a vote?,Paano makakapreparar an mga tawo para sa boto?,Paano makakapreparar an mga tawo para sa boto?,Train
+586,EL0587,Should everyone understand a vote?,Dapat daw na aram kan gabos an manungod sa boto?,Dapat daw na aram kan gabos an manungod sa boto?,Train
+587,EL0588,What is the purpose of a vote?,Ano an katuyuhan boto?,Ano an katuyuhan boto?,Validation
+588,EL0589,Who can participate in a vote?,Siisay an puwedeng makikilahok sa boto?,Siisay an puwedeng makikilahok sa boto?,Train
+589,EL0590,How can we keep a vote fair?,Paano ta mapapanatiling patas boto?,Paano ta mapapanatiling patas boto?,Test
+590,EL0591,What information is needed for a vote?,Anong impormasyon an kaipuhan para sa boto?,Anong impormasyon an kaipuhan para sa boto?,Test
+591,EL0592,Can technology improve a vote?,Maaari daw na mapauswag kan teknolohiya boto?,Maaari daw na mapauswag kan teknolohiya boto?,Train
+592,EL0593,How does a vote affect the community?,Paano naaapektaran kan boto an komunidad?,Paano naaapektaran kan boto an komunidad?,Train
+593,EL0594,What are the duties of people involved in a vote?,Ano an mga obligasyon kan mga tawo na kabali sa boto?,Ano an mga obligasyon kan mga tawo na kabali sa boto?,Train
+594,EL0595,How can we avoid problems during a vote?,Paano ta maiiwasan an mga problema durante sa boto?,Paano ta maiiwasan an mga problema durante sa boto?,Train
+595,EL0596,Is it important to follow the rules about a vote?,Importante daw na sunodon an mga patakaran manungod sa boto?,Importante daw na sunodon an mga patakaran manungod sa boto?,Validation
+596,EL0597,What can young people do about a vote?,Ano an puwedeng gibohon kan mga hoben manungod sa boto?,Ano an puwedeng gibohon kan mga hoben manungod sa boto?,Validation
+597,EL0598,How can voters make good decisions about a vote?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa boto?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa boto?,Train
+598,EL0599,What makes a vote successful?,Ano an makakatabang para magin matagumpay boto?,Ano an makakatabang para magin matagumpay boto?,Train
+599,EL0600,How can we protect a vote?,Paano ta mapoprotektaran boto?,Paano ta mapoprotektaran boto?,Validation
+600,EL0601,Why is the voters' list important?,Taano ta importante listahan kan mga botante?,Taano ta importante listahan kan mga botante?,Train
+601,EL0602,Who is responsible for the voters' list?,Siisay an responsable para sa listahan kan mga botante?,Siisay an responsable para sa listahan kan mga botante?,Validation
+602,EL0603,When does the voters' list happen?,Kasuarin nangyayari listahan kan mga botante?,Kasuarin nangyayari listahan kan mga botante?,Train
+603,EL0604,Where can people learn about the voters' list?,Taga sain makakaaram an mga tawo manungod sa listahan kan mga botante?,Taga sain makakaaram an mga tawo manungod sa listahan kan mga botante?,Test
+604,EL0605,How does the voters' list work?,Paano naggigibo listahan kan mga botante?,Paano naggigibo listahan kan mga botante?,Validation
+605,EL0606,Can the voters' list help the community?,Makakatabang daw sa komunidad listahan kan mga botante?,Makakatabang daw sa komunidad listahan kan mga botante?,Train
+606,EL0607,What should voters know about the voters' list?,Ano an dapat maaraman kan mga botante manungod sa listahan kan mga botante?,Ano an dapat maaraman kan mga botante manungod sa listahan kan mga botante?,Train
+607,EL0608,Is the voters' list important for democracy?,Importante daw listahan kan mga botante para sa demokrasya?,Importante daw listahan kan mga botante para sa demokrasya?,Train
+608,EL0609,How can we improve the voters' list?,Paano ta mapapauswag listahan kan mga botante?,Paano ta mapapauswag listahan kan mga botante?,Train
+609,EL0610,What problems can happen during the voters' list?,Anong mga problema an puwedeng mangyari durante sa listahan kan mga botante?,Anong mga problema an puwedeng mangyari durante sa listahan kan mga botante?,Train
+610,EL0611,How can people prepare for the voters' list?,Paano makakapreparar an mga tawo para sa listahan kan mga botante?,Paano makakapreparar an mga tawo para sa listahan kan mga botante?,Train
+611,EL0612,Should everyone understand the voters' list?,Dapat daw na aram kan gabos an manungod sa listahan kan mga botante?,Dapat daw na aram kan gabos an manungod sa listahan kan mga botante?,Train
+612,EL0613,What is the purpose of the voters' list?,Ano an katuyuhan listahan kan mga botante?,Ano an katuyuhan listahan kan mga botante?,Train
+613,EL0614,Who can participate in the voters' list?,Siisay an puwedeng makikilahok sa listahan kan mga botante?,Siisay an puwedeng makikilahok sa listahan kan mga botante?,Validation
+614,EL0615,How can we keep the voters' list fair?,Paano ta mapapanatiling patas listahan kan mga botante?,Paano ta mapapanatiling patas listahan kan mga botante?,Train
+615,EL0616,What information is needed for the voters' list?,Anong impormasyon an kaipuhan para sa listahan kan mga botante?,Anong impormasyon an kaipuhan para sa listahan kan mga botante?,Train
+616,EL0617,Can technology improve the voters' list?,Maaari daw na mapauswag kan teknolohiya listahan kan mga botante?,Maaari daw na mapauswag kan teknolohiya listahan kan mga botante?,Train
+617,EL0618,How does the voters' list affect the community?,Paano naaapektaran kan listahan kan mga botante an komunidad?,Paano naaapektaran kan listahan kan mga botante an komunidad?,Test
+618,EL0619,What are the duties of people involved in the voters' list?,Ano an mga obligasyon kan mga tawo na kabali sa listahan kan mga botante?,Ano an mga obligasyon kan mga tawo na kabali sa listahan kan mga botante?,Train
+619,EL0620,How can we avoid problems during the voters' list?,Paano ta maiiwasan an mga problema durante sa listahan kan mga botante?,Paano ta maiiwasan an mga problema durante sa listahan kan mga botante?,Train
+620,EL0621,Is it important to follow the rules about the voters' list?,Importante daw na sunodon an mga patakaran manungod sa listahan kan mga botante?,Importante daw na sunodon an mga patakaran manungod sa listahan kan mga botante?,Train
+621,EL0622,What can young people do about the voters' list?,Ano an puwedeng gibohon kan mga hoben manungod sa listahan kan mga botante?,Ano an puwedeng gibohon kan mga hoben manungod sa listahan kan mga botante?,Validation
+622,EL0623,How can voters make good decisions about the voters' list?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa listahan kan mga botante?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa listahan kan mga botante?,Train
+623,EL0624,What makes the voters' list successful?,Ano an makakatabang para magin matagumpay listahan kan mga botante?,Ano an makakatabang para magin matagumpay listahan kan mga botante?,Train
+624,EL0625,How can we protect the voters' list?,Paano ta mapoprotektaran listahan kan mga botante?,Paano ta mapoprotektaran listahan kan mga botante?,Train
+625,EL0626,Why is the polling station important?,Taano ta importante presinto nin pagbobotohan?,Taano ta importante presinto nin pagbobotohan?,Train
+626,EL0627,Who is responsible for the polling station?,Siisay an responsable para sa presinto nin pagbobotohan?,Siisay an responsable para sa presinto nin pagbobotohan?,Test
+627,EL0628,When does the polling station happen?,Kasuarin nangyayari presinto nin pagbobotohan?,Kasuarin nangyayari presinto nin pagbobotohan?,Train
+628,EL0629,Where can people learn about the polling station?,Taga sain makakaaram an mga tawo manungod sa presinto nin pagbobotohan?,Taga sain makakaaram an mga tawo manungod sa presinto nin pagbobotohan?,Train
+629,EL0630,How does the polling station work?,Paano naggigibo presinto nin pagbobotohan?,Paano naggigibo presinto nin pagbobotohan?,Train
+630,EL0631,Can the polling station help the community?,Makakatabang daw sa komunidad presinto nin pagbobotohan?,Makakatabang daw sa komunidad presinto nin pagbobotohan?,Train
+631,EL0632,What should voters know about the polling station?,Ano an dapat maaraman kan mga botante manungod sa presinto nin pagbobotohan?,Ano an dapat maaraman kan mga botante manungod sa presinto nin pagbobotohan?,Validation
+632,EL0633,Is the polling station important for democracy?,Importante daw presinto nin pagbobotohan para sa demokrasya?,Importante daw presinto nin pagbobotohan para sa demokrasya?,Train
+633,EL0634,How can we improve the polling station?,Paano ta mapapauswag presinto nin pagbobotohan?,Paano ta mapapauswag presinto nin pagbobotohan?,Train
+634,EL0635,What problems can happen during the polling station?,Anong mga problema an puwedeng mangyari durante sa presinto nin pagbobotohan?,Anong mga problema an puwedeng mangyari durante sa presinto nin pagbobotohan?,Train
+635,EL0636,How can people prepare for the polling station?,Paano makakapreparar an mga tawo para sa presinto nin pagbobotohan?,Paano makakapreparar an mga tawo para sa presinto nin pagbobotohan?,Test
+636,EL0637,Should everyone understand the polling station?,Dapat daw na aram kan gabos an manungod sa presinto nin pagbobotohan?,Dapat daw na aram kan gabos an manungod sa presinto nin pagbobotohan?,Validation
+637,EL0638,What is the purpose of the polling station?,Ano an katuyuhan presinto nin pagbobotohan?,Ano an katuyuhan presinto nin pagbobotohan?,Train
+638,EL0639,Who can participate in the polling station?,Siisay an puwedeng makikilahok sa presinto nin pagbobotohan?,Siisay an puwedeng makikilahok sa presinto nin pagbobotohan?,Train
+639,EL0640,How can we keep the polling station fair?,Paano ta mapapanatiling patas presinto nin pagbobotohan?,Paano ta mapapanatiling patas presinto nin pagbobotohan?,Train
+640,EL0641,What information is needed for the polling station?,Anong impormasyon an kaipuhan para sa presinto nin pagbobotohan?,Anong impormasyon an kaipuhan para sa presinto nin pagbobotohan?,Train
+641,EL0642,Can technology improve the polling station?,Maaari daw na mapauswag kan teknolohiya presinto nin pagbobotohan?,Maaari daw na mapauswag kan teknolohiya presinto nin pagbobotohan?,Train
+642,EL0643,How does the polling station affect the community?,Paano naaapektaran kan presinto nin pagbobotohan an komunidad?,Paano naaapektaran kan presinto nin pagbobotohan an komunidad?,Train
+643,EL0644,What are the duties of people involved in the polling station?,Ano an mga obligasyon kan mga tawo na kabali sa presinto nin pagbobotohan?,Ano an mga obligasyon kan mga tawo na kabali sa presinto nin pagbobotohan?,Validation
+644,EL0645,How can we avoid problems during the polling station?,Paano ta maiiwasan an mga problema durante sa presinto nin pagbobotohan?,Paano ta maiiwasan an mga problema durante sa presinto nin pagbobotohan?,Validation
+645,EL0646,Is it important to follow the rules about the polling station?,Importante daw na sunodon an mga patakaran manungod sa presinto nin pagbobotohan?,Importante daw na sunodon an mga patakaran manungod sa presinto nin pagbobotohan?,Train
+646,EL0647,What can young people do about the polling station?,Ano an puwedeng gibohon kan mga hoben manungod sa presinto nin pagbobotohan?,Ano an puwedeng gibohon kan mga hoben manungod sa presinto nin pagbobotohan?,Train
+647,EL0648,How can voters make good decisions about the polling station?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa presinto nin pagbobotohan?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa presinto nin pagbobotohan?,Train
+648,EL0649,What makes the polling station successful?,Ano an makakatabang para magin matagumpay presinto nin pagbobotohan?,Ano an makakatabang para magin matagumpay presinto nin pagbobotohan?,Train
+649,EL0650,How can we protect the polling station?,Paano ta mapoprotektaran presinto nin pagbobotohan?,Paano ta mapoprotektaran presinto nin pagbobotohan?,Validation
+650,EL0651,Why is the vote-counting process important?,Taano ta importante proseso nin pagbilang kan boto?,Taano ta importante proseso nin pagbilang kan boto?,Test
+651,EL0652,Who is responsible for the vote-counting process?,Siisay an responsable para sa proseso nin pagbilang kan boto?,Siisay an responsable para sa proseso nin pagbilang kan boto?,Train
+652,EL0653,When does the vote-counting process happen?,Kasuarin nangyayari proseso nin pagbilang kan boto?,Kasuarin nangyayari proseso nin pagbilang kan boto?,Test
+653,EL0654,Where can people learn about the vote-counting process?,Taga sain makakaaram an mga tawo manungod sa proseso nin pagbilang kan boto?,Taga sain makakaaram an mga tawo manungod sa proseso nin pagbilang kan boto?,Train
+654,EL0655,How does the vote-counting process work?,Paano naggigibo proseso nin pagbilang kan boto?,Paano naggigibo proseso nin pagbilang kan boto?,Train
+655,EL0656,Can the vote-counting process help the community?,Makakatabang daw sa komunidad proseso nin pagbilang kan boto?,Makakatabang daw sa komunidad proseso nin pagbilang kan boto?,Validation
+656,EL0657,What should voters know about the vote-counting process?,Ano an dapat maaraman kan mga botante manungod sa proseso nin pagbilang kan boto?,Ano an dapat maaraman kan mga botante manungod sa proseso nin pagbilang kan boto?,Test
+657,EL0658,Is the vote-counting process important for democracy?,Importante daw proseso nin pagbilang kan boto para sa demokrasya?,Importante daw proseso nin pagbilang kan boto para sa demokrasya?,Train
+658,EL0659,How can we improve the vote-counting process?,Paano ta mapapauswag proseso nin pagbilang kan boto?,Paano ta mapapauswag proseso nin pagbilang kan boto?,Train
+659,EL0660,What problems can happen during the vote-counting process?,Anong mga problema an puwedeng mangyari durante sa proseso nin pagbilang kan boto?,Anong mga problema an puwedeng mangyari durante sa proseso nin pagbilang kan boto?,Train
+660,EL0661,How can people prepare for the vote-counting process?,Paano makakapreparar an mga tawo para sa proseso nin pagbilang kan boto?,Paano makakapreparar an mga tawo para sa proseso nin pagbilang kan boto?,Validation
+661,EL0662,Should everyone understand the vote-counting process?,Dapat daw na aram kan gabos an manungod sa proseso nin pagbilang kan boto?,Dapat daw na aram kan gabos an manungod sa proseso nin pagbilang kan boto?,Train
+662,EL0663,What is the purpose of the vote-counting process?,Ano an katuyuhan proseso nin pagbilang kan boto?,Ano an katuyuhan proseso nin pagbilang kan boto?,Test
+663,EL0664,Who can participate in the vote-counting process?,Siisay an puwedeng makikilahok sa proseso nin pagbilang kan boto?,Siisay an puwedeng makikilahok sa proseso nin pagbilang kan boto?,Train
+664,EL0665,How can we keep the vote-counting process fair?,Paano ta mapapanatiling patas proseso nin pagbilang kan boto?,Paano ta mapapanatiling patas proseso nin pagbilang kan boto?,Validation
+665,EL0666,What information is needed for the vote-counting process?,Anong impormasyon an kaipuhan para sa proseso nin pagbilang kan boto?,Anong impormasyon an kaipuhan para sa proseso nin pagbilang kan boto?,Train
+666,EL0667,Can technology improve the vote-counting process?,Maaari daw na mapauswag kan teknolohiya proseso nin pagbilang kan boto?,Maaari daw na mapauswag kan teknolohiya proseso nin pagbilang kan boto?,Train
+667,EL0668,How does the vote-counting process affect the community?,Paano naaapektaran kan proseso nin pagbilang kan boto an komunidad?,Paano naaapektaran kan proseso nin pagbilang kan boto an komunidad?,Train
+668,EL0669,What are the duties of people involved in the vote-counting process?,Ano an mga obligasyon kan mga tawo na kabali sa proseso nin pagbilang kan boto?,Ano an mga obligasyon kan mga tawo na kabali sa proseso nin pagbilang kan boto?,Test
+669,EL0670,How can we avoid problems during the vote-counting process?,Paano ta maiiwasan an mga problema durante sa proseso nin pagbilang kan boto?,Paano ta maiiwasan an mga problema durante sa proseso nin pagbilang kan boto?,Train
+670,EL0671,Is it important to follow the rules about the vote-counting process?,Importante daw na sunodon an mga patakaran manungod sa proseso nin pagbilang kan boto?,Importante daw na sunodon an mga patakaran manungod sa proseso nin pagbilang kan boto?,Test
+671,EL0672,What can young people do about the vote-counting process?,Ano an puwedeng gibohon kan mga hoben manungod sa proseso nin pagbilang kan boto?,Ano an puwedeng gibohon kan mga hoben manungod sa proseso nin pagbilang kan boto?,Train
+672,EL0673,How can voters make good decisions about the vote-counting process?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa proseso nin pagbilang kan boto?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa proseso nin pagbilang kan boto?,Train
+673,EL0674,What makes the vote-counting process successful?,Ano an makakatabang para magin matagumpay proseso nin pagbilang kan boto?,Ano an makakatabang para magin matagumpay proseso nin pagbilang kan boto?,Train
+674,EL0675,How can we protect the vote-counting process?,Paano ta mapoprotektaran proseso nin pagbilang kan boto?,Paano ta mapoprotektaran proseso nin pagbilang kan boto?,Train
+675,EL0676,Why is an election announcement important?,Taano ta importante anunsyo manungod sa eleksyon?,Taano ta importante anunsyo manungod sa eleksyon?,Train
+676,EL0677,Who is responsible for an election announcement?,Siisay an responsable para sa anunsyo manungod sa eleksyon?,Siisay an responsable para sa anunsyo manungod sa eleksyon?,Train
+677,EL0678,When does an election announcement happen?,Kasuarin nangyayari anunsyo manungod sa eleksyon?,Kasuarin nangyayari anunsyo manungod sa eleksyon?,Test
+678,EL0679,Where can people learn about an election announcement?,Taga sain makakaaram an mga tawo manungod sa anunsyo manungod sa eleksyon?,Taga sain makakaaram an mga tawo manungod sa anunsyo manungod sa eleksyon?,Test
+679,EL0680,How does an election announcement work?,Paano naggigibo anunsyo manungod sa eleksyon?,Paano naggigibo anunsyo manungod sa eleksyon?,Validation
+680,EL0681,Can an election announcement help the community?,Makakatabang daw sa komunidad anunsyo manungod sa eleksyon?,Makakatabang daw sa komunidad anunsyo manungod sa eleksyon?,Train
+681,EL0682,What should voters know about an election announcement?,Ano an dapat maaraman kan mga botante manungod sa anunsyo manungod sa eleksyon?,Ano an dapat maaraman kan mga botante manungod sa anunsyo manungod sa eleksyon?,Train
+682,EL0683,Is an election announcement important for democracy?,Importante daw anunsyo manungod sa eleksyon para sa demokrasya?,Importante daw anunsyo manungod sa eleksyon para sa demokrasya?,Train
+683,EL0684,How can we improve an election announcement?,Paano ta mapapauswag anunsyo manungod sa eleksyon?,Paano ta mapapauswag anunsyo manungod sa eleksyon?,Train
+684,EL0685,What problems can happen during an election announcement?,Anong mga problema an puwedeng mangyari durante sa anunsyo manungod sa eleksyon?,Anong mga problema an puwedeng mangyari durante sa anunsyo manungod sa eleksyon?,Train
+685,EL0686,How can people prepare for an election announcement?,Paano makakapreparar an mga tawo para sa anunsyo manungod sa eleksyon?,Paano makakapreparar an mga tawo para sa anunsyo manungod sa eleksyon?,Train
+686,EL0687,Should everyone understand an election announcement?,Dapat daw na aram kan gabos an manungod sa anunsyo manungod sa eleksyon?,Dapat daw na aram kan gabos an manungod sa anunsyo manungod sa eleksyon?,Train
+687,EL0688,What is the purpose of an election announcement?,Ano an katuyuhan anunsyo manungod sa eleksyon?,Ano an katuyuhan anunsyo manungod sa eleksyon?,Validation
+688,EL0689,Who can participate in an election announcement?,Siisay an puwedeng makikilahok sa anunsyo manungod sa eleksyon?,Siisay an puwedeng makikilahok sa anunsyo manungod sa eleksyon?,Train
+689,EL0690,How can we keep an election announcement fair?,Paano ta mapapanatiling patas anunsyo manungod sa eleksyon?,Paano ta mapapanatiling patas anunsyo manungod sa eleksyon?,Test
+690,EL0691,What information is needed for an election announcement?,Anong impormasyon an kaipuhan para sa anunsyo manungod sa eleksyon?,Anong impormasyon an kaipuhan para sa anunsyo manungod sa eleksyon?,Train
+691,EL0692,Can technology improve an election announcement?,Maaari daw na mapauswag kan teknolohiya anunsyo manungod sa eleksyon?,Maaari daw na mapauswag kan teknolohiya anunsyo manungod sa eleksyon?,Train
+692,EL0693,How does an election announcement affect the community?,Paano naaapektaran kan anunsyo manungod sa eleksyon an komunidad?,Paano naaapektaran kan anunsyo manungod sa eleksyon an komunidad?,Validation
+693,EL0694,What are the duties of people involved in an election announcement?,Ano an mga obligasyon kan mga tawo na kabali sa anunsyo manungod sa eleksyon?,Ano an mga obligasyon kan mga tawo na kabali sa anunsyo manungod sa eleksyon?,Train
+694,EL0695,How can we avoid problems during an election announcement?,Paano ta maiiwasan an mga problema durante sa anunsyo manungod sa eleksyon?,Paano ta maiiwasan an mga problema durante sa anunsyo manungod sa eleksyon?,Train
+695,EL0696,Is it important to follow the rules about an election announcement?,Importante daw na sunodon an mga patakaran manungod sa anunsyo manungod sa eleksyon?,Importante daw na sunodon an mga patakaran manungod sa anunsyo manungod sa eleksyon?,Validation
+696,EL0697,What can young people do about an election announcement?,Ano an puwedeng gibohon kan mga hoben manungod sa anunsyo manungod sa eleksyon?,Ano an puwedeng gibohon kan mga hoben manungod sa anunsyo manungod sa eleksyon?,Train
+697,EL0698,How can voters make good decisions about an election announcement?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa anunsyo manungod sa eleksyon?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa anunsyo manungod sa eleksyon?,Test
+698,EL0699,What makes an election announcement successful?,Ano an makakatabang para magin matagumpay anunsyo manungod sa eleksyon?,Ano an makakatabang para magin matagumpay anunsyo manungod sa eleksyon?,Train
+699,EL0700,How can we protect an election announcement?,Paano ta mapoprotektaran anunsyo manungod sa eleksyon?,Paano ta mapoprotektaran anunsyo manungod sa eleksyon?,Train
+700,EL0701,Why is election laws important?,Taano ta importante mga ley kan eleksyon?,Taano ta importante mga ley kan eleksyon?,Train
+701,EL0702,Who is responsible for election laws?,Siisay an responsable para sa mga ley kan eleksyon?,Siisay an responsable para sa mga ley kan eleksyon?,Train
+702,EL0703,When does election laws happen?,Kasuarin nangyayari mga ley kan eleksyon?,Kasuarin nangyayari mga ley kan eleksyon?,Train
+703,EL0704,Where can people learn about election laws?,Taga sain makakaaram an mga tawo manungod sa mga ley kan eleksyon?,Taga sain makakaaram an mga tawo manungod sa mga ley kan eleksyon?,Train
+704,EL0705,How does election laws work?,Paano naggigibo mga ley kan eleksyon?,Paano naggigibo mga ley kan eleksyon?,Train
+705,EL0706,Can election laws help the community?,Makakatabang daw sa komunidad mga ley kan eleksyon?,Makakatabang daw sa komunidad mga ley kan eleksyon?,Train
+706,EL0707,What should voters know about election laws?,Ano an dapat maaraman kan mga botante manungod sa mga ley kan eleksyon?,Ano an dapat maaraman kan mga botante manungod sa mga ley kan eleksyon?,Train
+707,EL0708,Is election laws important for democracy?,Importante daw mga ley kan eleksyon para sa demokrasya?,Importante daw mga ley kan eleksyon para sa demokrasya?,Train
+708,EL0709,How can we improve election laws?,Paano ta mapapauswag mga ley kan eleksyon?,Paano ta mapapauswag mga ley kan eleksyon?,Validation
+709,EL0710,What problems can happen during election laws?,Anong mga problema an puwedeng mangyari durante sa mga ley kan eleksyon?,Anong mga problema an puwedeng mangyari durante sa mga ley kan eleksyon?,Train
+710,EL0711,How can people prepare for election laws?,Paano makakapreparar an mga tawo para sa mga ley kan eleksyon?,Paano makakapreparar an mga tawo para sa mga ley kan eleksyon?,Train
+711,EL0712,Should everyone understand election laws?,Dapat daw na aram kan gabos an manungod sa mga ley kan eleksyon?,Dapat daw na aram kan gabos an manungod sa mga ley kan eleksyon?,Train
+712,EL0713,What is the purpose of election laws?,Ano an katuyuhan mga ley kan eleksyon?,Ano an katuyuhan mga ley kan eleksyon?,Train
+713,EL0714,Who can participate in election laws?,Siisay an puwedeng makikilahok sa mga ley kan eleksyon?,Siisay an puwedeng makikilahok sa mga ley kan eleksyon?,Validation
+714,EL0715,How can we keep election laws fair?,Paano ta mapapanatiling patas mga ley kan eleksyon?,Paano ta mapapanatiling patas mga ley kan eleksyon?,Validation
+715,EL0716,What information is needed for election laws?,Anong impormasyon an kaipuhan para sa mga ley kan eleksyon?,Anong impormasyon an kaipuhan para sa mga ley kan eleksyon?,Train
+716,EL0717,Can technology improve election laws?,Maaari daw na mapauswag kan teknolohiya mga ley kan eleksyon?,Maaari daw na mapauswag kan teknolohiya mga ley kan eleksyon?,Validation
+717,EL0718,How does election laws affect the community?,Paano naaapektaran kan mga ley kan eleksyon an komunidad?,Paano naaapektaran kan mga ley kan eleksyon an komunidad?,Validation
+718,EL0719,What are the duties of people involved in election laws?,Ano an mga obligasyon kan mga tawo na kabali sa mga ley kan eleksyon?,Ano an mga obligasyon kan mga tawo na kabali sa mga ley kan eleksyon?,Train
+719,EL0720,How can we avoid problems during election laws?,Paano ta maiiwasan an mga problema durante sa mga ley kan eleksyon?,Paano ta maiiwasan an mga problema durante sa mga ley kan eleksyon?,Train
+720,EL0721,Is it important to follow the rules about election laws?,Importante daw na sunodon an mga patakaran manungod sa mga ley kan eleksyon?,Importante daw na sunodon an mga patakaran manungod sa mga ley kan eleksyon?,Train
+721,EL0722,What can young people do about election laws?,Ano an puwedeng gibohon kan mga hoben manungod sa mga ley kan eleksyon?,Ano an puwedeng gibohon kan mga hoben manungod sa mga ley kan eleksyon?,Validation
+722,EL0723,How can voters make good decisions about election laws?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa mga ley kan eleksyon?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa mga ley kan eleksyon?,Train
+723,EL0724,What makes election laws successful?,Ano an makakatabang para magin matagumpay mga ley kan eleksyon?,Ano an makakatabang para magin matagumpay mga ley kan eleksyon?,Train
+724,EL0725,How can we protect election laws?,Paano ta mapoprotektaran mga ley kan eleksyon?,Paano ta mapoprotektaran mga ley kan eleksyon?,Train
+725,EL0726,Why is the election commission important?,Taano ta importante komisyon kan eleksyon?,Taano ta importante komisyon kan eleksyon?,Train
+726,EL0727,Who is responsible for the election commission?,Siisay an responsable para sa komisyon kan eleksyon?,Siisay an responsable para sa komisyon kan eleksyon?,Train
+727,EL0728,When does the election commission happen?,Kasuarin nangyayari komisyon kan eleksyon?,Kasuarin nangyayari komisyon kan eleksyon?,Train
+728,EL0729,Where can people learn about the election commission?,Taga sain makakaaram an mga tawo manungod sa komisyon kan eleksyon?,Taga sain makakaaram an mga tawo manungod sa komisyon kan eleksyon?,Train
+729,EL0730,How does the election commission work?,Paano naggigibo komisyon kan eleksyon?,Paano naggigibo komisyon kan eleksyon?,Train
+730,EL0731,Can the election commission help the community?,Makakatabang daw sa komunidad komisyon kan eleksyon?,Makakatabang daw sa komunidad komisyon kan eleksyon?,Train
+731,EL0732,What should voters know about the election commission?,Ano an dapat maaraman kan mga botante manungod sa komisyon kan eleksyon?,Ano an dapat maaraman kan mga botante manungod sa komisyon kan eleksyon?,Test
+732,EL0733,Is the election commission important for democracy?,Importante daw komisyon kan eleksyon para sa demokrasya?,Importante daw komisyon kan eleksyon para sa demokrasya?,Train
+733,EL0734,How can we improve the election commission?,Paano ta mapapauswag komisyon kan eleksyon?,Paano ta mapapauswag komisyon kan eleksyon?,Train
+734,EL0735,What problems can happen during the election commission?,Anong mga problema an puwedeng mangyari durante sa komisyon kan eleksyon?,Anong mga problema an puwedeng mangyari durante sa komisyon kan eleksyon?,Test
+735,EL0736,How can people prepare for the election commission?,Paano makakapreparar an mga tawo para sa komisyon kan eleksyon?,Paano makakapreparar an mga tawo para sa komisyon kan eleksyon?,Train
+736,EL0737,Should everyone understand the election commission?,Dapat daw na aram kan gabos an manungod sa komisyon kan eleksyon?,Dapat daw na aram kan gabos an manungod sa komisyon kan eleksyon?,Train
+737,EL0738,What is the purpose of the election commission?,Ano an katuyuhan komisyon kan eleksyon?,Ano an katuyuhan komisyon kan eleksyon?,Validation
+738,EL0739,Who can participate in the election commission?,Siisay an puwedeng makikilahok sa komisyon kan eleksyon?,Siisay an puwedeng makikilahok sa komisyon kan eleksyon?,Train
+739,EL0740,How can we keep the election commission fair?,Paano ta mapapanatiling patas komisyon kan eleksyon?,Paano ta mapapanatiling patas komisyon kan eleksyon?,Train
+740,EL0741,What information is needed for the election commission?,Anong impormasyon an kaipuhan para sa komisyon kan eleksyon?,Anong impormasyon an kaipuhan para sa komisyon kan eleksyon?,Test
+741,EL0742,Can technology improve the election commission?,Maaari daw na mapauswag kan teknolohiya komisyon kan eleksyon?,Maaari daw na mapauswag kan teknolohiya komisyon kan eleksyon?,Test
+742,EL0743,How does the election commission affect the community?,Paano naaapektaran kan komisyon kan eleksyon an komunidad?,Paano naaapektaran kan komisyon kan eleksyon an komunidad?,Train
+743,EL0744,What are the duties of people involved in the election commission?,Ano an mga obligasyon kan mga tawo na kabali sa komisyon kan eleksyon?,Ano an mga obligasyon kan mga tawo na kabali sa komisyon kan eleksyon?,Train
+744,EL0745,How can we avoid problems during the election commission?,Paano ta maiiwasan an mga problema durante sa komisyon kan eleksyon?,Paano ta maiiwasan an mga problema durante sa komisyon kan eleksyon?,Train
+745,EL0746,Is it important to follow the rules about the election commission?,Importante daw na sunodon an mga patakaran manungod sa komisyon kan eleksyon?,Importante daw na sunodon an mga patakaran manungod sa komisyon kan eleksyon?,Train
+746,EL0747,What can young people do about the election commission?,Ano an puwedeng gibohon kan mga hoben manungod sa komisyon kan eleksyon?,Ano an puwedeng gibohon kan mga hoben manungod sa komisyon kan eleksyon?,Train
+747,EL0748,How can voters make good decisions about the election commission?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa komisyon kan eleksyon?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa komisyon kan eleksyon?,Train
+748,EL0749,What makes the election commission successful?,Ano an makakatabang para magin matagumpay komisyon kan eleksyon?,Ano an makakatabang para magin matagumpay komisyon kan eleksyon?,Train
+749,EL0750,How can we protect the election commission?,Paano ta mapoprotektaran komisyon kan eleksyon?,Paano ta mapoprotektaran komisyon kan eleksyon?,Validation
+750,EL0751,Why is a candidate debate important?,Taano ta importante debate kan mga kandidato?,Taano ta importante debate kan mga kandidato?,Train
+751,EL0752,Who is responsible for a candidate debate?,Siisay an responsable para sa debate kan mga kandidato?,Siisay an responsable para sa debate kan mga kandidato?,Train
+752,EL0753,When does a candidate debate happen?,Kasuarin nangyayari debate kan mga kandidato?,Kasuarin nangyayari debate kan mga kandidato?,Train
+753,EL0754,Where can people learn about a candidate debate?,Taga sain makakaaram an mga tawo manungod sa debate kan mga kandidato?,Taga sain makakaaram an mga tawo manungod sa debate kan mga kandidato?,Validation
+754,EL0755,How does a candidate debate work?,Paano naggigibo debate kan mga kandidato?,Paano naggigibo debate kan mga kandidato?,Train
+755,EL0756,Can a candidate debate help the community?,Makakatabang daw sa komunidad debate kan mga kandidato?,Makakatabang daw sa komunidad debate kan mga kandidato?,Train
+756,EL0757,What should voters know about a candidate debate?,Ano an dapat maaraman kan mga botante manungod sa debate kan mga kandidato?,Ano an dapat maaraman kan mga botante manungod sa debate kan mga kandidato?,Train
+757,EL0758,Is a candidate debate important for democracy?,Importante daw debate kan mga kandidato para sa demokrasya?,Importante daw debate kan mga kandidato para sa demokrasya?,Train
+758,EL0759,How can we improve a candidate debate?,Paano ta mapapauswag debate kan mga kandidato?,Paano ta mapapauswag debate kan mga kandidato?,Train
+759,EL0760,What problems can happen during a candidate debate?,Anong mga problema an puwedeng mangyari durante sa debate kan mga kandidato?,Anong mga problema an puwedeng mangyari durante sa debate kan mga kandidato?,Train
+760,EL0761,How can people prepare for a candidate debate?,Paano makakapreparar an mga tawo para sa debate kan mga kandidato?,Paano makakapreparar an mga tawo para sa debate kan mga kandidato?,Train
+761,EL0762,Should everyone understand a candidate debate?,Dapat daw na aram kan gabos an manungod sa debate kan mga kandidato?,Dapat daw na aram kan gabos an manungod sa debate kan mga kandidato?,Test
+762,EL0763,What is the purpose of a candidate debate?,Ano an katuyuhan debate kan mga kandidato?,Ano an katuyuhan debate kan mga kandidato?,Train
+763,EL0764,Who can participate in a candidate debate?,Siisay an puwedeng makikilahok sa debate kan mga kandidato?,Siisay an puwedeng makikilahok sa debate kan mga kandidato?,Train
+764,EL0765,How can we keep a candidate debate fair?,Paano ta mapapanatiling patas debate kan mga kandidato?,Paano ta mapapanatiling patas debate kan mga kandidato?,Test
+765,EL0766,What information is needed for a candidate debate?,Anong impormasyon an kaipuhan para sa debate kan mga kandidato?,Anong impormasyon an kaipuhan para sa debate kan mga kandidato?,Train
+766,EL0767,Can technology improve a candidate debate?,Maaari daw na mapauswag kan teknolohiya debate kan mga kandidato?,Maaari daw na mapauswag kan teknolohiya debate kan mga kandidato?,Train
+767,EL0768,How does a candidate debate affect the community?,Paano naaapektaran kan debate kan mga kandidato an komunidad?,Paano naaapektaran kan debate kan mga kandidato an komunidad?,Validation
+768,EL0769,What are the duties of people involved in a candidate debate?,Ano an mga obligasyon kan mga tawo na kabali sa debate kan mga kandidato?,Ano an mga obligasyon kan mga tawo na kabali sa debate kan mga kandidato?,Train
+769,EL0770,How can we avoid problems during a candidate debate?,Paano ta maiiwasan an mga problema durante sa debate kan mga kandidato?,Paano ta maiiwasan an mga problema durante sa debate kan mga kandidato?,Train
+770,EL0771,Is it important to follow the rules about a candidate debate?,Importante daw na sunodon an mga patakaran manungod sa debate kan mga kandidato?,Importante daw na sunodon an mga patakaran manungod sa debate kan mga kandidato?,Train
+771,EL0772,What can young people do about a candidate debate?,Ano an puwedeng gibohon kan mga hoben manungod sa debate kan mga kandidato?,Ano an puwedeng gibohon kan mga hoben manungod sa debate kan mga kandidato?,Train
+772,EL0773,How can voters make good decisions about a candidate debate?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa debate kan mga kandidato?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa debate kan mga kandidato?,Train
+773,EL0774,What makes a candidate debate successful?,Ano an makakatabang para magin matagumpay debate kan mga kandidato?,Ano an makakatabang para magin matagumpay debate kan mga kandidato?,Train
+774,EL0775,How can we protect a candidate debate?,Paano ta mapoprotektaran debate kan mga kandidato?,Paano ta mapoprotektaran debate kan mga kandidato?,Train
+775,EL0776,Why is a campaign poster important?,Taano ta importante poster kan kampanya?,Taano ta importante poster kan kampanya?,Train
+776,EL0777,Who is responsible for a campaign poster?,Siisay an responsable para sa poster kan kampanya?,Siisay an responsable para sa poster kan kampanya?,Train
+777,EL0778,When does a campaign poster happen?,Kasuarin nangyayari poster kan kampanya?,Kasuarin nangyayari poster kan kampanya?,Train
+778,EL0779,Where can people learn about a campaign poster?,Taga sain makakaaram an mga tawo manungod sa poster kan kampanya?,Taga sain makakaaram an mga tawo manungod sa poster kan kampanya?,Train
+779,EL0780,How does a campaign poster work?,Paano naggigibo poster kan kampanya?,Paano naggigibo poster kan kampanya?,Train
+780,EL0781,Can a campaign poster help the community?,Makakatabang daw sa komunidad poster kan kampanya?,Makakatabang daw sa komunidad poster kan kampanya?,Train
+781,EL0782,What should voters know about a campaign poster?,Ano an dapat maaraman kan mga botante manungod sa poster kan kampanya?,Ano an dapat maaraman kan mga botante manungod sa poster kan kampanya?,Train
+782,EL0783,Is a campaign poster important for democracy?,Importante daw poster kan kampanya para sa demokrasya?,Importante daw poster kan kampanya para sa demokrasya?,Train
+783,EL0784,How can we improve a campaign poster?,Paano ta mapapauswag poster kan kampanya?,Paano ta mapapauswag poster kan kampanya?,Validation
+784,EL0785,What problems can happen during a campaign poster?,Anong mga problema an puwedeng mangyari durante sa poster kan kampanya?,Anong mga problema an puwedeng mangyari durante sa poster kan kampanya?,Train
+785,EL0786,How can people prepare for a campaign poster?,Paano makakapreparar an mga tawo para sa poster kan kampanya?,Paano makakapreparar an mga tawo para sa poster kan kampanya?,Train
+786,EL0787,Should everyone understand a campaign poster?,Dapat daw na aram kan gabos an manungod sa poster kan kampanya?,Dapat daw na aram kan gabos an manungod sa poster kan kampanya?,Train
+787,EL0788,What is the purpose of a campaign poster?,Ano an katuyuhan poster kan kampanya?,Ano an katuyuhan poster kan kampanya?,Validation
+788,EL0789,Who can participate in a campaign poster?,Siisay an puwedeng makikilahok sa poster kan kampanya?,Siisay an puwedeng makikilahok sa poster kan kampanya?,Train
+789,EL0790,How can we keep a campaign poster fair?,Paano ta mapapanatiling patas poster kan kampanya?,Paano ta mapapanatiling patas poster kan kampanya?,Validation
+790,EL0791,What information is needed for a campaign poster?,Anong impormasyon an kaipuhan para sa poster kan kampanya?,Anong impormasyon an kaipuhan para sa poster kan kampanya?,Train
+791,EL0792,Can technology improve a campaign poster?,Maaari daw na mapauswag kan teknolohiya poster kan kampanya?,Maaari daw na mapauswag kan teknolohiya poster kan kampanya?,Train
+792,EL0793,How does a campaign poster affect the community?,Paano naaapektaran kan poster kan kampanya an komunidad?,Paano naaapektaran kan poster kan kampanya an komunidad?,Train
+793,EL0794,What are the duties of people involved in a campaign poster?,Ano an mga obligasyon kan mga tawo na kabali sa poster kan kampanya?,Ano an mga obligasyon kan mga tawo na kabali sa poster kan kampanya?,Train
+794,EL0795,How can we avoid problems during a campaign poster?,Paano ta maiiwasan an mga problema durante sa poster kan kampanya?,Paano ta maiiwasan an mga problema durante sa poster kan kampanya?,Train
+795,EL0796,Is it important to follow the rules about a campaign poster?,Importante daw na sunodon an mga patakaran manungod sa poster kan kampanya?,Importante daw na sunodon an mga patakaran manungod sa poster kan kampanya?,Train
+796,EL0797,What can young people do about a campaign poster?,Ano an puwedeng gibohon kan mga hoben manungod sa poster kan kampanya?,Ano an puwedeng gibohon kan mga hoben manungod sa poster kan kampanya?,Validation
+797,EL0798,How can voters make good decisions about a campaign poster?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa poster kan kampanya?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa poster kan kampanya?,Test
+798,EL0799,What makes a campaign poster successful?,Ano an makakatabang para magin matagumpay poster kan kampanya?,Ano an makakatabang para magin matagumpay poster kan kampanya?,Test
+799,EL0800,How can we protect a campaign poster?,Paano ta mapoprotektaran poster kan kampanya?,Paano ta mapoprotektaran poster kan kampanya?,Validation
+800,EL0801,Why is a campaign promise important?,Taano ta importante promesa sa kampanya?,Taano ta importante promesa sa kampanya?,Test
+801,EL0802,Who is responsible for a campaign promise?,Siisay an responsable para sa promesa sa kampanya?,Siisay an responsable para sa promesa sa kampanya?,Train
+802,EL0803,When does a campaign promise happen?,Kasuarin nangyayari promesa sa kampanya?,Kasuarin nangyayari promesa sa kampanya?,Test
+803,EL0804,Where can people learn about a campaign promise?,Taga sain makakaaram an mga tawo manungod sa promesa sa kampanya?,Taga sain makakaaram an mga tawo manungod sa promesa sa kampanya?,Train
+804,EL0805,How does a campaign promise work?,Paano naggigibo promesa sa kampanya?,Paano naggigibo promesa sa kampanya?,Train
+805,EL0806,Can a campaign promise help the community?,Makakatabang daw sa komunidad promesa sa kampanya?,Makakatabang daw sa komunidad promesa sa kampanya?,Train
+806,EL0807,What should voters know about a campaign promise?,Ano an dapat maaraman kan mga botante manungod sa promesa sa kampanya?,Ano an dapat maaraman kan mga botante manungod sa promesa sa kampanya?,Train
+807,EL0808,Is a campaign promise important for democracy?,Importante daw promesa sa kampanya para sa demokrasya?,Importante daw promesa sa kampanya para sa demokrasya?,Train
+808,EL0809,How can we improve a campaign promise?,Paano ta mapapauswag promesa sa kampanya?,Paano ta mapapauswag promesa sa kampanya?,Train
+809,EL0810,What problems can happen during a campaign promise?,Anong mga problema an puwedeng mangyari durante sa promesa sa kampanya?,Anong mga problema an puwedeng mangyari durante sa promesa sa kampanya?,Train
+810,EL0811,How can people prepare for a campaign promise?,Paano makakapreparar an mga tawo para sa promesa sa kampanya?,Paano makakapreparar an mga tawo para sa promesa sa kampanya?,Test
+811,EL0812,Should everyone understand a campaign promise?,Dapat daw na aram kan gabos an manungod sa promesa sa kampanya?,Dapat daw na aram kan gabos an manungod sa promesa sa kampanya?,Test
+812,EL0813,What is the purpose of a campaign promise?,Ano an katuyuhan promesa sa kampanya?,Ano an katuyuhan promesa sa kampanya?,Train
+813,EL0814,Who can participate in a campaign promise?,Siisay an puwedeng makikilahok sa promesa sa kampanya?,Siisay an puwedeng makikilahok sa promesa sa kampanya?,Train
+814,EL0815,How can we keep a campaign promise fair?,Paano ta mapapanatiling patas promesa sa kampanya?,Paano ta mapapanatiling patas promesa sa kampanya?,Train
+815,EL0816,What information is needed for a campaign promise?,Anong impormasyon an kaipuhan para sa promesa sa kampanya?,Anong impormasyon an kaipuhan para sa promesa sa kampanya?,Train
+816,EL0817,Can technology improve a campaign promise?,Maaari daw na mapauswag kan teknolohiya promesa sa kampanya?,Maaari daw na mapauswag kan teknolohiya promesa sa kampanya?,Test
+817,EL0818,How does a campaign promise affect the community?,Paano naaapektaran kan promesa sa kampanya an komunidad?,Paano naaapektaran kan promesa sa kampanya an komunidad?,Train
+818,EL0819,What are the duties of people involved in a campaign promise?,Ano an mga obligasyon kan mga tawo na kabali sa promesa sa kampanya?,Ano an mga obligasyon kan mga tawo na kabali sa promesa sa kampanya?,Train
+819,EL0820,How can we avoid problems during a campaign promise?,Paano ta maiiwasan an mga problema durante sa promesa sa kampanya?,Paano ta maiiwasan an mga problema durante sa promesa sa kampanya?,Train
+820,EL0821,Is it important to follow the rules about a campaign promise?,Importante daw na sunodon an mga patakaran manungod sa promesa sa kampanya?,Importante daw na sunodon an mga patakaran manungod sa promesa sa kampanya?,Test
+821,EL0822,What can young people do about a campaign promise?,Ano an puwedeng gibohon kan mga hoben manungod sa promesa sa kampanya?,Ano an puwedeng gibohon kan mga hoben manungod sa promesa sa kampanya?,Train
+822,EL0823,How can voters make good decisions about a campaign promise?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa promesa sa kampanya?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa promesa sa kampanya?,Test
+823,EL0824,What makes a campaign promise successful?,Ano an makakatabang para magin matagumpay promesa sa kampanya?,Ano an makakatabang para magin matagumpay promesa sa kampanya?,Test
+824,EL0825,How can we protect a campaign promise?,Paano ta mapoprotektaran promesa sa kampanya?,Paano ta mapoprotektaran promesa sa kampanya?,Validation
+825,EL0826,Why is an election observer important?,Taano ta importante obserbador kan eleksyon?,Taano ta importante obserbador kan eleksyon?,Train
+826,EL0827,Who is responsible for an election observer?,Siisay an responsable para sa obserbador kan eleksyon?,Siisay an responsable para sa obserbador kan eleksyon?,Validation
+827,EL0828,When does an election observer happen?,Kasuarin nangyayari obserbador kan eleksyon?,Kasuarin nangyayari obserbador kan eleksyon?,Validation
+828,EL0829,Where can people learn about an election observer?,Taga sain makakaaram an mga tawo manungod sa obserbador kan eleksyon?,Taga sain makakaaram an mga tawo manungod sa obserbador kan eleksyon?,Train
+829,EL0830,How does an election observer work?,Paano naggigibo obserbador kan eleksyon?,Paano naggigibo obserbador kan eleksyon?,Validation
+830,EL0831,Can an election observer help the community?,Makakatabang daw sa komunidad obserbador kan eleksyon?,Makakatabang daw sa komunidad obserbador kan eleksyon?,Train
+831,EL0832,What should voters know about an election observer?,Ano an dapat maaraman kan mga botante manungod sa obserbador kan eleksyon?,Ano an dapat maaraman kan mga botante manungod sa obserbador kan eleksyon?,Train
+832,EL0833,Is an election observer important for democracy?,Importante daw obserbador kan eleksyon para sa demokrasya?,Importante daw obserbador kan eleksyon para sa demokrasya?,Train
+833,EL0834,How can we improve an election observer?,Paano ta mapapauswag obserbador kan eleksyon?,Paano ta mapapauswag obserbador kan eleksyon?,Train
+834,EL0835,What problems can happen during an election observer?,Anong mga problema an puwedeng mangyari durante sa obserbador kan eleksyon?,Anong mga problema an puwedeng mangyari durante sa obserbador kan eleksyon?,Train
+835,EL0836,How can people prepare for an election observer?,Paano makakapreparar an mga tawo para sa obserbador kan eleksyon?,Paano makakapreparar an mga tawo para sa obserbador kan eleksyon?,Train
+836,EL0837,Should everyone understand an election observer?,Dapat daw na aram kan gabos an manungod sa obserbador kan eleksyon?,Dapat daw na aram kan gabos an manungod sa obserbador kan eleksyon?,Validation
+837,EL0838,What is the purpose of an election observer?,Ano an katuyuhan obserbador kan eleksyon?,Ano an katuyuhan obserbador kan eleksyon?,Validation
+838,EL0839,Who can participate in an election observer?,Siisay an puwedeng makikilahok sa obserbador kan eleksyon?,Siisay an puwedeng makikilahok sa obserbador kan eleksyon?,Train
+839,EL0840,How can we keep an election observer fair?,Paano ta mapapanatiling patas obserbador kan eleksyon?,Paano ta mapapanatiling patas obserbador kan eleksyon?,Train
+840,EL0841,What information is needed for an election observer?,Anong impormasyon an kaipuhan para sa obserbador kan eleksyon?,Anong impormasyon an kaipuhan para sa obserbador kan eleksyon?,Train
+841,EL0842,Can technology improve an election observer?,Maaari daw na mapauswag kan teknolohiya obserbador kan eleksyon?,Maaari daw na mapauswag kan teknolohiya obserbador kan eleksyon?,Train
+842,EL0843,How does an election observer affect the community?,Paano naaapektaran kan obserbador kan eleksyon an komunidad?,Paano naaapektaran kan obserbador kan eleksyon an komunidad?,Train
+843,EL0844,What are the duties of people involved in an election observer?,Ano an mga obligasyon kan mga tawo na kabali sa obserbador kan eleksyon?,Ano an mga obligasyon kan mga tawo na kabali sa obserbador kan eleksyon?,Train
+844,EL0845,How can we avoid problems during an election observer?,Paano ta maiiwasan an mga problema durante sa obserbador kan eleksyon?,Paano ta maiiwasan an mga problema durante sa obserbador kan eleksyon?,Train
+845,EL0846,Is it important to follow the rules about an election observer?,Importante daw na sunodon an mga patakaran manungod sa obserbador kan eleksyon?,Importante daw na sunodon an mga patakaran manungod sa obserbador kan eleksyon?,Test
+846,EL0847,What can young people do about an election observer?,Ano an puwedeng gibohon kan mga hoben manungod sa obserbador kan eleksyon?,Ano an puwedeng gibohon kan mga hoben manungod sa obserbador kan eleksyon?,Train
+847,EL0848,How can voters make good decisions about an election observer?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa obserbador kan eleksyon?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa obserbador kan eleksyon?,Train
+848,EL0849,What makes an election observer successful?,Ano an makakatabang para magin matagumpay obserbador kan eleksyon?,Ano an makakatabang para magin matagumpay obserbador kan eleksyon?,Train
+849,EL0850,How can we protect an election observer?,Paano ta mapoprotektaran obserbador kan eleksyon?,Paano ta mapoprotektaran obserbador kan eleksyon?,Validation
+850,EL0851,Why is a vote receipt important?,Taano ta importante resibo kan boto?,Taano ta importante resibo kan boto?,Train
+851,EL0852,Who is responsible for a vote receipt?,Siisay an responsable para sa resibo kan boto?,Siisay an responsable para sa resibo kan boto?,Train
+852,EL0853,When does a vote receipt happen?,Kasuarin nangyayari resibo kan boto?,Kasuarin nangyayari resibo kan boto?,Train
+853,EL0854,Where can people learn about a vote receipt?,Taga sain makakaaram an mga tawo manungod sa resibo kan boto?,Taga sain makakaaram an mga tawo manungod sa resibo kan boto?,Train
+854,EL0855,How does a vote receipt work?,Paano naggigibo resibo kan boto?,Paano naggigibo resibo kan boto?,Train
+855,EL0856,Can a vote receipt help the community?,Makakatabang daw sa komunidad resibo kan boto?,Makakatabang daw sa komunidad resibo kan boto?,Train
+856,EL0857,What should voters know about a vote receipt?,Ano an dapat maaraman kan mga botante manungod sa resibo kan boto?,Ano an dapat maaraman kan mga botante manungod sa resibo kan boto?,Train
+857,EL0858,Is a vote receipt important for democracy?,Importante daw resibo kan boto para sa demokrasya?,Importante daw resibo kan boto para sa demokrasya?,Train
+858,EL0859,How can we improve a vote receipt?,Paano ta mapapauswag resibo kan boto?,Paano ta mapapauswag resibo kan boto?,Train
+859,EL0860,What problems can happen during a vote receipt?,Anong mga problema an puwedeng mangyari durante sa resibo kan boto?,Anong mga problema an puwedeng mangyari durante sa resibo kan boto?,Validation
+860,EL0861,How can people prepare for a vote receipt?,Paano makakapreparar an mga tawo para sa resibo kan boto?,Paano makakapreparar an mga tawo para sa resibo kan boto?,Train
+861,EL0862,Should everyone understand a vote receipt?,Dapat daw na aram kan gabos an manungod sa resibo kan boto?,Dapat daw na aram kan gabos an manungod sa resibo kan boto?,Train
+862,EL0863,What is the purpose of a vote receipt?,Ano an katuyuhan resibo kan boto?,Ano an katuyuhan resibo kan boto?,Train
+863,EL0864,Who can participate in a vote receipt?,Siisay an puwedeng makikilahok sa resibo kan boto?,Siisay an puwedeng makikilahok sa resibo kan boto?,Train
+864,EL0865,How can we keep a vote receipt fair?,Paano ta mapapanatiling patas resibo kan boto?,Paano ta mapapanatiling patas resibo kan boto?,Train
+865,EL0866,What information is needed for a vote receipt?,Anong impormasyon an kaipuhan para sa resibo kan boto?,Anong impormasyon an kaipuhan para sa resibo kan boto?,Test
+866,EL0867,Can technology improve a vote receipt?,Maaari daw na mapauswag kan teknolohiya resibo kan boto?,Maaari daw na mapauswag kan teknolohiya resibo kan boto?,Test
+867,EL0868,How does a vote receipt affect the community?,Paano naaapektaran kan resibo kan boto an komunidad?,Paano naaapektaran kan resibo kan boto an komunidad?,Validation
+868,EL0869,What are the duties of people involved in a vote receipt?,Ano an mga obligasyon kan mga tawo na kabali sa resibo kan boto?,Ano an mga obligasyon kan mga tawo na kabali sa resibo kan boto?,Test
+869,EL0870,How can we avoid problems during a vote receipt?,Paano ta maiiwasan an mga problema durante sa resibo kan boto?,Paano ta maiiwasan an mga problema durante sa resibo kan boto?,Train
+870,EL0871,Is it important to follow the rules about a vote receipt?,Importante daw na sunodon an mga patakaran manungod sa resibo kan boto?,Importante daw na sunodon an mga patakaran manungod sa resibo kan boto?,Train
+871,EL0872,What can young people do about a vote receipt?,Ano an puwedeng gibohon kan mga hoben manungod sa resibo kan boto?,Ano an puwedeng gibohon kan mga hoben manungod sa resibo kan boto?,Train
+872,EL0873,How can voters make good decisions about a vote receipt?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa resibo kan boto?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa resibo kan boto?,Train
+873,EL0874,What makes a vote receipt successful?,Ano an makakatabang para magin matagumpay resibo kan boto?,Ano an makakatabang para magin matagumpay resibo kan boto?,Train
+874,EL0875,How can we protect a vote receipt?,Paano ta mapoprotektaran resibo kan boto?,Paano ta mapoprotektaran resibo kan boto?,Train
+875,EL0876,Why is voter identification important?,Taano ta importante identipikasyon kan botante?,Taano ta importante identipikasyon kan botante?,Train
+876,EL0877,Who is responsible for voter identification?,Siisay an responsable para sa identipikasyon kan botante?,Siisay an responsable para sa identipikasyon kan botante?,Train
+877,EL0878,When does voter identification happen?,Kasuarin nangyayari identipikasyon kan botante?,Kasuarin nangyayari identipikasyon kan botante?,Train
+878,EL0879,Where can people learn about voter identification?,Taga sain makakaaram an mga tawo manungod sa identipikasyon kan botante?,Taga sain makakaaram an mga tawo manungod sa identipikasyon kan botante?,Train
+879,EL0880,How does voter identification work?,Paano naggigibo identipikasyon kan botante?,Paano naggigibo identipikasyon kan botante?,Validation
+880,EL0881,Can voter identification help the community?,Makakatabang daw sa komunidad identipikasyon kan botante?,Makakatabang daw sa komunidad identipikasyon kan botante?,Train
+881,EL0882,What should voters know about voter identification?,Ano an dapat maaraman kan mga botante manungod sa identipikasyon kan botante?,Ano an dapat maaraman kan mga botante manungod sa identipikasyon kan botante?,Train
+882,EL0883,Is voter identification important for democracy?,Importante daw identipikasyon kan botante para sa demokrasya?,Importante daw identipikasyon kan botante para sa demokrasya?,Train
+883,EL0884,How can we improve voter identification?,Paano ta mapapauswag identipikasyon kan botante?,Paano ta mapapauswag identipikasyon kan botante?,Test
+884,EL0885,What problems can happen during voter identification?,Anong mga problema an puwedeng mangyari durante sa identipikasyon kan botante?,Anong mga problema an puwedeng mangyari durante sa identipikasyon kan botante?,Validation
+885,EL0886,How can people prepare for voter identification?,Paano makakapreparar an mga tawo para sa identipikasyon kan botante?,Paano makakapreparar an mga tawo para sa identipikasyon kan botante?,Train
+886,EL0887,Should everyone understand voter identification?,Dapat daw na aram kan gabos an manungod sa identipikasyon kan botante?,Dapat daw na aram kan gabos an manungod sa identipikasyon kan botante?,Train
+887,EL0888,What is the purpose of voter identification?,Ano an katuyuhan identipikasyon kan botante?,Ano an katuyuhan identipikasyon kan botante?,Train
+888,EL0889,Who can participate in voter identification?,Siisay an puwedeng makikilahok sa identipikasyon kan botante?,Siisay an puwedeng makikilahok sa identipikasyon kan botante?,Train
+889,EL0890,How can we keep voter identification fair?,Paano ta mapapanatiling patas identipikasyon kan botante?,Paano ta mapapanatiling patas identipikasyon kan botante?,Train
+890,EL0891,What information is needed for voter identification?,Anong impormasyon an kaipuhan para sa identipikasyon kan botante?,Anong impormasyon an kaipuhan para sa identipikasyon kan botante?,Train
+891,EL0892,Can technology improve voter identification?,Maaari daw na mapauswag kan teknolohiya identipikasyon kan botante?,Maaari daw na mapauswag kan teknolohiya identipikasyon kan botante?,Train
+892,EL0893,How does voter identification affect the community?,Paano naaapektaran kan identipikasyon kan botante an komunidad?,Paano naaapektaran kan identipikasyon kan botante an komunidad?,Test
+893,EL0894,What are the duties of people involved in voter identification?,Ano an mga obligasyon kan mga tawo na kabali sa identipikasyon kan botante?,Ano an mga obligasyon kan mga tawo na kabali sa identipikasyon kan botante?,Test
+894,EL0895,How can we avoid problems during voter identification?,Paano ta maiiwasan an mga problema durante sa identipikasyon kan botante?,Paano ta maiiwasan an mga problema durante sa identipikasyon kan botante?,Test
+895,EL0896,Is it important to follow the rules about voter identification?,Importante daw na sunodon an mga patakaran manungod sa identipikasyon kan botante?,Importante daw na sunodon an mga patakaran manungod sa identipikasyon kan botante?,Train
+896,EL0897,What can young people do about voter identification?,Ano an puwedeng gibohon kan mga hoben manungod sa identipikasyon kan botante?,Ano an puwedeng gibohon kan mga hoben manungod sa identipikasyon kan botante?,Test
+897,EL0898,How can voters make good decisions about voter identification?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa identipikasyon kan botante?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa identipikasyon kan botante?,Train
+898,EL0899,What makes voter identification successful?,Ano an makakatabang para magin matagumpay identipikasyon kan botante?,Ano an makakatabang para magin matagumpay identipikasyon kan botante?,Train
+899,EL0900,How can we protect voter identification?,Paano ta mapoprotektaran identipikasyon kan botante?,Paano ta mapoprotektaran identipikasyon kan botante?,Test
+900,EL0901,Why is election information important?,Taano ta importante impormasyon manungod sa eleksyon?,Taano ta importante impormasyon manungod sa eleksyon?,Validation
+901,EL0902,Who is responsible for election information?,Siisay an responsable para sa impormasyon manungod sa eleksyon?,Siisay an responsable para sa impormasyon manungod sa eleksyon?,Test
+902,EL0903,When does election information happen?,Kasuarin nangyayari impormasyon manungod sa eleksyon?,Kasuarin nangyayari impormasyon manungod sa eleksyon?,Validation
+903,EL0904,Where can people learn about election information?,Taga sain makakaaram an mga tawo manungod sa impormasyon manungod sa eleksyon?,Taga sain makakaaram an mga tawo manungod sa impormasyon manungod sa eleksyon?,Train
+904,EL0905,How does election information work?,Paano naggigibo impormasyon manungod sa eleksyon?,Paano naggigibo impormasyon manungod sa eleksyon?,Test
+905,EL0906,Can election information help the community?,Makakatabang daw sa komunidad impormasyon manungod sa eleksyon?,Makakatabang daw sa komunidad impormasyon manungod sa eleksyon?,Train
+906,EL0907,What should voters know about election information?,Ano an dapat maaraman kan mga botante manungod sa impormasyon manungod sa eleksyon?,Ano an dapat maaraman kan mga botante manungod sa impormasyon manungod sa eleksyon?,Train
+907,EL0908,Is election information important for democracy?,Importante daw impormasyon manungod sa eleksyon para sa demokrasya?,Importante daw impormasyon manungod sa eleksyon para sa demokrasya?,Test
+908,EL0909,How can we improve election information?,Paano ta mapapauswag impormasyon manungod sa eleksyon?,Paano ta mapapauswag impormasyon manungod sa eleksyon?,Train
+909,EL0910,What problems can happen during election information?,Anong mga problema an puwedeng mangyari durante sa impormasyon manungod sa eleksyon?,Anong mga problema an puwedeng mangyari durante sa impormasyon manungod sa eleksyon?,Train
+910,EL0911,How can people prepare for election information?,Paano makakapreparar an mga tawo para sa impormasyon manungod sa eleksyon?,Paano makakapreparar an mga tawo para sa impormasyon manungod sa eleksyon?,Train
+911,EL0912,Should everyone understand election information?,Dapat daw na aram kan gabos an manungod sa impormasyon manungod sa eleksyon?,Dapat daw na aram kan gabos an manungod sa impormasyon manungod sa eleksyon?,Train
+912,EL0913,What is the purpose of election information?,Ano an katuyuhan impormasyon manungod sa eleksyon?,Ano an katuyuhan impormasyon manungod sa eleksyon?,Train
+913,EL0914,Who can participate in election information?,Siisay an puwedeng makikilahok sa impormasyon manungod sa eleksyon?,Siisay an puwedeng makikilahok sa impormasyon manungod sa eleksyon?,Train
+914,EL0915,How can we keep election information fair?,Paano ta mapapanatiling patas impormasyon manungod sa eleksyon?,Paano ta mapapanatiling patas impormasyon manungod sa eleksyon?,Validation
+915,EL0916,What information is needed for election information?,Anong impormasyon an kaipuhan para sa impormasyon manungod sa eleksyon?,Anong impormasyon an kaipuhan para sa impormasyon manungod sa eleksyon?,Train
+916,EL0917,Can technology improve election information?,Maaari daw na mapauswag kan teknolohiya impormasyon manungod sa eleksyon?,Maaari daw na mapauswag kan teknolohiya impormasyon manungod sa eleksyon?,Validation
+917,EL0918,How does election information affect the community?,Paano naaapektaran kan impormasyon manungod sa eleksyon an komunidad?,Paano naaapektaran kan impormasyon manungod sa eleksyon an komunidad?,Test
+918,EL0919,What are the duties of people involved in election information?,Ano an mga obligasyon kan mga tawo na kabali sa impormasyon manungod sa eleksyon?,Ano an mga obligasyon kan mga tawo na kabali sa impormasyon manungod sa eleksyon?,Validation
+919,EL0920,How can we avoid problems during election information?,Paano ta maiiwasan an mga problema durante sa impormasyon manungod sa eleksyon?,Paano ta maiiwasan an mga problema durante sa impormasyon manungod sa eleksyon?,Train
+920,EL0921,Is it important to follow the rules about election information?,Importante daw na sunodon an mga patakaran manungod sa impormasyon manungod sa eleksyon?,Importante daw na sunodon an mga patakaran manungod sa impormasyon manungod sa eleksyon?,Train
+921,EL0922,What can young people do about election information?,Ano an puwedeng gibohon kan mga hoben manungod sa impormasyon manungod sa eleksyon?,Ano an puwedeng gibohon kan mga hoben manungod sa impormasyon manungod sa eleksyon?,Train
+922,EL0923,How can voters make good decisions about election information?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa impormasyon manungod sa eleksyon?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa impormasyon manungod sa eleksyon?,Validation
+923,EL0924,What makes election information successful?,Ano an makakatabang para magin matagumpay impormasyon manungod sa eleksyon?,Ano an makakatabang para magin matagumpay impormasyon manungod sa eleksyon?,Train
+924,EL0925,How can we protect election information?,Paano ta mapoprotektaran impormasyon manungod sa eleksyon?,Paano ta mapoprotektaran impormasyon manungod sa eleksyon?,Test
+925,EL0926,Why is the voting period important?,Taano ta importante panahon nin pagboto?,Taano ta importante panahon nin pagboto?,Validation
+926,EL0927,Who is responsible for the voting period?,Siisay an responsable para sa panahon nin pagboto?,Siisay an responsable para sa panahon nin pagboto?,Train
+927,EL0928,When does the voting period happen?,Kasuarin nangyayari panahon nin pagboto?,Kasuarin nangyayari panahon nin pagboto?,Train
+928,EL0929,Where can people learn about the voting period?,Taga sain makakaaram an mga tawo manungod sa panahon nin pagboto?,Taga sain makakaaram an mga tawo manungod sa panahon nin pagboto?,Train
+929,EL0930,How does the voting period work?,Paano naggigibo panahon nin pagboto?,Paano naggigibo panahon nin pagboto?,Train
+930,EL0931,Can the voting period help the community?,Makakatabang daw sa komunidad panahon nin pagboto?,Makakatabang daw sa komunidad panahon nin pagboto?,Train
+931,EL0932,What should voters know about the voting period?,Ano an dapat maaraman kan mga botante manungod sa panahon nin pagboto?,Ano an dapat maaraman kan mga botante manungod sa panahon nin pagboto?,Train
+932,EL0933,Is the voting period important for democracy?,Importante daw panahon nin pagboto para sa demokrasya?,Importante daw panahon nin pagboto para sa demokrasya?,Train
+933,EL0934,How can we improve the voting period?,Paano ta mapapauswag panahon nin pagboto?,Paano ta mapapauswag panahon nin pagboto?,Train
+934,EL0935,What problems can happen during the voting period?,Anong mga problema an puwedeng mangyari durante sa panahon nin pagboto?,Anong mga problema an puwedeng mangyari durante sa panahon nin pagboto?,Train
+935,EL0936,How can people prepare for the voting period?,Paano makakapreparar an mga tawo para sa panahon nin pagboto?,Paano makakapreparar an mga tawo para sa panahon nin pagboto?,Validation
+936,EL0937,Should everyone understand the voting period?,Dapat daw na aram kan gabos an manungod sa panahon nin pagboto?,Dapat daw na aram kan gabos an manungod sa panahon nin pagboto?,Validation
+937,EL0938,What is the purpose of the voting period?,Ano an katuyuhan panahon nin pagboto?,Ano an katuyuhan panahon nin pagboto?,Train
+938,EL0939,Who can participate in the voting period?,Siisay an puwedeng makikilahok sa panahon nin pagboto?,Siisay an puwedeng makikilahok sa panahon nin pagboto?,Validation
+939,EL0940,How can we keep the voting period fair?,Paano ta mapapanatiling patas panahon nin pagboto?,Paano ta mapapanatiling patas panahon nin pagboto?,Train
+940,EL0941,What information is needed for the voting period?,Anong impormasyon an kaipuhan para sa panahon nin pagboto?,Anong impormasyon an kaipuhan para sa panahon nin pagboto?,Train
+941,EL0942,Can technology improve the voting period?,Maaari daw na mapauswag kan teknolohiya panahon nin pagboto?,Maaari daw na mapauswag kan teknolohiya panahon nin pagboto?,Test
+942,EL0943,How does the voting period affect the community?,Paano naaapektaran kan panahon nin pagboto an komunidad?,Paano naaapektaran kan panahon nin pagboto an komunidad?,Validation
+943,EL0944,What are the duties of people involved in the voting period?,Ano an mga obligasyon kan mga tawo na kabali sa panahon nin pagboto?,Ano an mga obligasyon kan mga tawo na kabali sa panahon nin pagboto?,Train
+944,EL0945,How can we avoid problems during the voting period?,Paano ta maiiwasan an mga problema durante sa panahon nin pagboto?,Paano ta maiiwasan an mga problema durante sa panahon nin pagboto?,Train
+945,EL0946,Is it important to follow the rules about the voting period?,Importante daw na sunodon an mga patakaran manungod sa panahon nin pagboto?,Importante daw na sunodon an mga patakaran manungod sa panahon nin pagboto?,Train
+946,EL0947,What can young people do about the voting period?,Ano an puwedeng gibohon kan mga hoben manungod sa panahon nin pagboto?,Ano an puwedeng gibohon kan mga hoben manungod sa panahon nin pagboto?,Validation
+947,EL0948,How can voters make good decisions about the voting period?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa panahon nin pagboto?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa panahon nin pagboto?,Test
+948,EL0949,What makes the voting period successful?,Ano an makakatabang para magin matagumpay panahon nin pagboto?,Ano an makakatabang para magin matagumpay panahon nin pagboto?,Validation
+949,EL0950,How can we protect the voting period?,Paano ta mapoprotektaran panahon nin pagboto?,Paano ta mapoprotektaran panahon nin pagboto?,Train
+950,EL0951,Why is the election venue important?,Taano ta importante lugar kan eleksyon?,Taano ta importante lugar kan eleksyon?,Test
+951,EL0952,Who is responsible for the election venue?,Siisay an responsable para sa lugar kan eleksyon?,Siisay an responsable para sa lugar kan eleksyon?,Train
+952,EL0953,When does the election venue happen?,Kasuarin nangyayari lugar kan eleksyon?,Kasuarin nangyayari lugar kan eleksyon?,Train
+953,EL0954,Where can people learn about the election venue?,Taga sain makakaaram an mga tawo manungod sa lugar kan eleksyon?,Taga sain makakaaram an mga tawo manungod sa lugar kan eleksyon?,Train
+954,EL0955,How does the election venue work?,Paano naggigibo lugar kan eleksyon?,Paano naggigibo lugar kan eleksyon?,Train
+955,EL0956,Can the election venue help the community?,Makakatabang daw sa komunidad lugar kan eleksyon?,Makakatabang daw sa komunidad lugar kan eleksyon?,Train
+956,EL0957,What should voters know about the election venue?,Ano an dapat maaraman kan mga botante manungod sa lugar kan eleksyon?,Ano an dapat maaraman kan mga botante manungod sa lugar kan eleksyon?,Train
+957,EL0958,Is the election venue important for democracy?,Importante daw lugar kan eleksyon para sa demokrasya?,Importante daw lugar kan eleksyon para sa demokrasya?,Train
+958,EL0959,How can we improve the election venue?,Paano ta mapapauswag lugar kan eleksyon?,Paano ta mapapauswag lugar kan eleksyon?,Train
+959,EL0960,What problems can happen during the election venue?,Anong mga problema an puwedeng mangyari durante sa lugar kan eleksyon?,Anong mga problema an puwedeng mangyari durante sa lugar kan eleksyon?,Validation
+960,EL0961,How can people prepare for the election venue?,Paano makakapreparar an mga tawo para sa lugar kan eleksyon?,Paano makakapreparar an mga tawo para sa lugar kan eleksyon?,Train
+961,EL0962,Should everyone understand the election venue?,Dapat daw na aram kan gabos an manungod sa lugar kan eleksyon?,Dapat daw na aram kan gabos an manungod sa lugar kan eleksyon?,Train
+962,EL0963,What is the purpose of the election venue?,Ano an katuyuhan lugar kan eleksyon?,Ano an katuyuhan lugar kan eleksyon?,Train
+963,EL0964,Who can participate in the election venue?,Siisay an puwedeng makikilahok sa lugar kan eleksyon?,Siisay an puwedeng makikilahok sa lugar kan eleksyon?,Test
+964,EL0965,How can we keep the election venue fair?,Paano ta mapapanatiling patas lugar kan eleksyon?,Paano ta mapapanatiling patas lugar kan eleksyon?,Train
+965,EL0966,What information is needed for the election venue?,Anong impormasyon an kaipuhan para sa lugar kan eleksyon?,Anong impormasyon an kaipuhan para sa lugar kan eleksyon?,Train
+966,EL0967,Can technology improve the election venue?,Maaari daw na mapauswag kan teknolohiya lugar kan eleksyon?,Maaari daw na mapauswag kan teknolohiya lugar kan eleksyon?,Train
+967,EL0968,How does the election venue affect the community?,Paano naaapektaran kan lugar kan eleksyon an komunidad?,Paano naaapektaran kan lugar kan eleksyon an komunidad?,Train
+968,EL0969,What are the duties of people involved in the election venue?,Ano an mga obligasyon kan mga tawo na kabali sa lugar kan eleksyon?,Ano an mga obligasyon kan mga tawo na kabali sa lugar kan eleksyon?,Train
+969,EL0970,How can we avoid problems during the election venue?,Paano ta maiiwasan an mga problema durante sa lugar kan eleksyon?,Paano ta maiiwasan an mga problema durante sa lugar kan eleksyon?,Train
+970,EL0971,Is it important to follow the rules about the election venue?,Importante daw na sunodon an mga patakaran manungod sa lugar kan eleksyon?,Importante daw na sunodon an mga patakaran manungod sa lugar kan eleksyon?,Train
+971,EL0972,What can young people do about the election venue?,Ano an puwedeng gibohon kan mga hoben manungod sa lugar kan eleksyon?,Ano an puwedeng gibohon kan mga hoben manungod sa lugar kan eleksyon?,Train
+972,EL0973,How can voters make good decisions about the election venue?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa lugar kan eleksyon?,Paano makakagibo nin marhay na desisyon an mga botante manungod sa lugar kan eleksyon?,Train
+973,EL0974,What makes the election venue successful?,Ano an makakatabang para magin matagumpay lugar kan eleksyon?,Ano an makakatabang para magin matagumpay lugar kan eleksyon?,Validation
+974,EL0975,How can we protect the election venue?,Paano ta mapoprotektaran lugar kan eleksyon?,Paano ta mapoprotektaran lugar kan eleksyon?,Validation
+975,EL0976,Why is voting rights important?,Taano ta importante mga karapatan sa pagboto?,Taano ta importante mga karapatan sa pagboto?,Validation
+976,EL0977,Who is responsible for voting rights?,Siisay an responsable para sa mga karapatan sa pagboto?,Siisay an responsable para sa mga karapatan sa pagboto?,Train
+977,EL0978,When does voting rights happen?,Kasuarin nangyayari mga karapatan sa pagboto?,Kasuarin nangyayari mga karapatan sa pagboto?,Test
+978,EL0979,Where can people learn about voting rights?,Taga sain makakaaram an mga tawo manungod sa mga karapatan sa pagboto?,Taga sain makakaaram an mga tawo manungod sa mga karapatan sa pagboto?,Test
+979,EL0980,How does voting rights work?,Paano naggigibo mga karapatan sa pagboto?,Paano naggigibo mga karapatan sa pagboto?,Train
+980,EL0981,Can voting rights help the community?,Makakatabang daw sa komunidad mga karapatan sa pagboto?,Makakatabang daw sa komunidad mga karapatan sa pagboto?,Train
+981,EL0982,What should voters know about voting rights?,Ano an dapat maaraman kan mga botante manungod sa mga karapatan sa pagboto?,Ano an dapat maaraman kan mga botante manungod sa mga karapatan sa pagboto?,Train
+982,EL0983,Is voting rights important for democracy?,Importante daw mga karapatan sa pagboto para sa demokrasya?,Importante daw mga karapatan sa pagboto para sa demokrasya?,Train
+983,EL0984,How can we improve voting rights?,Paano ta mapapauswag mga karapatan sa pagboto?,Paano ta mapapauswag mga karapatan sa pagboto?,Train
+984,EL0985,What problems can happen during voting rights?,Anong mga problema an puwedeng mangyari durante sa mga karapatan sa pagboto?,Anong mga problema an puwedeng mangyari durante sa mga karapatan sa pagboto?,Train
+985,EL0986,How can people prepare for voting rights?,Paano makakapreparar an mga tawo para sa mga karapatan sa pagboto?,Paano makakapreparar an mga tawo para sa mga karapatan sa pagboto?,Test
+986,EL0987,Should everyone understand voting rights?,Dapat daw na aram kan gabos an manungod sa mga karapatan sa pagboto?,Dapat daw na aram kan gabos an manungod sa mga karapatan sa pagboto?,Validation
+987,EL0988,What is the purpose of voting rights?,Ano an katuyuhan mga karapatan sa pagboto?,Ano an katuyuhan mga karapatan sa pagboto?,Train
+988,EL0989,Who can participate in voting rights?,Siisay an puwedeng makikilahok sa mga karapatan sa pagboto?,Siisay an puwedeng makikilahok sa mga karapatan sa pagboto?,Train
+989,EL0990,How can we keep voting rights fair?,Paano ta mapapanatiling patas mga karapatan sa pagboto?,Paano ta mapapanatiling patas mga karapatan sa pagboto?,Test
+990,EL0991,What information is needed for voting rights?,Anong impormasyon an kaipuhan para sa mga karapatan sa pagboto?,Anong impormasyon an kaipuhan para sa mga karapatan sa pagboto?,Train
+991,EL0992,Can technology improve voting rights?,Maaari daw na mapauswag kan teknolohiya mga karapatan sa pagboto?,Maaari daw na mapauswag kan teknolohiya mga karapatan sa pagboto?,Validation
+992,EL0993,How does voting rights affect the community?,Paano naaapektaran kan mga karapatan sa pagboto an komunidad?,Paano naaapektaran kan mga karapatan sa pagboto an komunidad?,Train
+993,EL0994,What are the duties of people involved in voting rights?,Ano an mga obligasyon kan mga tawo na kabali sa mga karapatan sa pagboto?,Ano an mga obligasyon kan mga tawo na kabali sa mga karapatan sa pagboto?,Train
+994,EL0995,How can we avoid problems during voting rights?,Paano ta maiiwasan an mga problema durante sa mga karapatan sa pagboto?,Paano ta maiiwasan an mga problema durante sa mga karapatan sa pagboto?,Test
+995,EL0996,Is it important to follow the rules about voting rights?,Importante daw na sunodon an mga patakaran manungod sa mga karapatan sa pagboto?,Importante daw na sunodon an mga patakaran manungod sa mga karapatan sa pagboto?,Validation
+996,EL0997,What can young people do about voting rights?,Ano an puwedeng gibohon kan mga hoben manungod sa mga karapatan sa pagboto?,Ano an puwedeng gibohon kan mga hoben manungod sa mga karapatan sa pagboto?,Train
