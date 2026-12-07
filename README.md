@@ -1,39 +1,45 @@
 # BikolBridge
 
-BikolBridge is a low-resource machine-translation project for English, Viracnon, and Viganon.
+Low-resource machine-translation project for English, Viracnon, and Viganon.
 
-## Repository contents
+## Repository layout
 
-The repository currently includes these packaged archives:
+- `PHASE1_CORPUS/` — corpus handling notes and conservative cleaning/splitting utility.
+- `PHASE2_MODEL_TRAINING/` — model-training setup, artifact notes, and reproducibility caveats.
+- `PHASE3_SYSTEM/` — FastAPI translation prototype, browser UI, and SQLite feedback endpoint.
+- `PHASE4_EVALUATION/` — evaluation evidence summary and limitations.
+- `docs/` — repository completeness and provenance notes.
 
-- `BIKOLBRIDGE_SOURCE_CODE.zip`
-- `BIKOLBRIDGE_GITHUB_UPLOAD.zip`
-- `BIKOLBRIDGE_FINAL_SUBMISSION-20261206T111413Z-1-001.zip`
+## Existing project packages
 
-The source archive is preserved in the repository. The individual source files have **not yet been unpacked into browsable folders** on the default branch. This README does not claim that the unpacked source tree is already present.
+The following original packages are preserved at the repository root:
+- [BIKOLBRIDGE_SOURCE_CODE.zip](BIKOLBRIDGE_SOURCE_CODE.zip)
+- [BIKOLBRIDGE_GITHUB_UPLOAD.zip](BIKOLBRIDGE_GITHUB_UPLOAD.zip)
+- [BIKOLBRIDGE_FINAL_SUBMISSION-20261206T111413Z-1-001.zip](BIKOLBRIDGE_FINAL_SUBMISSION-20261206T111413Z-1-001.zip)
 
-## Project phases
+These archives contain the original packaged notebook, corpus workbook, documentation, and application materials. The root-level ZIPs are retained as source packages; not every binary asset has been expanded into the Git tree.
 
-| Phase | Description |
-|---|---|
-| Phase 1 | Aligned English–Viracnon–Viganon corpus and data preparation |
-| Phase 2 | NLLB-200 distilled 600M model with LoRA fine-tuning |
-| Phase 3 | FastAPI translation application and feedback endpoint |
-| Phase 4 | Quantitative evaluation and error analysis |
-
-## Model and evaluation notes
+## Recorded project configuration
 
 - Base model: `facebook/nllb-200-distilled-600M`
-- Fine-tuning method: LoRA
-- Reported training checkpoint: `checkpoint-1500`
-- Evaluation summary: 900 direction-level records; reported overall exact-match accuracy 88.67%.
+- Fine-tuning: LoRA / PEFT
+- Corpus: 1,000 aligned English–Viracnon–Viganon triples; recorded split 700 train, 150 validation, 150 test.
+- Evaluation evidence summary: 900 direction-level records and reported overall exact-match accuracy of 88.67%.
 
-These are project-reported results; consult the evaluation evidence and documentation files for direction-level metrics and limitations.
+These are project-reported figures, not a claim that every metric or direction has been independently reproduced in this repository. Consult the packaged evaluation evidence and final documentation for metric coverage and qualifications.
 
-## Important reproducibility note
+## Language-code limitation
 
-The trained adapter weights are large and are not included in this repository's visible root listing. Do not assume that cloning this repository alone is sufficient to run inference or reproduce training. The full unpacked application source, training scripts, environment requirements, and model artifacts must be added or linked separately before this repository can be considered a complete, reproducible code submission.
+NLLB-200 has no dedicated Viracnon language token. The Phase 2 notebook and Phase 3 prototype use `bcl_Latn` (Central Bikol) as a proxy. The system must therefore be described as a Viracnon-oriented prototype using a proxy language code, not as native NLLB Viracnon support.
 
-## Next repository organization step
+## Running the Phase 3 prototype
 
-Unpack `BIKOLBRIDGE_SOURCE_CODE.zip` and commit the actual source files into clearly named directories (for example, `Phase1_Corpus/`, `Phase2_Model_Training/`, `Phase3_System/`, and `Phase4_Evaluation/`). Keep large model checkpoints out of ordinary Git history; use an appropriate large-file or external artifact store and document the download procedure.
+See [PHASE3_SYSTEM/README.md](PHASE3_SYSTEM/README.md). The API can start for interface testing without a LoRA adapter, but translation endpoints return an unavailable response when the model has not loaded. Set `ADAPTER_PATH` to the trained adapter directory before conducting model inference.
+
+## Model artifacts and reproducibility
+
+Large LoRA adapter weights and checkpoints are not committed to ordinary Git history. They remain in the project’s external storage. A clean clone is not sufficient for trained-model inference or complete training reproduction until the adapter, exact dataset version, training environment, and required original scripts are supplied and verified.
+
+## Known submission gaps
+
+See [docs/REPOSITORY_COMPLETENESS.md](docs/REPOSITORY_COMPLETENESS.md). The original archives remain the authoritative packaged source for binary files and original notebook materials; the phase folders provide an organized guide and source-level entry points. Do not represent this repository as a fully reproducible end-to-end training release until the noted artifacts are unpacked and checked.
