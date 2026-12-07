@@ -6,7 +6,7 @@ Low-resource machine-translation project for English, Viracnon, and Viganon.
 
 - `PHASE1_CORPUS/` — corpus handling notes and conservative cleaning/splitting utility.
 - `PHASE2_MODEL_TRAINING/` — model-training setup, artifact notes, and reproducibility caveats.
-- `PHASE3_SYSTEM/` — FastAPI translation prototype, browser UI, and SQLite feedback endpoint.
+- `PHASE3_SYSTEM/` — system/API documentation and source-provenance notes; original app source remains in the preserved project archive.
 - `PHASE4_EVALUATION/` — evaluation evidence summary and limitations.
 - `docs/` — repository completeness and provenance notes.
 
@@ -17,7 +17,7 @@ The following original packages are preserved at the repository root:
 - [BIKOLBRIDGE_GITHUB_UPLOAD.zip](BIKOLBRIDGE_GITHUB_UPLOAD.zip)
 - [BIKOLBRIDGE_FINAL_SUBMISSION-20261206T111413Z-1-001.zip](BIKOLBRIDGE_FINAL_SUBMISSION-20261206T111413Z-1-001.zip)
 
-These archives contain the original packaged notebook, corpus workbook, documentation, and application materials. The root-level ZIPs are retained as source packages; not every binary asset has been expanded into the Git tree.
+These archives preserve the original packaged corpus workbook, notebooks, documentation, and application materials. The Phase 2 Viracnon→English notebook and the evaluation evidence summary are also available as individual files in their phase folders. The original Phase 3 application has not yet been extracted and verified file-by-file.
 
 ## Recorded project configuration
 
