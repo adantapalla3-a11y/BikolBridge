@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Viracnon ↔ English Translator</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; background: #f4f6f8; color: #18212b; }
+    main { max-width: 1000px; margin: 40px auto; padding: 24px; }
+    .panel { background: white; border-radius: 14px; padding: 24px; box-shadow: 0 4px 18px #0000000d; }
+    h1 { margin-top: 0; } .muted { color: #667085; }
+    .controls, .columns, .actions { display: flex; gap: 14px; }
+    .controls { align-items: end; margin: 20px 0; flex-wrap: wrap; }
+    .columns > section { flex: 1; min-width: 260px; }
+    label { display: block; font-weight: 600; margin-bottom: 8px; }
+    select, textarea { width: 100%; padding: 12px; border: 1px solid #ccd3dc; border-radius: 8px; font: inherit; }
+    textarea { min-height: 190px; resize: vertical; }
+    button { border: 0; padding: 11px 16px; border-radius: 8px; cursor: pointer; background: #185abc; color: white; font-weight: 600; }
+    button.secondary { background: #e9eef5; color: #243447; }
+    button:disabled { opacity: .6; cursor: wait; }
+    .actions { margin-top: 14px; flex-wrap: wrap; }
+    .meta { margin-top: 14px; font-size: 14px; color: #536273; }
+    #message { margin-top: 14px; min-height: 20px; }
+    .warning { background: #fff7e6; padding: 12px; border-radius: 8px; margin-top: 16px; font-size: 14px; }
+    @media (max-width: 700px) { .columns { flex-direction: column; } main { margin: 10px auto; padding: 12px; } }
+  </style>
+</head>
+<body>
+<main>
+  <div class="panel">
+    <h1>Viracnon ↔ English Translator</h1>
+    <p class="muted">Phase 3 translation interface</p>
+    <div class="controls">
+      <div style="flex:1; min-width:180px">
+        <label for="sourceLang">Source language</label>
+        <select id="sourceLang">
+          <option value="bcl_Latn" selected>Viracnon (Bikol proxy tag)</option>
+          <option value="eng_Latn">English</option>
+        </select>
+      </div>
+      <div style="flex:1; min-width:180px">
+        <label for="targetLang">Target language</label>
+        <select id="targetLang">
+          <option value="eng_Latn" selected>English</option>
+          <option value="bcl_Latn">Viracnon (Bikol proxy tag)</option>
+        </select>
+      </div>
+    </div>
+    <div class="columns">
+      <section><label for="sourceText">Input text</label><textarea id="sourceText" placeholder="Enter Viracnon text here..."></textarea></section>
+      <section><label for="translatedText">Translation</label><textarea id="translatedText" readonly placeholder="Translation will appear here..."></textarea></section>
+    </div>
+    <div class="actions">
+      <button id="translateBtn" onclick="translateText()">Translate</button>
+      <button class="secondary" onclick="copyTranslation()">Copy translation</button>
+      <button class="secondary" onclick="reportFeedback()">Report Inaccurate Translation</button>
+    </div>
+    <div class="meta" id="metrics"></div>
+    <div id="message" role="status"></div>
+    <div class="warning">NLLB-200 does not provide a dedicated Viracnon tag. This project uses <b>bcl_Latn</b> as a Central Bikol proxy, consistent with Phase 2. Adapter status at server start: <b>{{ "Loaded" if adapter_loaded else "Not detected (base model only)" }}</b>.</div>
+  </div>
+</main>
+<script>
+let lastTranslation = null;
+async function translateText() {
+  const source_text = document.getElementById("sourceText").value.trim();
+  const source_lang = document.getElementById("sourceLang").value;
+  const target_lang = document.getElementById("targetLang").value;
+  const button = document.getElementById("translateBtn");
+  const message = document.getElementById("message");
+  if (!source_text) { message.textContent = "Please enter text first."; return; }
+  if (source_lang === target_lang) { message.textContent = "Choose different source and target languages."; return; }
+  button.disabled = true; button.textContent = "Translating...";
+  message.textContent = ""; document.getElementById("metrics").textContent = "";
+  try {
+    const response = await fetch("/api/v1/translate", {
+      method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({source_text, source_lang, target_lang})
+    });
+    const data = await response.json();
+    if (!response.ok) throw new Error(data.detail || "Translation request failed.");
+    document.getElementById("translatedText").value = data.translated_text;
+    document.getElementById("metrics").textContent =
+      `Estimated confidence: ${data.confidence_score} | Latency: ${data.inference_latency_ms} ms`;
+    lastTranslation = {source_text, translated_text: data.translated_text, source_lang, target_lang};
+    message.textContent = "Translation complete.";
+  } catch (err) { message.textContent = err.message; }
+  finally { button.disabled = false; button.textContent = "Translate"; }
+}
+async function copyTranslation() {
+  const text = document.getElementById("translatedText").value;
+  if (!text) { document.getElementById("message").textContent = "Nothing to copy."; return; }
+  await navigator.clipboard.writeText(text);
+  document.getElementById("message").textContent = "Translation copied.";
+}
+async function reportFeedback() {
+  const message = document.getElementById("message");
+  if (!lastTranslation) { message.textContent = "Translate a sentence before reporting it."; return; }
+  const comment = prompt("Optional: What is inaccurate about this translation?") || "";
+  try {
+    const response = await fetch("/api/v1/feedback", {
+      method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({...lastTranslation, comment})
+    });
+    const data = await response.json();
+    if (!response.ok) throw new Error(data.detail || "Could not submit feedback.");
+    message.textContent = "Thank you. Your report was saved.";
+  } catch (err) { message.textContent = err.message; }
+}
+</script>
+</body>
+</html>
