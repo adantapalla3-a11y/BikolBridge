@@ -48,6 +48,9 @@ The continuation run reported 3,750 further steps, but its expected final adapte
 
 A successful clean-environment model/API test requires the exact intended adapter and tokenizer. Test `/health`, both translation directions supported by this prototype, and feedback persistence before deployment claims.
 
+## Latest live verification (December 7, 2026)
+The project workflow reports Phase 3 implementation complete. A Colab-hosted runtime test returned HTTP 200 for `/`, `/docs`, `/openapi.json`, `/health`, six source-target API smoke-test requests, and feedback submission. The test feedback record (ID 3) was confirmed in SQLite. The browser rendered all three language selectors. A live English→Viracnon test returned `Kasuarin nangyayari an eleksyon?` for `When does the election happen?`; CPU latency was approximately 38.2 seconds. A Viganon-target test returned Viracnon wording instead of the expected Viganon wording, so successful HTTP responses must not be interpreted as six-direction linguistic correctness. Copy Translation and Submit Feedback browser interactions remain unverified. See [the live verification report](../docs/LIVE_SYSTEM_VERIFICATION_2026-12-07.md).
+
 ## Research limitations
 NLLB-200 has no dedicated Viracnon language code. The historical prototype uses `bcl_Latn` (Central Bikol) as a proxy. Do not describe this as native NLLB Viracnon support. Returned confidence is an approximate selected-token score, not a calibrated probability of correctness.
 
