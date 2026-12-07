@@ -2,53 +2,48 @@
 
 Last reviewed: December 7, 2026.
 
-This repository preserves three original ZIP archives and provides phase-specific source files and documentation. The files below describe what is present and what remains unverified; repository presence alone does not establish experimental validity.
+This repository preserves original ZIP archives and phase-specific source files and documentation. Repository presence alone does not establish experimental validity.
 
 ## Phase-by-phase status
 
 ### Phase 1 — Corpus
-- Present: corpus cleaning/splitting utility and README.
 - Reported corpus: 1,000 aligned English–Viracnon–Viganon triples; split 700/150/150.
 - Reported expansion: 4,200/900/900 direction pairs across six directions.
-- Project owner reports all 1,000 aligned entries were checked by a Viga speaker. The workbook and its verification-log fields remain in the packaged archives and are not independently re-audited by this repository.
-- Gap: standalone source workbook and verification evidence should be unpacked from the exact authoritative archive.
+- Project owner reports all 1,000 aligned entries were checked by a Viga speaker. The workbook and its verification-log fields remain in packaged archives and are not independently re-audited by this repository.
+- Gap: standalone source workbook, provenance, permissions, and verification evidence should be unpacked from the authoritative archive.
 
 ### Phase 2 — Model training
-- Present: historical Viracnon→English LoRA notebook and training documentation.
-- The notebook is an earlier workflow with different hyperparameters and verification assumptions; it is not the authoritative script for the later six-direction run.
+- Base model: `facebook/nllb-200-distilled-600M`; later recorded configuration uses PEFT LoRA on `q_proj` and `v_proj` (r=16, alpha=32, dropout=0.05).
 - Confirmed artifact: checkpoint-1500 adapter was copied to a recovery folder with matching checksum.
 - Load test: embedding resize resolved the tokenizer/base embedding-size mismatch. PEFT loading succeeded, but emitted an unexpected LM-head trainable-token adapter-key warning. Correct restoration of that specific weight is not verified.
-- Gap: continuation run reported 3,750 additional steps, but final adapter weights were not found in its output directory. Do not claim a verified 5,250-step adapter.
-- Gaps: exact continuation training script, matching tokenizer, final adapter, and full training logs must be added or linked from controlled storage before claiming reproducibility.
+- A continuation run was reported to reach a nominal cumulative 5,250 steps, but its inspected output inventory contained checkpoint state/config files without adapter weights. Do not claim a verified 5,250-step final adapter.
+- Gap: exact authoritative continuation script, matching tokenizer, final adapter, and complete training logs must be added or linked from controlled storage before claiming reproducibility.
 
 ### Phase 3 — Application
-- Present: FastAPI app, HTML template, requirements, and environment example.
-- The extracted app resizes embeddings to the tokenizer vocabulary before PEFT adapter loading.
-- Scope: this source snapshot supports English and Viracnon tags only; it does not establish a complete six-direction application.
-- Gap: no fresh clean-environment API test against a fully verified final adapter is recorded here. The recovered adapter's LM-head key warning remains unresolved.
+- Present: FastAPI app and supporting interface/source files.
+- The extracted app snapshot supports English and Viracnon tags only; it does not establish a complete six-direction application.
+- Previously recorded smoke tests returned HTTP 200 for website/API/feedback routes. Recorded translation latency was 1,652.31 ms, above the 300 ms target; confidence 0.0 is not calibrated.
+- Gap: fresh clean-environment test using the intended, fully verified adapter and tokenizer remains outstanding.
 
 ### Phase 4 — Evaluation
-- Present: summary CSV and README.
-- Reported evidence: 900 direction-level records; 798 exact matches (88.67%).
-- BLEU/chrF++/TER are reported for only two direction subsets.
-- Project owner reports 50 representative error-analysis samples were speaker-checked; this is not evidence that all errors or CSV category fields were fully reviewed.
-- Gaps: raw predictions, complete metric outputs, error-analysis table, and reproducible evaluation script are not included in this folder.
+- Corrected direction-level summary reports 798/900 exact matches (88.67%), with 150 records per direction.
+- The inspected 900-row prediction CSV has only 300 populated expected/prediction pairs; those are English→Viganon and Viracnon→Viganon. English→Viganon was recomputed at 102/150 (68.00%) with no correctness-flag mismatches. Other direction-level counts are reported in the corrected summary but were not independently recomputed from populated text pairs in that CSV.
+- BLEU/chrF++/TER coverage is incomplete; do not claim complete six-direction text-generation metrics.
+- The zero-shot baseline export is invalid for comparison as inspected: 300 missing source_text values and malformed generations. Do not use its metrics to claim improvement.
+- Project owner reports 50 representative errors were speaker-checked. The inspected error CSV contains 48 English→Viganon and 2 Viracnon→Viganon rows and lacks verification/category fields. This is not a complete review of all errors.
+- Gap: add raw prediction records, valid baseline outputs, reproducible metric scripts, and structured human-review records.
 
 ## Root-level archives
-The following original packages are preserved:
-- `BIKOLBRIDGE_SOURCE_CODE.zip`
-- `BIKOLBRIDGE_GITHUB_UPLOAD.zip`
-- `BIKOLBRIDGE_FINAL_SUBMISSION-20261206T111413Z-1-001.zip`
+Original packages are preserved in the repository root. Treat them as source packages, not proof that every contained artifact is current or reproducible.
 
-These archives should be treated as source packages, not as proof that every contained artifact is current or reproducible.
-
-## Required before declaring submission-ready
+## Required before declaring fully reproducible
 1. Extract and verify the exact corpus workbook and speaker-verification evidence.
-2. Add the actual six-direction training script, run metadata, and exact dataset/tokenizer version.
-3. Resolve or explicitly document the LM-head trainable-token adapter warning; do not claim the recovered adapter is fully verified until this is done.
-4. Add raw Phase 4 predictions, metrics, and error-analysis records with the review status accurately represented.
-5. Run a clean-environment Phase 3 smoke test using the intended adapter and tokenizer.
-6. Reconcile the repository with the institution's project instructions and required deliverables.
+2. Add the authoritative six-direction training script, run metadata, exact dataset/tokenizer version, and final adapter if recoverable.
+3. Resolve or explicitly document the LM-head trainable-token adapter warning.
+4. Add all raw Phase 4 predictions and calculation scripts; regenerate the zero-shot baseline from valid source text.
+5. Complete structured human-review/category records for the selected error sample.
+6. Run a clean-environment Phase 3 test with the intended adapter and tokenizer.
+7. Reconcile the repository with the institution's project instructions and required deliverables.
 
 ## Reporting discipline
-Do not claim fully reproducible training, a verified 5,250-step final adapter, six-direction deployed inference, or complete raw evaluation evidence unless the corresponding files and tests are present and verified. Disclose the Central Bikol proxy language tag wherever it is used.
+Do not claim fully reproducible training, a verified 5,250-step final adapter, valid zero-shot baseline superiority, six-direction deployed inference, or complete raw evaluation evidence unless the corresponding artifacts and tests are present and verified. Disclose Central Bikol proxy tags wherever used.
