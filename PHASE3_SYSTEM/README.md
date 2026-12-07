@@ -39,3 +39,19 @@ NLLB-200 has no dedicated Viracnon language code. This implementation uses `bcl_
 - Test translations with held-out Viracnon examples.
 - Confirm feedback reports are written to SQLite.
 - Do not report placeholder values as experimental results.
+
+## Source provenance and verification status
+
+The files in this folder were extracted/reconstructed from the archived `Phase3_Viracnon_English_App.zip` package and committed individually. They are not yet verified as byte-for-byte identical to the final deployed Colab application.
+
+**Important integration discrepancy found during repository review (December 7, 2026):**
+- The archived `app.py` tokenizes the raw source text and uses NLLB's `forced_bos_token_id` target-language token.
+- The December 6 final documentation states that the deployed backend uses a source prefix in the form `<2source_language> to <2target_language>: source sentence`, with target labels tokenized as plain target text.
+- The available Phase 2 notebook is specifically Viracnon → English, while the archived API accepts both Viracnon and English language tags. The notebook alone does not verify a trained reverse-direction adapter or the full six-direction deployment.
+- The archived interface currently exposes English and Viracnon only; Viganon is not implemented in this extracted UI.
+
+Do not treat the archived API code as the final deployed inference implementation until it is reconciled against the actual deployed `app.py`, tokenizer, adapter, and a clean-environment test. Do not claim all six directions are implemented by this source snapshot.
+
+## Current verification boundary
+
+Repository presence and Python syntax can be checked independently, but a successful model/API test still requires the exact trained adapter and tokenizer artifacts. The historical smoke-test result in the final report is evidence of the earlier running deployment, not a fresh test of this GitHub checkout.
