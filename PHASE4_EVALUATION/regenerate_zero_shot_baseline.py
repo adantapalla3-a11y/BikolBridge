@@ -101,7 +101,7 @@ def main():
     model.to(device)
     model.eval()
 
-    preds = []
+    predictions = [None] * len(pairs)
     for (src, tgt), group in pairs.groupby(["source_lang", "target_lang"], sort=False):
         tokenizer.src_lang = token_map[src]
         forced_bos_token_id = token_ids[tgt]
@@ -122,9 +122,12 @@ def main():
                     do_sample=False
                 )
             generated.extend(tokenizer.batch_decode(output, skip_special_tokens=True))
-        preds.extend(generated)
+        for row_index, prediction in zip(group.index.tolist(), generated):
+            predictions[row_index] = prediction
 
-    pairs["baseline_prediction"] = preds
+    if any(prediction is None for prediction in predictions):
+        raise RuntimeError("One or more test rows did not receive a baseline prediction")
+    pairs["baseline_prediction"] = predictions
     pairs["baseline_correct"] = (
         pairs["expected"].astype(str).str.strip()
         == pairs["baseline_prediction"].astype(str).str.strip()
