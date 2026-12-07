@@ -7,7 +7,7 @@
 - The available packaged notebook is a Viracnon-to-English workflow. It is not evidence by itself that all six translation directions were trained in one run.
 
 ## Run
-Open the Phase 2 notebook from the `BIKOLBRIDGE_GITHUB_READY.zip` package in Google Colab. Review every path and checkpoint reference before executing. Install the notebook dependencies and mount the project Drive folder.
+Open [`notebooks/Phase2_Viracnon_to_English_NLLB_LoRA.ipynb`](notebooks/Phase2_Viracnon_to_English_NLLB_LoRA.ipynb) in Google Colab. This notebook covers Viracnon → English; it is not a six-direction training notebook. Review every path and checkpoint reference before executing. Install the notebook dependencies and mount the project Drive folder.
 
 ## Model artifacts
 Do not commit adapter weights, optimizer states, or full checkpoints to normal Git history. Keep the large adapter and its backup in Google Drive and add a stable, access-controlled download link when preparing the final handoff.
