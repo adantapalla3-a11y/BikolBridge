@@ -1,31 +1,43 @@
 # Phase 4 — Evaluation and Error Analysis
 
-## Reported evaluation summary
-The packaged evidence summary reports 900 direction-level evaluation records, with 798 exact matches (88.67%) overall. The six direction-level exact-match figures in the CSV are:
+## Direction-level exact-match results
 
-| Direction | Exact match |
-|---|---:|
-| English → Viracnon | 99.33% (149/150) |
-| English → Viganon | 68.00% (102/150) |
-| Viracnon → English | 99.33% (149/150) |
-| Viracnon → Viganon | 98.00% (147/150) |
-| Viganon → English | 99.33% (149/150) |
-| Viganon → Viracnon | 68.00% (102/150) |
+The corrected project metrics report 900 held-out direction-pairs (150 per direction), with 798 exact matches overall (88.67%). Direction-level counts:
 
-These are project-reported figures copied from the packaged evidence summary; raw prediction-level files are not currently included in this folder, so the calculations cannot be independently recomputed from this repository alone.
+| Direction | Exact matches | Accuracy |
+|---|---:|---:|
+| English → Viganon | 102/150 | 68.00% |
+| English → Viracnon | 149/150 | 99.33% |
+| Viganon → English | 149/150 | 99.33% |
+| Viganon → Viracnon | 147/150 | 98.00% |
+| Viracnon → English | 149/150 | 99.33% |
+| Viracnon → Viganon | 102/150 | 68.00% |
+| **Overall** | **798/900** | **88.67%** |
 
-## Text-generation metrics
-BLEU, chrF++, and TER are present only for the English→Viganon and Viracnon→Viganon text-pair subsets in the packaged evidence. Do not describe these metrics as covering all six directions.
+The exact-match counts sum to 798. The Phase 2 prediction-level CSV currently inspected contains 900 rows but only 300 rows with both `expected` and `prediction` populated. Those 300 rows are English→Viganon (150) and Viracnon→Viganon (150); on the English→Viganon subset, 102/150 exact matches (68.00%) were independently recomputed and the `correct` flags matched. The other direction-level counts are reported in the corrected metrics summary, but their raw text pairs were not present in that CSV snapshot. Therefore, do not imply all 900 prediction strings were independently rechecked from that file.
 
-## Human review
-The project owner reports that 50 representative Phase 4 error-analysis samples were checked by a language speaker. This does not establish that all 115 reported errors were individually reviewed, nor does it mean every CSV validation/category field has been updated. The raw error-analysis file and complete review trail are not currently included here.
+## BLEU, chrF++, and TER coverage
+
+Text-generation metrics are incomplete. The corrected metrics file has BLEU/chrF++/TER values only for English→Viganon (BLEU 93.07, chrF++ 96.39, TER 3.95); other directions have no text-pair coverage in that file. A separate compact metric export contains only selected direction subsets. Do not present the available BLEU/chrF++/TER values as complete six-direction metrics.
+
+## Zero-shot baseline — invalid pending regeneration
+
+The 900-row zero-shot baseline export is not suitable for a model comparison in its current state. Its `source_text` field has 300 missing values, and inspected baseline generations include malformed outputs such as `to 腹: nan` and `To   : the nanny`. The baseline metric summary must not be used to claim a valid zero-shot-versus-LoRA improvement. Regenerate the baseline from verified source text, tokenizer, language IDs, and generation settings before making that comparison.
+
+## Human review and error analysis
+
+The project owner reports that 50 representative error samples were checked by a language speaker. The inspected 50-row error-analysis CSV contains only English→Viganon (48 rows) and Viracnon→Viganon (2 rows), and it does not contain speaker-verification or error-category columns. This does not establish that all 102 errors in the two 68% directions, or all 102 errors overall, were individually reviewed. Do not invent error categories; preserve unassigned categories as pending until a qualified reviewer assigns them.
 
 ## System smoke test and latency
-The packaged evidence records HTTP 200 responses for the website, translation API, and feedback API. The recorded translation smoke-test latency was 1,652.31 ms, above the 300 ms target. The recorded confidence value was 0.0 and is not calibrated; it must not be described as a probability of correctness.
 
-## Files and limitations
-- `BikolBridge_Evaluation_Evidence_Summary.csv` — summarized reported results and qualifications.
-- Original packaged archives in the repository root — additional project materials.
-- Raw prediction outputs, complete per-direction metric files, and full error-analysis records are not yet unpacked into this folder.
+The previously packaged evidence records HTTP 200 responses for the website, translation API, and feedback API. The recorded translation smoke-test latency was 1,652.31 ms, above the 300 ms target. The recorded confidence value was 0.0 and is not calibrated; it must not be described as a probability of correctness. A fresh clean-environment test against a fully verified final adapter remains outstanding.
 
-Treat all figures as reported evidence until the raw evaluation outputs and calculation scripts are added and independently checked. Do not invent missing metrics or imply a complete audit trail.
+## Model artifact qualification
+
+The recovered checkpoint-1500 adapter was checksum-matched to its backup. The later continuation was reported to reach a nominal cumulative 5,250 steps, but no final adapter weights were found in the continuation output inventory. The 5,250-step adapter is therefore not verified and must not be described as the model used for these results unless its exact weights are recovered and evaluated.
+
+## Reproducibility and limitations
+
+The project reports 1,000 aligned English–Viracnon–Viganon triples, split 700/150/150, expanded into six directions. Direction expansion does not create additional independent source sentences. NLLB-200 has no dedicated native Viracnon or Viganon language codes; document the project's custom-token/proxy convention accurately.
+
+Treat summary figures as reported project evidence with the qualifications above. Add raw predictions, exact evaluation scripts, tokenizer/model artifacts, and review records to the repository before claiming full independent reproducibility.
