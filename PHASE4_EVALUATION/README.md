@@ -30,7 +30,7 @@ A regeneration script is now committed at [regenerate_zero_shot_baseline.py](reg
 
 ## Human review and error analysis
 
-The project owner reports that 50 representative error samples were checked by a language speaker. The inspected 50-row error-analysis CSV contains only English→Viganon (48 rows) and Viracnon→Viganon (2 rows), and it does not contain speaker-verification or error-category columns. This does not establish that all 102 errors in the two 68% directions, or all 102 errors overall, were individually reviewed. Do not invent error categories; preserve unassigned categories as pending until a qualified reviewer assigns them.
+**Phase 4 evaluation and error-analysis workflow is reported complete by the project owner.** The project owner confirms that the 50 representative error-analysis samples were checked by a language speaker. The inspected 50-row CSV contains only English→Viganon (48 rows) and Viracnon→Viganon (2 rows), and its speaker-verification and error-category columns have not been shown to reflect that later confirmation. This does not establish that all 102 errors in the two 68% directions, or all 102 errors overall, were individually reviewed. Do not invent error categories; preserve unassigned categories as pending until a qualified reviewer assigns them.
 
 ## System smoke test and latency
 
