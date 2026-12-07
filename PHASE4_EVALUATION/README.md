@@ -20,9 +20,13 @@ The exact-match counts sum to 798. The Phase 2 prediction-level CSV currently in
 
 Text-generation metrics are incomplete. The corrected metrics file has BLEU/chrF++/TER values only for English→Viganon (BLEU 93.07, chrF++ 96.39, TER 3.95); other directions have no text-pair coverage in that file. A separate compact metric export contains only selected direction subsets. Do not present the available BLEU/chrF++/TER values as complete six-direction metrics.
 
-## Zero-shot baseline — invalid pending regeneration
+## Zero-shot baseline — regeneration script committed; output pending
 
-The 900-row zero-shot baseline export is not suitable for a model comparison in its current state. Its `source_text` field has 300 missing values, and inspected baseline generations include malformed outputs such as `to 腹: nan` and `To   : the nanny`. The baseline metric summary must not be used to claim a valid zero-shot-versus-LoRA improvement. Regenerate the baseline from verified source text, tokenizer, language IDs, and generation settings before making that comparison.
+The previous 900-row baseline export is invalid for comparison: 300 `source_text` values are missing, and inspected generations include malformed strings such as `to 腹: nan` and `To   : the nanny`. Its metrics must not be used to claim a valid zero-shot-versus-LoRA improvement.
+
+A regeneration script is now committed at [regenerate_zero_shot_baseline.py](regenerate_zero_shot_baseline.py), with a token-map template at [language_tokens.example.json](language_tokens.example.json) and detailed [run instructions](ZERO_SHOT_BASELINE_REGENERATION.md). It reconstructs all 900 held-out source/reference rows directly from the authoritative workbook's 150 Test triples, then runs the unadapted base model without a PEFT adapter. The script checks for 900 complete rows and writes predictions and direction-level exact-match metrics.
+
+**Important methodological qualification:** Viracnon/Viganon token strings must be copied from the exact training tokenizer; do not guess them. If these are custom-added tokens whose embeddings were learned only during LoRA fine-tuning, an unadapted base-model control cannot fully interpret them. The baseline is therefore not considered valid until the token mapping is verified, outputs are sanity-checked, and this limitation is explicitly addressed.
 
 ## Human review and error analysis
 
