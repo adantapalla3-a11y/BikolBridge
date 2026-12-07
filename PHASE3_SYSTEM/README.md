@@ -1,23 +1,41 @@
-# Phase 3 — System and API
+# Phase 3 – Viracnon to English Translation App
 
-The original Phase 3 application source is preserved in the root-level project archives. This folder is an index and run guide, not a substitute implementation: the original backend, frontend, database, and model-loading code have not yet been extracted and verified file-by-file in this directory.
+## Project files
+- `app.py` – FastAPI backend, NLLB + PEFT adapter integration, SQLite feedback API.
+- `templates/index.html` – browser interface with language dropdowns, translate, copy, and report buttons.
+- `requirements.txt` – Python dependencies.
+- `.env.example` – model and adapter path configuration.
 
-## Reported system surface
-- FastAPI web application
-- `GET /` website
-- `GET /health` model health
-- `POST /api/v1/translate` translation endpoint
-- `POST /api/v1/feedback` SQLite feedback capture
+## Prepare the LoRA adapter
+Copy the adapter directory saved at the end of Phase 2 into this project as `adapter/`. It should contain PEFT adapter files such as `adapter_config.json` and `adapter_model.safetensors`. Otherwise set `ADAPTER_PATH` to the actual directory.
 
-These endpoints and successful HTTP smoke tests are reported in the final project documentation. An HTTP 200 response alone does not establish translation quality.
+## Install and run
+Python 3.10 or 3.11 is recommended.
 
-## Model integration caveat
-The final documentation says the deployed inference path uses a source-prefix convention of the form `<2source_language> to <2target_language>: source sentence`, with target labels tokenized as plain target text. Inspect the original Phase 3 source before changing model input formatting.
+```bash
+python -m venv .venv
+# Windows: .venv\\Scripts\\activate
+# macOS/Linux: source .venv/bin/activate
+pip install -r requirements.txt
+uvicorn app:app --reload
+```
 
-NLLB-200 has no dedicated Viracnon language code. The project used `bcl_Latn` as a Central Bikol proxy; disclose this limitation.
+Open `http://127.0.0.1:8000`. API docs: `/docs`; health check: `/health`.
 
-## Run instructions
-Extract the original Phase 3 project folder from the root-level source package and follow its included README and dependency files. Do not infer the exact startup command or environment variables from this index alone. The LoRA adapter and tokenizer remain external large artifacts in the project Google Drive folder.
+## API
+- `GET /` – translator web interface.
+- `GET /health` – model load and adapter status.
+- `POST /api/v1/translate` – translation request.
+- `POST /api/v1/feedback` – save translation feedback to SQLite.
+- `GET /api/v1/feedback/count` – feedback count.
 
-## Status
-Original source extraction and clean-environment verification are still pending. No reconstructed placeholder implementation is presented here as the deployed application.
+The response confidence is an approximate selected-token probability, not a calibrated measure of translation correctness.
+
+## Research limitation
+NLLB-200 has no dedicated Viracnon language code. This implementation uses `bcl_Latn` (Central Bikol) as a proxy, matching the Phase 2 notebook. Do not describe this as native NLLB Viracnon support.
+
+## Final checks
+- Confirm `/health` reports `adapter_loaded: true`.
+- Test translations with held-out Viracnon examples.
+- Confirm feedback reports are written to SQLite.
+- Do not report placeholder values as experimental results.
