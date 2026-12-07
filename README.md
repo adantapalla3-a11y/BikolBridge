@@ -9,6 +9,9 @@ Low-resource machine-translation research prototype for English, Viracnon, and V
 - [Phase 4 — Evaluation](PHASE4_EVALUATION/README.md): direction-level exact-match summary, metric coverage, baseline validity, human-review scope, and evidence gaps.
 - [Repository completeness audit](docs/REPOSITORY_COMPLETENESS.md): what is present, what is verified, and what remains outstanding.
 
+## Latest live-system verification (December 7, 2026)
+The Colab-hosted application passed health, route, six-direction HTTP smoke tests, feedback persistence, and initial browser-render checks. These are runtime/API checks, not proof that every translation is linguistically correct. The live Viganon-target test exposed a known output mismatch, CPU inference was slow (~38.2 seconds for the tested request), and Copy/Submit Feedback browser interactions remain pending. See [the live verification report](docs/LIVE_SYSTEM_VERIFICATION_2026-12-07.md) for exact scope and limitations. The deployed Colab source has not yet been synchronized byte-for-byte with the archived `PHASE3_SYSTEM/` source snapshot.
+
 ## Reported corpus and evaluation
 - Original corpus: 1,000 aligned English–Viracnon–Viganon triples.
 - Recorded split: 700 train, 150 validation, 150 test.
