@@ -1,11 +1,31 @@
-# Phase 1 — Corpus
+# Phase 1 — Corpus Preparation
 
-The project corpus contains 1,000 aligned English–Viracnon–Viganon triples. The recorded split is 700 train, 150 validation, and 150 test triples (70/15/15). The workbook is retained in the existing project archives at the repository root.
+## Corpus inventory
+- 1,000 aligned English–Viracnon–Viganon triples.
+- Recorded split: 700 train, 150 validation, and 150 test triples (70/15/15).
+- Six-direction expansion yields 6,000 direction pairs: 4,200 train, 900 validation, and 900 test pairs.
+- The original workbook is preserved in the packaged archives at the repository root; it is not duplicated as a standalone workbook in this folder.
 
-## Data integrity
-- Speaker verification is reported for all 1,000 aligned entries.
-- Keep the original sentence IDs and split assignments.
-- Do not create or infer missing translations.
-- The project target in the instructions was 1,500–3,000 aligned pairs; the current 1,000-triple corpus is below that target.
+## Speaker verification and limitations
+The project owner reports that all 1,000 aligned entries were checked by a Viga speaker. This is user-reported verification and should not be confused with a claim that the workbook's verification-log cells or every dialect-specific review field were updated. Retain the original workbook and its verification records as the primary evidence.
 
-See the root-level archive `BIKOLBRIDGE_GITHUB_UPLOAD.zip` and `BIKOLBRIDGE_SOURCE_CODE.zip` for the previously packaged materials. The individual workbook is not duplicated here yet.
+The current 1,000-triple corpus is below the project instruction target of 1,500–3,000 aligned pairs. Report this limitation rather than inflating the corpus count.
+
+## Cleaning utility
+Run from the directory containing `corpus.csv`:
+
+```bash
+python scripts/clean_and_split_corpus.py
+```
+
+The script:
+- expects `Sentence_ID`, `English`, `Viracnon`, and `Viganon` columns;
+- normalizes whitespace and removes duplicate sentence IDs;
+- excludes rows with an empty translation in any of the three languages;
+- preserves an existing `Split` column; if none exists, creates a deterministic 70/15/15 split (seed 42);
+- writes cleaned corpus and per-split CSV files under `cleaned/`.
+
+Do not use the utility to overwrite the original workbook or invent missing translations. Check the generated row counts and split distribution against the source workbook before using its outputs.
+
+## Source materials
+See `BIKOLBRIDGE_GITHUB_UPLOAD.zip` and `BIKOLBRIDGE_SOURCE_CODE.zip` in the repository root for the packaged workbook and original materials.
