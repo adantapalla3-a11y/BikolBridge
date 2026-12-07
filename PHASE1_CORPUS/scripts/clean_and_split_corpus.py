@@ -16,7 +16,7 @@ def clean(value):
     if pd.isna(value):
         return ""
     # Collapse all whitespace (spaces, tabs, and line breaks) to one space.
-    return re.sub(r"\\s+", " ", str(value)).strip()
+    return re.sub(r"\s+", " ", str(value)).strip()
 
 df = pd.read_csv(INPUT, dtype=str).fillna("")
 required = ["Sentence_ID", *LANGS]
