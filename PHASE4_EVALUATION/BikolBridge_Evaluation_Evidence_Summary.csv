@@ -1,0 +1,26 @@
+<PARSED TEXT FOR SHEET: 1 / 1 TABS
+TAB NAME: BikolBridge_Evaluation_Evidence_Summary.csv>
+index,Category,Measure,Value,Unit,Evidence_or_Qualification
+0,Corpus,Aligned triples,1000.0,triples,70/15/15 split: 700/150/150
+1,Evaluation,Total six-direction records,900.0,records,PHASE2_FINAL_EVALUATION.csv / Phase 4 consolidated results
+2,Evaluation,Overall exact-match correct,798.0,records,88.67% of 900
+3,Accuracy,English to Viracnon,99.33,%,149/150
+4,Accuracy,English to Viganon,68.0,%,102/150
+5,Accuracy,Viracnon to English,99.33,%,149/150
+6,Accuracy,Viracnon to Viganon,98.0,%,147/150
+7,Accuracy,Viganon to English,99.33,%,149/150
+8,Accuracy,Viganon to Viracnon,68.0,%,102/150
+9,Text metrics,English to Viganon BLEU,93.07,score,Available text-pair subset only
+10,Text metrics,English to Viganon chrF++,96.39,score,Available text-pair subset only
+11,Text metrics,English to Viganon TER,3.95,score,Available text-pair subset only
+12,Text metrics,Viracnon to Viganon BLEU,92.66,score,Available text-pair subset only
+13,Text metrics,Viracnon to Viganon chrF++,96.21,score,Available text-pair subset only
+14,Text metrics,Viracnon to Viganon TER,4.09,score,Available text-pair subset only
+15,Training,Checkpoint global step,1500.0,steps,checkpoint-1500
+16,Training,Checkpoint epoch,2.86,epochs,Recorded trainer state
+17,Human review,Representative error samples speaker-verified,50.0,samples,Does not imply all errors verified
+18,System,Website HTTP status,200.0,HTTP,Smoke test passed
+19,System,Translation API HTTP status,200.0,HTTP,Smoke test passed; quality still requires review
+20,System,Feedback API HTTP status,200.0,HTTP,Feedback ID 2
+21,Latency,Translation smoke-test latency,1652.31,ms,Above 300 ms target
+22,Confidence,Returned confidence score,0.0,score,Not calibrated; not a probability of correctness
