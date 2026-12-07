@@ -1,0 +1,118 @@
+import os, sqlite3, time
+from pathlib import Path
+from typing import Optional
+
+import torch
+from fastapi import FastAPI, HTTPException
+from fastapi.responses import HTMLResponse
+from fastapi.templating import Jinja2Templates
+from pydantic import BaseModel, Field
+from starlette.requests import Request
+from transformers import AutoTokenizer, AutoModelForSeq2SeqLM
+from peft import PeftModel
+
+BASE_MODEL = os.getenv("BASE_MODEL", "facebook/nllb-200-distilled-600M")
+ADAPTER_PATH = os.getenv("ADAPTER_PATH", "./adapter")
+DB_PATH = os.getenv("DB_PATH", "./feedback.db")
+DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
+LANGS = {"Viracnon": "bcl_Latn", "English": "eng_Latn"}
+
+app = FastAPI(title="BikolBridge — Viracnon/English", version="1.0.0")
+templates = Jinja2Templates(directory="templates")
+tokenizer = model = None
+adapter_loaded = False
+model_error = None
+
+class TranslateRequest(BaseModel):
+    source_text: str = Field(min_length=1, max_length=2000)
+    source_lang: str = "bcl_Latn"
+    target_lang: str = "eng_Latn"
+
+class FeedbackRequest(BaseModel):
+    source_text: str = Field(min_length=1, max_length=2000)
+    translated_text: str = Field(min_length=1, max_length=4000)
+    source_lang: str = "bcl_Latn"
+    target_lang: str = "eng_Latn"
+    comment: Optional[str] = Field(default=None, max_length=1000)
+
+def init_db():
+    with sqlite3.connect(DB_PATH) as conn:
+        conn.execute("""CREATE TABLE IF NOT EXISTS translation_feedback (
+            id INTEGER PRIMARY KEY AUTOINCREMENT, source_text TEXT NOT NULL,
+            translated_text TEXT NOT NULL, source_lang TEXT NOT NULL,
+            target_lang TEXT NOT NULL, comment TEXT,
+            created_at DATETIME DEFAULT CURRENT_TIMESTAMP)""")
+
+def load_model():
+    global tokenizer, model, adapter_loaded, model_error
+    try:
+        tokenizer = AutoTokenizer.from_pretrained(BASE_MODEL)
+        base = AutoModelForSeq2SeqLM.from_pretrained(
+            BASE_MODEL, torch_dtype=torch.float16 if DEVICE == "cuda" else torch.float32)
+        adapter_dir = Path(ADAPTER_PATH)
+        if adapter_dir.is_dir() and any(adapter_dir.iterdir()):
+            model = PeftModel.from_pretrained(base, str(adapter_dir))
+            adapter_loaded = True
+        else:
+            model, adapter_loaded = base, False
+        model.to(DEVICE).eval()
+    except Exception as exc:
+        model_error, model, tokenizer = str(exc), None, None
+
+@app.on_event("startup")
+def startup():
+    init_db()
+    load_model()
+
+@app.get("/", response_class=HTMLResponse)
+def home(request: Request):
+    return templates.TemplateResponse("index.html",
+        {"request": request, "adapter_loaded": adapter_loaded})
+
+@app.get("/health")
+def health():
+    return {"status": "ok" if model is not None else "model_not_loaded",
+            "device": DEVICE, "adapter_loaded": adapter_loaded, "model_error": model_error}
+
+@app.post("/api/v1/translate")
+def translate(payload: TranslateRequest):
+    if model is None or tokenizer is None:
+        raise HTTPException(503, f"Model unavailable: {model_error or 'not loaded'}")
+    if payload.source_lang not in LANGS.values() or payload.target_lang not in LANGS.values():
+        raise HTTPException(400, "Unsupported language tag.")
+    if payload.source_lang == payload.target_lang:
+        raise HTTPException(400, "Source and target must differ.")
+    start = time.perf_counter()
+    try:
+        tokenizer.src_lang = payload.source_lang
+        inputs = tokenizer(payload.source_text, return_tensors="pt",
+                           truncation=True, max_length=256).to(DEVICE)
+        target_id = tokenizer.convert_tokens_to_ids(payload.target_lang)
+        with torch.inference_mode():
+            output = model.generate(**inputs, forced_bos_token_id=target_id,
+                                    max_new_tokens=256, num_beams=4)
+        translated = tokenizer.batch_decode(output, skip_special_tokens=True)[0]
+        return {"status": "success", "translated_text": translated,
+                "inference_latency_ms": round((time.perf_counter()-start)*1000, 2),
+                "adapter_loaded": adapter_loaded}
+    except Exception as exc:
+        raise HTTPException(500, f"Translation failed: {exc}")
+
+@app.post("/api/v1/feedback")
+def feedback(payload: FeedbackRequest):
+    try:
+        with sqlite3.connect(DB_PATH) as conn:
+            cur = conn.execute("""INSERT INTO translation_feedback
+                (source_text, translated_text, source_lang, target_lang, comment)
+                VALUES (?, ?, ?, ?, ?)""",
+                (payload.source_text, payload.translated_text, payload.source_lang,
+                 payload.target_lang, payload.comment))
+            return {"status": "success", "feedback_id": cur.lastrowid}
+    except sqlite3.Error as exc:
+        raise HTTPException(500, f"Feedback save failed: {exc}")
+
+@app.get("/api/v1/feedback/count")
+def feedback_count():
+    with sqlite3.connect(DB_PATH) as conn:
+        count = conn.execute("SELECT COUNT(*) FROM translation_feedback").fetchone()[0]
+    return {"feedback_count": count}
