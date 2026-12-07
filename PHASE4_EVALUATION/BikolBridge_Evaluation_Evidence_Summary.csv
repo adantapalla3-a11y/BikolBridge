@@ -1,5 +1,3 @@
-<PARSED TEXT FOR SHEET: 1 / 1 TABS
-TAB NAME: BikolBridge_Evaluation_Evidence_Summary.csv>
 index,Category,Measure,Value,Unit,Evidence_or_Qualification
 0,Corpus,Aligned triples,1000.0,triples,70/15/15 split: 700/150/150
 1,Evaluation,Total six-direction records,900.0,records,PHASE2_FINAL_EVALUATION.csv / Phase 4 consolidated results
