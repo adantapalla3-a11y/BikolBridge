@@ -1,4 +1,4 @@
-"""Conservative cleaning and split helper for verified aligned triples.
+"""Conservative cleaning and split helper for aligned triples.
 
 Expected CSV columns: Sentence_ID, English, Viracnon, Viganon.
 If a Split column exists, it is preserved. This script never invents translations.
@@ -15,6 +15,7 @@ LANGS = ["English", "Viracnon", "Viganon"]
 def clean(value):
     if pd.isna(value):
         return ""
+    # Collapse all whitespace (spaces, tabs, and line breaks) to one space.
     return re.sub(r"\\s+", " ", str(value)).strip()
 
 df = pd.read_csv(INPUT, dtype=str).fillna("")
