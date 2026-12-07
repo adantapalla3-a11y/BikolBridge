@@ -1,6 +1,7 @@
 import os
 import sqlite3
 import time
+import warnings
 from pathlib import Path
 from typing import Optional
 
@@ -19,10 +20,10 @@ DB_PATH = os.getenv("DB_PATH", "./feedback.db")
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 LANGUAGES = {"Viracnon": "bcl_Latn", "English": "eng_Latn"}
 
-app = FastAPI(title="Viracnon-English Translation API", version="1.0.0",
+app = FastAPI(title="Viracnon-English Translation API", version="1.0.1",
               description="Phase 3 API and web interface for the Viracnon-English LoRA project.")
 templates = Jinja2Templates(directory="templates")
-tokenizer = model = model_load_error = None
+tokenizer = model = model_load_error = adapter_load_warning = None
 adapter_loaded = False
 
 
@@ -51,17 +52,42 @@ def init_db():
 
 
 def load_model():
-    global tokenizer, model, model_load_error, adapter_loaded
+    global tokenizer, model, model_load_error, adapter_load_warning, adapter_loaded
     try:
-        tokenizer = AutoTokenizer.from_pretrained(BASE_MODEL)
-        base = AutoModelForSeq2SeqLM.from_pretrained(
-            BASE_MODEL, torch_dtype=torch.float16 if DEVICE == "cuda" else torch.float32)
         adapter_dir = Path(ADAPTER_PATH)
-        if adapter_dir.is_dir() and any(adapter_dir.iterdir()):
-            model = PeftModel.from_pretrained(base, str(adapter_dir))
+        has_adapter = adapter_dir.is_dir() and (adapter_dir / "adapter_config.json").is_file()
+
+        # Prefer the adapter's saved tokenizer so its added language tokens are retained.
+        tokenizer_source = str(adapter_dir) if has_adapter and (
+            (adapter_dir / "tokenizer.json").is_file()
+            or (adapter_dir / "tokenizer_config.json").is_file()
+        ) else BASE_MODEL
+        tokenizer = AutoTokenizer.from_pretrained(tokenizer_source)
+
+        base = AutoModelForSeq2SeqLM.from_pretrained(
+            BASE_MODEL,
+            torch_dtype=torch.float16 if DEVICE == "cuda" else torch.float32,
+        )
+
+        if has_adapter:
+            # The project tokenizer includes added tokens; resize BEFORE PEFT loads
+            # trainable-token indices from the adapter.
+            if len(tokenizer) != base.get_input_embeddings().weight.shape[0]:
+                base.resize_token_embeddings(len(tokenizer))
+
+            with warnings.catch_warnings(record=True) as caught:
+                warnings.simplefilter("always")
+                model = PeftModel.from_pretrained(base, str(adapter_dir))
             adapter_loaded = True
+            unexpected = [
+                str(item.message) for item in caught
+                if "unexpected adapter keys" in str(item.message).lower()
+            ]
+            if unexpected:
+                adapter_load_warning = " | ".join(unexpected)
         else:
             model, adapter_loaded = base, False
+
         model.to(DEVICE).eval()
     except Exception as exc:
         model_load_error, model, tokenizer, adapter_loaded = str(exc), None, None, False
@@ -83,6 +109,7 @@ def home(request: Request):
 def health():
     return {"status": "ok" if model is not None else "model_not_loaded",
             "device": DEVICE, "adapter_loaded": adapter_loaded,
+            "adapter_load_warning": adapter_load_warning,
             "model_error": model_load_error}
 
 
