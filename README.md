@@ -1,45 +1,42 @@
 # BikolBridge
 
-Low-resource machine-translation project for English, Viracnon, and Viganon.
+Low-resource machine-translation research prototype for English, Viracnon, and Viganon.
 
-## Repository layout
+## Project phases
 
-- `PHASE1_CORPUS/` — corpus handling notes and conservative cleaning/splitting utility.
-- `PHASE2_MODEL_TRAINING/` — model-training setup, artifact notes, and reproducibility caveats.
-- `PHASE3_SYSTEM/` — original FastAPI backend, translator web interface, dependency list, environment example, and run documentation.
-- `PHASE4_EVALUATION/` — evaluation evidence summary and limitations.
-- `docs/` — repository completeness and provenance notes.
+- [Phase 1 — Corpus preparation](PHASE1_CORPUS/README.md): 1,000 aligned triples, split 700/150/150, cleaning utility, and corpus provenance.
+- [Phase 2 — Model training](PHASE2_MODEL_TRAINING/README.md): NLLB-200 + PEFT/LoRA training history, six-direction data expansion, checkpoint recovery status, and reproducibility limits.
+- [Phase 3 — Translation prototype](PHASE3_SYSTEM/README.md): FastAPI application, browser interface, API routes, and adapter-loading notes.
+- [Phase 4 — Evaluation](PHASE4_EVALUATION/README.md): reported direction-level exact-match results, metric coverage, human-review scope, and evidence gaps.
+- [Repository completeness audit](docs/REPOSITORY_COMPLETENESS.md): what is present, what is verified, and what remains outstanding.
 
-## Existing project packages
+## Recorded corpus and evaluation
+- Original corpus: 1,000 aligned English–Viracnon–Viganon triples.
+- Recorded split: 700 train, 150 validation, 150 test.
+- Six-direction expansion: 4,200 train, 900 validation, 900 test direction pairs.
+- Packaged Phase 4 summary: 900 direction-level evaluation records, 798 exact matches (88.67%).
 
-The following original packages are preserved at the repository root:
-- [BIKOLBRIDGE_SOURCE_CODE.zip](BIKOLBRIDGE_SOURCE_CODE.zip)
-- [BIKOLBRIDGE_GITHUB_UPLOAD.zip](BIKOLBRIDGE_GITHUB_UPLOAD.zip)
-- [BIKOLBRIDGE_FINAL_SUBMISSION-20261206T111413Z-1-001.zip](BIKOLBRIDGE_FINAL_SUBMISSION-20261206T111413Z-1-001.zip)
+These figures are reported project evidence. Raw prediction-level outputs and all calculation scripts are not currently present in the repository, so the summary cannot be independently reproduced from this checkout alone. The original corpus workbook and supporting materials remain in the root ZIP archives.
 
-These archives preserve the original packaged corpus workbook, notebooks, documentation, and application materials. The Phase 2 Viracnon→English notebook and the evaluation evidence summary are also available as individual files in their phase folders. The archived Phase 3 app package has been extracted into `PHASE3_SYSTEM/`. Its provenance and a discrepancy between the archived inference code and the December 6 deployment description are documented in that folder; it is not yet confirmed as byte-for-byte identical to the final deployed app.
+## Model and language-code limitations
+- Base model: `facebook/nllb-200-distilled-600M`.
+- Adaptation: PEFT / LoRA.
+- NLLB-200 does not provide dedicated native Viracnon or Viganon language codes. The historical workflow uses `bcl_Latn` (Central Bikol) as a proxy in parts of the project. This must be disclosed and must not be described as native NLLB support.
 
-## Recorded project configuration
+## Model artifact and recovery status
+The checkpoint-1500 adapter was copied to a recovery directory with matching checksum. A tokenizer/base-embedding size mismatch was resolved by resizing embeddings before PEFT loading. However, PEFT emitted an unexpected adapter-key warning for the LM-head trainable-token delta. That weight's restoration is not fully verified.
 
-- Base model: `facebook/nllb-200-distilled-600M`
-- Fine-tuning: LoRA / PEFT
-- Corpus: 1,000 aligned English–Viracnon–Viganon triples; recorded split 700 train, 150 validation, 150 test.
-- Evaluation evidence summary: 900 direction-level records and reported overall exact-match accuracy of 88.67%.
+A later continuation run reported 3,750 additional steps, but the expected final adapter weights were not found in the continuation output folder. Do not claim that a verified 5,250-step final adapter is available. Large weights are intentionally not committed to ordinary Git history.
 
-These are project-reported figures, not a claim that every metric or direction has been independently reproduced in this repository. Consult the packaged evaluation evidence and final documentation for metric coverage and qualifications.
+## Run the Phase 3 prototype
+See [PHASE3_SYSTEM/README.md](PHASE3_SYSTEM/README.md). A clean clone requires a compatible adapter directory and matching tokenizer for trained-model inference. The checked-in application snapshot currently exposes Viracnon↔English only; it does not establish a complete six-direction deployment.
 
-## Language-code limitation
+## Preserved source packages
+- `BIKOLBRIDGE_SOURCE_CODE.zip`
+- `BIKOLBRIDGE_GITHUB_UPLOAD.zip`
+- `BIKOLBRIDGE_FINAL_SUBMISSION-20261206T111413Z-1-001.zip`
 
-NLLB-200 has no dedicated Viracnon language token. The Phase 2 notebook and Phase 3 prototype use `bcl_Latn` (Central Bikol) as a proxy. The system must therefore be described as a Viracnon-oriented prototype using a proxy language code, not as native NLLB Viracnon support.
+These archives are preserved as supplied. Their presence does not independently verify that every artifact is current, complete, or reproducible.
 
-## Running the Phase 3 prototype
-
-See [PHASE3_SYSTEM/README.md](PHASE3_SYSTEM/README.md). The API can start for interface testing without a LoRA adapter, but translation endpoints return an unavailable response when the model has not loaded. Set `ADAPTER_PATH` to the trained adapter directory before conducting model inference.
-
-## Model artifacts and reproducibility
-
-Large LoRA adapter weights and checkpoints are not committed to ordinary Git history. They remain in the project’s external storage. A clean clone is not sufficient for trained-model inference or complete training reproduction until the adapter, exact dataset version, training environment, and required original scripts are supplied and verified.
-
-## Known submission gaps
-
-See [docs/REPOSITORY_COMPLETENESS.md](docs/REPOSITORY_COMPLETENESS.md). The original archives remain the authoritative packaged source for binary files and original notebook materials; the phase folders provide an organized guide and source-level entry points. Do not represent this repository as a fully reproducible end-to-end training release until the noted artifacts are unpacked and checked.
+## Submission status
+This repository is organized by project phase, but it is not yet a fully reproducible end-to-end release. See the [completeness audit](docs/REPOSITORY_COMPLETENESS.md) for the outstanding corpus, training, adapter, application, and evaluation evidence.
