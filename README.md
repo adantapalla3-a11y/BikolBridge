@@ -23,7 +23,7 @@ Low-resource machine-translation research prototype for English, Viracnon, and V
 - The app snapshot and recovered model have limitations documented in their phase READMEs.
 
 ## Important evaluation qualification
-The inspected zero-shot baseline contains missing source text and malformed generations; its metrics are not valid evidence of baseline performance or LoRA improvement. BLEU/chrF++/TER coverage is incomplete. See [Phase 4 evaluation notes](PHASE4_EVALUATION/README.md).
+The inspected zero-shot baseline contains missing source text and malformed generations; its metrics are not valid evidence of baseline performance or LoRA improvement. A reproducible regeneration script and token-map template are now included under `PHASE4_EVALUATION/`. The regenerated baseline itself remains pending until it is run with the exact project tokenizer tokens and sanity-checked. BLEU/chrF++/TER coverage is incomplete. See [Phase 4 evaluation notes](PHASE4_EVALUATION/README.md).
 
 ## Repository contents
 See the phase READMEs and [repository completeness audit](docs/REPOSITORY_COMPLETENESS.md) for verified files, provenance qualifications, and outstanding artifacts.
