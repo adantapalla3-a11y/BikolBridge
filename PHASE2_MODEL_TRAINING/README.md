@@ -27,6 +27,9 @@ These are recorded project settings. The historical notebook in this folder is a
 ## Historical notebook
 [`notebooks/Phase2_Viracnon_to_English_NLLB_LoRA.ipynb`](notebooks/Phase2_Viracnon_to_English_NLLB_LoRA.ipynb) is an earlier, single-direction workflow. It contains older hyperparameters and older verification assumptions. Do not execute it as a reproduction of the later six-direction training run, and do not cite its settings as the final training configuration.
 
+## Phase 2 evaluation record (December 7, 2026)
+The project workflow reports Phase 2 training and evaluation complete. The checkpoint-1500 held-out evaluation summary reports 798/900 exact matches (88.67%) across six directions (150 test pairs per direction): English→Viganon 102/150 (68.00%); English→Viracnon 149/150 (99.33%); Viganon→English 149/150 (99.33%); Viganon→Viracnon 147/150 (98.00%); Viracnon→English 149/150 (99.33%); and Viracnon→Viganon 102/150 (68.00%). The prediction CSV currently inspected does not contain populated expected/prediction text for all 900 rows; see Phase 4 for the exact recomputation boundary. These reported metrics do not resolve the checkpoint/token-delta warning or establish a verified final 5,250-step adapter.
+
 ## Reproducibility and artifact handling
 Large adapter weights and checkpoints are stored outside ordinary Git history in Google Drive. A clean clone cannot perform trained-model inference until the exact adapter and matching tokenizer are supplied. A fully reproducible training release also requires the exact training script, dataset version, dependency environment, and checkpoint provenance.
 
