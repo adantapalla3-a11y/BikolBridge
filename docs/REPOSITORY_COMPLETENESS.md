@@ -29,9 +29,9 @@ This repository preserves original ZIP archives and phase-specific source files 
 - Corrected direction-level summary reports 798/900 exact matches (88.67%), with 150 records per direction.
 - The inspected 900-row prediction CSV has only 300 populated expected/prediction pairs; those are English→Viganon and Viracnon→Viganon. English→Viganon was recomputed at 102/150 (68.00%) with no correctness-flag mismatches. Other direction-level counts are reported in the corrected summary but were not independently recomputed from populated text pairs in that CSV.
 - BLEU/chrF++/TER coverage is incomplete; do not claim complete six-direction text-generation metrics.
-- The zero-shot baseline export is invalid for comparison as inspected: 300 missing source_text values and malformed generations. Do not use its metrics to claim improvement.
+- Previous zero-shot baseline export is invalid: 300 missing `source_text` values and malformed generations. Its old metric summary is excluded from comparative claims. A new script, token-map template, and regeneration instructions have been committed under `PHASE4_EVALUATION/`; the baseline predictions and metrics remain pending until the script is run with the verified project token mapping and outputs are sanity-checked.
 - Project owner reports 50 representative errors were speaker-checked. The inspected error CSV contains 48 English→Viganon and 2 Viracnon→Viganon rows and lacks verification/category fields. This is not a complete review of all errors.
-- Gap: add raw prediction records, valid baseline outputs, reproducible metric scripts, and structured human-review records.
+- Gap: add raw prediction records, regenerated baseline outputs, reproducible metric scripts, and structured human-review records.
 
 ## Root-level archives
 Original packages are preserved in the repository root. Treat them as source packages, not proof that every contained artifact is current or reproducible.
@@ -40,8 +40,8 @@ Original packages are preserved in the repository root. Treat them as source pac
 1. Extract and verify the exact corpus workbook and speaker-verification evidence.
 2. Add the authoritative six-direction training script, run metadata, exact dataset/tokenizer version, and final adapter if recoverable.
 3. Resolve or explicitly document the LM-head trainable-token adapter warning.
-4. Add all raw Phase 4 predictions and calculation scripts; regenerate the zero-shot baseline from valid source text.
-5. Complete structured human-review/category records for the selected error sample.
+4. Run the committed baseline regeneration script, verify token mapping and outputs, and add its raw outputs and metrics.
+5. Add all raw Phase 4 predictions and calculation scripts; complete structured human-review/category records for the selected error sample.
 6. Run a clean-environment Phase 3 test with the intended adapter and tokenizer.
 7. Reconcile the repository with the institution's project instructions and required deliverables.
 
